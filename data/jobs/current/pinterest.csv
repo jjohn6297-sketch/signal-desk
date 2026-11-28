@@ -27,8 +27,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8384909,"Lead Client Partner, Retail (12 month fixed-term)",,"Toronto, ON, CA",2026-11-16T13:06:01-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8384909,other,senior,us,False
 8129668,Lead Client Partner (tvScientific),,"New York, NY, US; Chicago, IL, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8129668,other,senior,us,False
 8268344,Lead Copywriter,,"London, UK",2026-11-25T13:55:47-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8268344,marketing_content,senior,uk,False
-8239002,Lead Industry Manager,,"Singapore, SG",2026-11-10T02:35:56-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8239002,other,senior,other,False
 7678354,Lead Industry Manager,,"Dublin, Ireland",2026-11-25T13:55:46-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7678354,other,senior,dublin,False
+8239002,Lead Industry Manager,,"Singapore, SG",2026-11-10T02:35:56-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8239002,other,senior,other,False
 6121450,"Machine Learning Engineer, Core Engineering",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",2026-11-06T16:55:08-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121450,data_ai,mid_or_unknown,us,True
 6121543,"Machine Learning Engineer, EPD Ads",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-11-06T16:55:07-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121543,data_ai,mid_or_unknown,us,True
 7473497,"Machine Learning Engineer II, Core Engineering ",,"Toronto, ON, CA",2026-11-06T16:50:40-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7473497,data_ai,mid_or_unknown,us,True
@@ -126,8 +126,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8015362,Sr. UX Engineer,,"San Francisco, CA, USA; Remote, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8015362,software_engineering,senior,us,False
 8001932,"Staff Data Scientist, Forecasting",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8001932,data_ai,senior,us,False
 7987856,"Staff Data Scientist, Trust and Safety",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7987856,data_ai,senior,us,False
-8015543,Staff Machine Learning Engineer,,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8015543,data_ai,senior,us,True
 8240355,Staff Machine Learning Engineer,,"San Francisco, CA, US; Remote, US",2026-11-13T14:14:51-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8240355,data_ai,senior,us,True
+8015543,Staff Machine Learning Engineer,,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8015543,data_ai,senior,us,True
 8238679,"Staff Machine Learning Engineer, Ads Bidding & Pacing",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-11-25T16:04:49-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8238679,data_ai,senior,us,True
 8354411,"Staff Machine Learning Engineer, Ads Lightweight Ranking ",,"San Francisco, CA, US; Remote, US",2026-11-25T16:07:25-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8354411,data_ai,senior,us,True
 8247246,"Staff Machine Learning Engineer, Content Visual AI",,"San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US",2026-11-13T14:10:07-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8247246,data_ai,senior,us,True
@@ -151,8 +151,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7990090,"Staff Software Engineer, Edge",,"Palo Alto, CA, US; Remote, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7990090,software_engineering,senior,us,False
 8162539,"Staff Software Engineer, Infrastructure Data Engineering   ",,"New York, NY, US; Remote, US",2026-11-06T16:55:11-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8162539,data_ai,senior,us,False
 8015346," Staff Software, Engineering – Analytics Engineering, Core Data Science",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8015346,data_ai,senior,us,False
-8055266,"Staff Software Engineer, Product Infrastructure",,"Palo Alto, CA, US; San Francisco, CA, US",2026-11-10T11:48:50-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8055266,software_engineering,senior,us,False
 8336944,"Staff Software Engineer, Product Infrastructure",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-11-16T15:26:18-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8336944,software_engineering,senior,us,False
+8055266,"Staff Software Engineer, Product Infrastructure",,"Palo Alto, CA, US; San Francisco, CA, US",2026-11-10T11:48:50-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8055266,software_engineering,senior,us,False
 8046838,"Staff Software Engineer, Service Configuration Deployments",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8046838,software_engineering,senior,us,False
 8075888,"Staff Software Engineer, Web Product Enablement ",,"San Francisco, CA, US; Remote, CA, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8075888,software_engineering,senior,us,False
 8263122,"Staff Technical Program Manager, Advanced Technology Group",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:12-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8263122,other,senior,us,False
