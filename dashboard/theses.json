@@ -7,11 +7,11 @@
 "status": "draft",
 "opened": "2026-10-26",
 "horizon": "6 months",
-"conviction": 51,
-"conviction_prev": 53,
+"conviction": 53,
+"conviction_prev": 51,
 "conviction_reason": null,
 "owner_conviction": null,
-"evidence_for": 8,
+"evidence_for": 9,
 "evidence_against": 7,
 "kill_criteria": "Hyperscalers report capacity ahead of plan · Texas lifts its pause and clears the queue · CoreWeave CDS below 500bp · Group capex below 80% of operating cash flow without slower deliveries",
 "kill_hit": "",
@@ -54,13 +54,13 @@
 "conviction_reason": null,
 "owner_conviction": null,
 "evidence_for": 2,
-"evidence_against": 6,
+"evidence_against": 7,
 "kill_criteria": "Brent closes above $126 · Strikes on Iran resume or Gulf exports fall again · Any position falls 20% from entry",
 "kill_hit": "",
 "variant_view": "Brent curve steeply backwardated (20 Sep: Nov-26 ~$104, Nov-27 ~$80); Ryanair 80% of FY27 fuel hedged at ~$67 but FY28 only ~15% at ~$85, so the bet rests on lower oil by summer 2027",
-"open_forecasts": 2,
-"resolved_forecasts": 3,
-"next_resolves": "2026-11-29"
+"open_forecasts": 1,
+"resolved_forecasts": 4,
+"next_resolves": "2027-04-07"
 },
 {
 "id": "coding-agents-usage-pricing",
@@ -121,9 +121,9 @@
 "kill_criteria": "Two or more of MSFT, GOOGL, AMZN, META, ORCL cut 2027 capex plans by Feb 2027 calls · Group capex below 80% of operating cash flow",
 "kill_hit": "",
 "variant_view": null,
-"open_forecasts": 0,
+"open_forecasts": 2,
 "resolved_forecasts": 14,
-"next_resolves": null
+"next_resolves": "2026-12-01"
 },
 {
 "id": "in-vivo-gene-editing",

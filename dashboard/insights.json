@@ -1,5 +1,61 @@
 [
 {
+"key": "2026-11-30-1",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 1,
+"text": "AI financing stress is back at the stress level. CoreWeave's 9.75% 2031 notes closed at 75.47 on 27 Nov, a 17.45% yield to worst, after 17.91% intraday on 25 Nov; that is above the 16% stress line and up from 15.0% on 12 Nov, even though neocloud shares rebounded with Nvidia ([BondTerminal](https://bondterminal.com/calculator/US21873SAG30), [Chip Dispatch](https://chipdispatch.com/articles/coreweave-bonds-yield-17-9-as-ai-sell-off-deepens)). Build-out delay bet 51 to 53; DELAY-3 (yield above 12% on 31 Mar) is well in the money."
+},
+{
+"key": "2026-11-30-2",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 2,
+"text": "Resolved: OPEC+ left January targets unchanged (87.2%, hit, Brier 0.016). The 29 Nov meeting failed to agree 2027 levels and deferred them to 6 Jun 2027; no near-term change ([Upstox](https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/), secondary; OPEC's release not found). No supply relief for the airlines bet (28, unchanged). Brier 0.162 on 73 resolved (0.164 on 72)."
+},
+{
+"key": "2026-11-30-3",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 3,
+"text": "Pre-registered 2 (calibrated k 1.20, b 0.60): Marvell Q3 revenue $3.15B or more on 1 Dec (guide $3.15B ±5%, consensus about $3.15B): raw 75%, 87.2%. Nvidia files its Q3 10-Q by the 4 Dec deadline without an NT 10-Q (held back after nine same-day filings, reportedly over risk-factor disclosure on an internal investigation): raw 72%, 85.0%."
+},
+{
+"key": "2026-11-30-4",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 4,
+"text": "Coming up: MongoDB revenue $780M+ (73.2%), ISM manufacturing 55.0+ (55.7%), euro-area flash HICP 4.0%+ (47.2%), Marvell on 1 Dec; Salesforce revenue $11.50B+ (69.0%, consensus about $11.46B) and raised guide (64.6%), ADP 100K+ (59.4%, consensus about 78K) on 2 Dec; ISM services 54.0+ (64.6%) and Huang before the Senate Banking Committee on 3 Dec; payrolls 100K+ (58.9%, consensus about 88K) and unemployment 4.2%+ (58.9%, consensus 4.1%) and the Nvidia 10-Q on 4 Dec ([Gotrade](https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/))."
+},
+{
+"key": "2026-11-30-5",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 5,
+"text": "Worth watching: consensus for ADP and payrolls sits below our 100K lines, and the 4.1% unemployment consensus sits below our 4.2% line, so several of this week's calibrated calls lean against consensus. This is the test of the +0.60 offset flagged in the weekly review."
+},
+{
+"key": "2026-11-30-6",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 6,
+"text": "No kill criteria newly hit (airlines' criterion 2 still hit since 5 Nov; bonds' core PCE line unchanged). No action cards. The weekly RNS search turned up no new dated director purchases at the non-US watch-list names (search results only, not a full RNS scan)."
+},
+{
+"key": "2026-11-30-7",
+"date": "2026-11-30",
+"kind": "daily",
+"title": "30 November 2026",
+"rank": 7,
+"text": "Housekeeping: no comments or edits from you on the Signal Desk docs. The Week 2026-48 review on the Insights log was not pushed to GitHub (that run's push was refused), so `insights/weekly/2026-48.md` is missing from the repository; the Insights log entry is the record."
+},
+{
 "key": "2026-11-27-1",
 "date": "2026-11-27",
 "kind": "daily",
@@ -222,62 +278,6 @@
 "title": "24 November 2026",
 "rank": 7,
 "text": "Housekeeping: no comments or edits from you on the Signal Desk docs. Today's GitHub snapshot (06:17 UTC) was not in the repository at 09:40 Dublin. No CoreWeave 2031 bond quote newer than 15.0% on 12 Nov was found."
-},
-{
-"key": "2026-11-23-1",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 1,
-"text": "US stocks fell hard on Friday 20 Nov: S&P 500 -3.7% to 6,910, a seventh straight fall and 11.6% below its 6 Oct record; Nasdaq -5.3%; VIX 35.9 ([Schwab](https://www.schwab.com/learn/story/market-volatility), [TheStreet](https://pro.thestreet.com/market-commentary/the-sp-500s-worst-week-since-april-2025-ends-in-a-correction)). Nvidia (held) closed $125.53, -14% on the day and -23% on the week, after Reuters reported SEC enforcement staff are examining potential accounting issues; Nvidia has not commented and its Q3 10-Q is not filed (due 4 Dec, 9 Dec with an extension notice) ([Investing.com/Reuters](https://ca.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4973044), [Nacionale](https://www.nacionale.com/en/articles/when-will-nvidia-file-10-q-december-4-deadline-what-happens-if-late-nasdaq)). No hyperscaler has cut capex; convictions unchanged (hyperscaler capex 61, build-out delay 55). No kill criteria hit, no action cards."
-},
-{
-"key": "2026-11-23-2",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 2,
-"text": "Resolved 1, a hit: the euro-area flash composite PMI was 51.7 against our 51.5-or-higher line (58.2%, Brier 0.175). Germany 55.0 (56-month high), France 46.2; input-cost and output-price inflation eased to three-month lows as oil fell ([Reuters via Investing.com](https://www.investing.com/news/economic-indicators/euro-zone-growth-holds-steady-but-frances-deepening-downturn-clouds-outlook-pmi-shows-5044744)). Brier is 0.168 on 64 resolved. Recalibration refitted to k 1.15, b 0.60 (from 1.10)."
-},
-{
-"key": "2026-11-23-3",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 3,
-"text": "Bonds bet (30): the 10-year closed Friday at about 4.91-4.95%, down from 5.15% a week earlier. Futures still put about 92% on a 25bp hike on 9 Dec, but hikes priced through November 2027 fell to 61bp from 86bp a week earlier ([TheStreet](https://pro.thestreet.com/market-commentary/the-sp-500s-worst-week-since-april-2025-ends-in-a-correction)). The open forecast that the 10-year closes at or below 5.10% on 25 Nov (58.4%) is now well in the money. The kill line to watch is core PCE above 3.3% on Wednesday."
-},
-{
-"key": "2026-11-23-4",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 4,
-"text": "Margin debt: FINRA debit balances were $1.448T in October, +22.4% on a year earlier, down from +31.4% in September ([FINRA](https://www.finra.org/investors/margin-statistics)). The indicator moves from watch to normal, and the dashboard regime label changes from \"Late cycle\" to \"Risk-on\". Treat that label with caution: it does not yet reflect Friday's sell-off (the high-yield spread input is from 19 Nov)."
-},
-{
-"key": "2026-11-23-5",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 5,
-"text": "Pre-registered 4 forecasts (calibrated with k 1.10, b 0.60): Dell Q3 revenue $50.0B or more (guide $49.0B, consensus $50.63B): raw 65%, calibrated 78.3%. Dell raises its fiscal 2027 revenue guide above $192B: raw 55%, 69.4%. Workday Q3 revenue $2.69B or more (consensus): raw 62%, 75.7%. US jobless claims (week to 21 Nov) 215,000 or fewer: raw 72%, 83.7%. Dell and Workday report Tuesday after the close."
-},
-{
-"key": "2026-11-23-6",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 6,
-"text": "Still open this week: US flash composite PMI 55.0 or more (today, 64.6%); on Wednesday core PCE +0.3% m/m or more (75.7%), Q3 GDP 3.4% or more (63.4%) and the 10-year line. US markets are closed Thursday."
-},
-{
-"key": "2026-11-23-7",
-"date": "2026-11-23",
-"kind": "daily",
-"title": "23 November 2026",
-"rank": 7,
-"text": "Housekeeping: the 22 Nov weekly review's push had failed; its file and conviction changes (hyperscaler capex 61, build-out delay 55, usage pricing 58, long bonds 30) are now in the repository. No comments or edits from you on the Signal Desk docs. No CoreWeave 2031 bond quote newer than 15.0% on 12 Nov was found."
 },
 {
 "key": "2026-47-1",

@@ -2535,5 +2535,60 @@ forecasts:
     guidance: OPEC press release or Reuters/Bloomberg report of the 29 Nov 2026 OPEC+ meeting. Resolve yes if the
       January 2027 targets for the group (or the eight voluntary-cut countries, if only they decide monthly levels) are
       unchanged. Pre-meeting report https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-11-30'
+  evidence:
+    summary: The 42nd OPEC and non-OPEC Ministerial Meeting (29 Nov, videoconference) did not agree 2027 levels and deferred
+      the decision to the 43rd meeting on 6 Jun 2027; no change to production targets for the coming months was announced,
+      so January targets stay at the level held since September. Endorsed the capacity (MSC) assessment as a reference for
+      2027 baselines. Secondary report; OPEC's own release was not found in search.
+    url: https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/
+- id: EV-20261201-MRVL-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-01'
+  statement: Marvell reports fiscal Q3 2027 (quarter to about 1 Nov 2026) total revenue of $3.15B or more (results 1 Dec
+    after the US close)
+  probability_raw: 0.75
+  probability: 0.872
+  reasoning: Guidance is $3.15B plus or minus 5% and consensus is about $3.15B. Marvell has usually reported at or a little
+    above its guidance midpoint while AI custom-silicon demand is strong; the risk is a slip in custom XPU shipments.
+  expected: Revenue about $3.17-3.20B, a small beat
+  implications:
+    if_yes: Custom AI silicon orders from hyperscalers still on schedule; supports the capex thesis and weighs against the build-out delay bet
+    if_no: A miss at the midpoint would be early evidence of hyperscaler order timing slipping (build-out delay bet)
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-11-30'
+  resolves_by: '2026-12-02'
+  resolution:
+    method: judged
+    guidance: Marvell Q3 FY2027 press release (investor.marvell.com), GAAP net revenue. Date confirmed by
+      https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results;
+      guidance and consensus per https://fourweekmba.com/ai-earnings-week-ahead-marvell-salesforce-snowflake/ and https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/
+  status: open
+  outcome: null
+- id: EV-20261204-NVDA-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-04'
+  statement: Nvidia files its fiscal Q3 2027 Form 10-Q on EDGAR by 4 Dec 2026, without filing a Form 12b-25 (NT 10-Q)
+  probability_raw: 0.72
+  probability: 0.85
+  reasoning: Large accelerated filers almost always file on time, and Nvidia had filed with results in each of the previous
+    nine quarters. This time it held the 10-Q back ("in the coming weeks"), reportedly to review risk-factor disclosure
+    around an internal investigation, with an SEC inquiry open; that raises the chance of an NT 10-Q well above the base rate.
+  expected: Filed on 2-4 Dec with expanded risk factors on the investigation and SEC inquiry
+  implications:
+    if_yes: The accounting overhang narrows; supports the capex-financing thesis staying on track
+    if_no: An NT 10-Q would point to an unresolved accounting or control issue at the largest AI supplier and the largest index weight; negative for AI financing and positive for the UK large caps hedge
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-11-30'
+  resolves_by: '2026-12-05'
+  resolution:
+    method: judged
+    guidance: SEC EDGAR filings for CIK 1045810. Yes if a 10-Q for the quarter ended 25 Oct 2026 is filed on or before 4
+      Dec 2026 and no NT 10-Q is filed for it. Background https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/
+      and https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures
   status: open
   outcome: null

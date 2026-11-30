@@ -45,6 +45,7 @@ evidence_against:
   claim: 'Houthis struck Saudi Arabia''s 400,000 b/d Jazan refinery on 26 Nov, halting some operations, after an attack on Ras Tanura earlier in the week; Brent rose 2.1% to $96.57 on 26 Nov and about $97.5 on 27 Nov, on track for a 7% weekly gain. Hormuz flows about 54% of pre-war (Kpler). No new US strikes on Iran since the midterms; OPEC+ meets 29 Nov'
   source: https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/
   engine: daily-run
+- {"date": "2026-11-30", "claim": "OPEC+ (29 Nov) failed to agree 2027 output levels and deferred the decision to 6 Jun 2027; no change to near-term targets, so no new supply relief while Hormuz flows are about half of pre-war", "source": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/", "engine": "daily-run"}
 system_conviction: 28
 conviction_history:
 - {date: '2026-11-01', value: 37, reason: 'Weekly review (Insights log): Dated Brent above the $126 kill line on 23 and 26 Oct'}

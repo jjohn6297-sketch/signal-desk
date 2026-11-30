@@ -939,13 +939,13 @@
 "key": "hy_spread|2026-11-27",
 "id": "hy_spread",
 "date": "2026-11-27",
-"value": 3.72
+"value": 3.77
 },
 {
-"key": "hy_spread|2026-11-24|last",
+"key": "hy_spread|2026-11-26|last",
 "id": "hy_spread",
-"date": "2026-11-24",
-"value": 3.72
+"date": "2026-11-26",
+"value": 3.77
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -2169,13 +2169,13 @@
 "key": "curve_10y2y|2026-11-27",
 "id": "curve_10y2y",
 "date": "2026-11-27",
-"value": 0.24
+"value": 0.25
 },
 {
-"key": "curve_10y2y|2026-11-25|last",
+"key": "curve_10y2y|2026-11-27|last",
 "id": "curve_10y2y",
-"date": "2026-11-25",
-"value": 0.24
+"date": "2026-11-27",
+"value": 0.25
 },
 {
 "key": "ust10y|2023-01-06",
@@ -3399,13 +3399,13 @@
 "key": "ust10y|2026-11-27",
 "id": "ust10y",
 "date": "2026-11-27",
-"value": 4.91
+"value": 4.85
 },
 {
-"key": "ust10y|2026-11-24|last",
+"key": "ust10y|2026-11-25|last",
 "id": "ust10y",
-"date": "2026-11-24",
-"value": 4.91
+"date": "2026-11-25",
+"value": 4.85
 },
 {
 "key": "inflation_5y5y|2023-01-06",
@@ -4629,13 +4629,13 @@
 "key": "inflation_5y5y|2026-11-27",
 "id": "inflation_5y5y",
 "date": "2026-11-27",
-"value": 2.11
+"value": 2.14
 },
 {
-"key": "inflation_5y5y|2026-11-25|last",
+"key": "inflation_5y5y|2026-11-27|last",
 "id": "inflation_5y5y",
-"date": "2026-11-25",
-"value": 2.11
+"date": "2026-11-27",
+"value": 2.14
 },
 {
 "key": "brent|2023-01-06",
@@ -9549,13 +9549,13 @@
 "key": "vix|2026-11-27",
 "id": "vix",
 "date": "2026-11-27",
-"value": 26.36
+"value": 26.8
 },
 {
-"key": "vix|2026-11-24|last",
+"key": "vix|2026-11-26|last",
 "id": "vix",
-"date": "2026-11-24",
-"value": 26.36
+"date": "2026-11-26",
+"value": 26.8
 },
 {
 "key": "margin_debt_yoy|2026-10-02",
@@ -9651,12 +9651,12 @@
 "key": "ai_financing|2026-11-27",
 "id": "ai_financing",
 "date": "2026-11-27",
-"value": 15.0
+"value": 17.45
 },
 {
-"key": "ai_financing|2026-11-12|last",
+"key": "ai_financing|2026-11-27|last",
 "id": "ai_financing",
-"date": "2026-11-12",
-"value": 15.0
+"date": "2026-11-27",
+"value": 17.45
 }
 ]

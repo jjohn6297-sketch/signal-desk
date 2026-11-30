@@ -1,19 +1,19 @@
 [
 {
-"as_of": "2026-11-27",
-"total": 102,
-"open": 28,
-"resolved": 72,
+"as_of": "2026-11-30",
+"total": 104,
+"open": 29,
+"resolved": 73,
 "void": 2,
-"hits": 61,
-"brier_system": 0.1636,
+"hits": 62,
+"brier_system": 0.1616,
 "n_override": 0,
 "brier_override": null,
 "brier_system_same": null,
 "recal_active": true,
 "recal_k": 1.2,
 "recal_b": 0.6,
-"recal_n": 72,
+"recal_n": 73,
 "recal_min_n": 20
 }
 ]
