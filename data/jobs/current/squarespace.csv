@@ -2,7 +2,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8402025,Accountant,,New York City,2026-11-23T11:25:18-05:00,http://www.squarespace.com/about/careers?gh_jid=8402025,accounting_finance,mid_or_unknown,us,False
 7962046,Database Engineering Team Manager,,Dublin,2026-11-10T14:45:59-05:00,http://www.squarespace.com/about/careers?gh_jid=7962046,software_engineering,senior,dublin,False
 8249787,"Director, Corporate Communications",,New York City,2026-10-30T09:01:32-04:00,http://www.squarespace.com/about/careers?gh_jid=8249787,marketing_content,leadership,us,False
-8286760,"Enterprise Transformation, Senior Lead ",,New York City,2026-11-17T10:21:02-05:00,http://www.squarespace.com/about/careers?gh_jid=8286760,other,senior,us,False
+8429737,Director of Enterprise Technology,,New York City,2026-11-30T12:42:23-05:00,http://www.squarespace.com/about/careers?gh_jid=8429737,other,leadership,us,False
+8286760,"Enterprise Transformation, Senior Lead ",,New York City,2026-11-30T08:39:57-05:00,http://www.squarespace.com/about/careers?gh_jid=8286760,other,senior,us,False
 8406769,"Executive Assistant, R&D",,New York City,2026-11-20T13:18:18-05:00,http://www.squarespace.com/about/careers?gh_jid=8406769,people_admin,mid_or_unknown,us,False
 8013780,"Head of Domains & Email, VP",,New York City,2026-11-20T15:21:31-05:00,http://www.squarespace.com/about/careers?gh_jid=8013780,other,leadership,us,False
 8013777,Security Engineer - Incident Response,,Dublin,2026-11-10T14:46:02-05:00,http://www.squarespace.com/about/careers?gh_jid=8013777,software_engineering,mid_or_unknown,dublin,False
@@ -15,7 +16,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8205239,"Senior Product Manager, Acuity Scheduling, Payments",,New York City,2026-11-02T09:25:26-05:00,http://www.squarespace.com/about/careers?gh_jid=8205239,product_management,senior,us,False
 8372277,Senior Security Engineer,,New York City; Remote,2026-11-18T14:07:46-05:00,http://www.squarespace.com/about/careers?gh_jid=8372277,software_engineering,senior,us,False
 8174790,"Senior Software Engineer Backend, Database",,Dublin,2026-11-10T14:46:05-05:00,http://www.squarespace.com/about/careers?gh_jid=8174790,software_engineering,senior,dublin,False
-6305471,Senior Software Engineer - Java (Media Platform),,New York City,2026-09-18T09:29:21-04:00,http://www.squarespace.com/about/careers?gh_jid=6305471,software_engineering,senior,us,False
-8392750,"Staff Software Engineer, Backend (Communications Platform)",,New York City,2026-11-16T08:27:49-05:00,http://www.squarespace.com/about/careers?gh_jid=8392750,software_engineering,senior,us,False
+8378691,"Software Engineer, Business Systems",,Dublin,2026-11-30T05:59:18-05:00,http://www.squarespace.com/about/careers?gh_jid=8378691,software_engineering,mid_or_unknown,dublin,False
+8392750,"Staff Software Engineer, Backend (Communications Platform)",,New York City,2026-11-30T08:41:11-05:00,http://www.squarespace.com/about/careers?gh_jid=8392750,software_engineering,senior,us,False
 7760893,"Staff Software Engineer, Domains",,Aveiro,2026-11-05T16:30:55-05:00,http://www.squarespace.com/about/careers?gh_jid=7760893,software_engineering,senior,other,False
-8392753,"Staff Software Engineer, Revenue Systems",,New York City; Remote,2026-11-16T08:28:38-05:00,http://www.squarespace.com/about/careers?gh_jid=8392753,software_engineering,senior,us,False
+8392753,"Staff Software Engineer, Revenue Systems",,New York City; Remote,2026-11-30T08:40:47-05:00,http://www.squarespace.com/about/careers?gh_jid=8392753,software_engineering,senior,us,False
