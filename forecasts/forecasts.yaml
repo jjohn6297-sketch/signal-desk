@@ -2592,3 +2592,51 @@ forecasts:
       and https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures
   status: open
   outcome: null
+- id: EV-20261202-SNOW-1
+  kind: event
+  thesis: coding-agents-usage-pricing
+  event_date: '2026-12-02'
+  statement: Snowflake reports fiscal Q3 2027 (Aug-Oct 2026) product revenue of $1,620M or more (results 2 Dec after
+    the US close)
+  probability_raw: 0.6
+  probability: 0.748
+  reasoning: Guidance is $1,588-1,593M (+37-38%); Q2 product revenue was $1,491.9M (+37%) and the full-year guide was
+    raised to $6,070M. Snowflake has usually beaten the top of its product-revenue guide by about 2-3%; $1,620M needs
+    a beat of about 1.7% over the top end, so a little better than even.
+  expected: Product revenue about $1,620-1,630M, a beat of about 2% over the top of the guide
+  implications:
+    if_yes: Consumption-priced data software keeps accelerating with AI workloads; supports the usage-pricing thesis
+      alongside MongoDB
+    if_no: Consumption growth is levelling off; weakens the case that usage pricing outgrows per-seat software
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-01'
+  resolves_by: '2026-12-03'
+  resolution:
+    method: judged
+    guidance: Snowflake Q3 FY2027 press release (investors.snowflake.com), product revenue line. Guidance per https://finviz.com/news/388294/snowflake-reports-financial-results-for-the-second-quarter-of-fiscal-2027;
+      date per https://www.snowflake.com/en/news/press-releases/fy27-q3-earnings-date-announcement/
+  status: open
+  outcome: null
+- id: EV-20261203-US-2
+  kind: event
+  thesis: long-duration-bonds
+  event_date: '2026-12-03'
+  statement: US initial jobless claims for the week ending 28 Nov 2026 (published 3 Dec) are 200,000 or fewer, as first
+    published (seasonally adjusted)
+  probability_raw: 0.65
+  probability: 0.793
+  reasoning: Consensus is about 195,000 after 189,000, the year's low. Thanksgiving weeks often add noise and can push
+    claims up, which is why this is not higher.
+  expected: Claims about 195,000
+  implications:
+    if_yes: The labour market is still tight; leans against the long-duration bonds bet ahead of the 9 Dec Fed decision
+    if_no: A jump above 200,000 would be the first sign of the slowdown the bonds bet needs
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-01'
+  resolves_by: '2026-12-04'
+  resolution:
+    method: judged
+    guidance: US Department of Labor weekly claims release (dol.gov/ui/data.pdf), seasonally adjusted initial claims,
+      advance figure. Consensus per https://daytradingtoolkit.com/market-insights/weekly-market-insights-november-30-december-4-2026
+  status: open
+  outcome: null

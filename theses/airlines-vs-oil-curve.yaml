@@ -20,6 +20,10 @@ evidence_for:
   claim: 'Brent futures fell more than 8% on 4 Nov to the lowest since 31 Aug (about $94.6), then settled $98.29 on 5 Nov; Gulf crude exports near pre-war levels; on track for a weekly fall of more than 11% on hopes of a faster end to the conflict'
   source: https://www.nationthailand.com/news/world/40073162
   engine: daily-run
+- date: '2026-12-01'
+  claim: 'Brent January futures expired at $95.66 on 30 Nov while February fell about 40 cents to $90.44, a $5 backwardation between the first two months; WTI January $82.40'
+  source: https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/
+  engine: daily-run
 evidence_against:
 - date: '2026-11-02'
   claim: Ryanair FY28 fuel about 25% hedged at c.$95/bbl (the thesis assumed ~15% at ~$85); press reports say Ryanair expects a fuel bill about EUR 2bn higher in FY28 at forward prices
