@@ -1,5 +1,61 @@
 [
 {
+"key": "2026-12-01-1",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 1,
+"text": "No forecasts were due, so none resolved. Brier is unchanged at 0.162 on 73 resolved; recalibration unchanged at k 1.20, b 0.60. Four of today's open lines report after this run: euro-area flash HICP 4.0% or more (47.2%; consensus 3.9%, one tracker 3.7%) at 10:00 Dublin, ISM manufacturing 55.0 or more (55.7%; consensus 55.0) at 15:00, and MongoDB $780M or more (73.2%; consensus $762M) and Marvell $3.15B or more (87.2%; consensus $3.15B) after the US close."
+},
+{
+"key": "2026-12-01-2",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 2,
+"text": "Markets ended a weak November with a rebound on 30 Nov: S&P 500 +0.65% to 7,344.73, Nasdaq +1.45% to 24,479.21, Dow +0.10% to 50,823.73; the S&P 500 and Nasdaq still had their worst November since 2008. Alphabet rose 7.35% on AI search plans and Anthropic more than 15% ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/), [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/), secondary)."
+},
+{
+"key": "2026-12-01-3",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 3,
+"text": "The 10-year rose to 4.94% from about 4.84% on Friday, a small move against the bonds bet (27, unchanged; kill line 5.40% for three sessions). Brent's January contract expired at $95.66 while February fell to $90.44, a $5 gap between the first two months; airlines bet unchanged at 28."
+},
+{
+"key": "2026-12-01-4",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 4,
+"text": "Pre-registered 2 (calibrated k 1.20, b 0.60): Snowflake Q3 product revenue $1,620M or more on 2 Dec (guide $1,588-1,593M, +37-38%): raw 60%, calibrated 74.8% ([Snowflake Q2 release](https://finviz.com/news/388294/snowflake-reports-financial-results-for-the-second-quarter-of-fiscal-2027)). Initial jobless claims 200,000 or fewer on 3 Dec (consensus 195,000, prior 189,000): raw 65%, 79.3%."
+},
+{
+"key": "2026-12-01-5",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 5,
+"text": "Consensus still sits below several of this week's calibrated lines: ADP 80K against our 100K line (59.4%), payrolls about 90K against 100K (58.9%), unemployment 4.1% against our 4.2% line (58.9%) ([DayTradingToolkit](https://daytradingtoolkit.com/market-insights/weekly-market-insights-november-30-december-4-2026)). Friday's jobs report is the main test of the +0.60 offset."
+},
+{
+"key": "2026-12-01-6",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 6,
+"text": "No kill criteria newly hit, no conviction changes, no action cards."
+},
+{
+"key": "2026-12-01-7",
+"date": "2026-12-01",
+"kind": "daily",
+"title": "1 December 2026",
+"rank": 7,
+"text": "Housekeeping: no comments or edits from you on the Signal Desk docs. Today's GitHub snapshot (06:17 UTC) was not in the repository at 09:40 Dublin; the latest is from 30 Nov."
+},
+{
 "key": "2026-11-30-1",
 "date": "2026-11-30",
 "kind": "daily",
@@ -222,62 +278,6 @@
 "title": "25 November 2026",
 "rank": 6,
 "text": "Housekeeping: no comments or edits from you on the Signal Desk docs. No new director purchases found in UK or European regulatory news for watch-list companies this week. No CoreWeave 2031 bond quote newer than 15.0% on 12 Nov; a newsletter puts CoreWeave bond yields at 16-17% without naming the issue, so it was not logged."
-},
-{
-"key": "2026-11-24-1",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 1,
-"text": "US stocks rebounded on Monday 23 Nov after Nvidia's board reinstated Jensen Huang as CEO (he resigned on 12 Nov). Nvidia (held) closed $165.05, +31.5%; the S&P 500 rose 4.7% to about 7,238, its best day since April 2025; the Nasdaq rose 6.5%. Micron (held) +19%, Dell +20%, CoreWeave (held) about +22%, Nebius (held) about +20% ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/), [Fox Business](https://www.foxbusiness.com/markets/stocks-november-23-2026)). The SEC accounting inquiry is unresolved and the Q3 10-Q is still due 4 Dec. Hyperscaler capex conviction 61 to 63; build-out delay 55 to 53. No kill criteria hit, no action cards."
-},
-{
-"key": "2026-11-24-2",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 2,
-"text": "Resolved 1, a miss: the US flash composite PMI was 54.6 (October 55.9, consensus 55.6) against our 55.0-or-higher line (64.6%, Brier 0.417). Services 54.7, a four-month low; manufacturing 54.5; hiring among the strongest in four years; price inflation cooled but stayed high ([TheStreet](https://pro.thestreet.com/market-commentary/flash-pmi-slips-to-a-4-month-low-signals-3-gdp-growth)). Brier is 0.172 on 65 resolved (0.168 on 64). Recalibration refitted to k 1.00, b 0.60 (from 1.15)."
-},
-{
-"key": "2026-11-24-3",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 3,
-"text": "Bonds bet (30, unchanged): the 10-year was about 4.92% on 23 Nov; futures put about 96% on a 25bp hike on 9 Dec. Wednesday decides a lot: core PCE (kill line above 3.3%; our +0.3% m/m-or-more line is 75.7%), Q3 GDP 3.4% or more (63.4%), claims 215,000 or fewer (83.7%) and the 10-year at or below 5.10% (58.4%, in the money today)."
-},
-{
-"key": "2026-11-24-4",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 4,
-"text": "Tonight after the US close: Dell revenue $50.0B or more (78.3%) and a fiscal 2027 guide above $192B (69.4%); Workday revenue $2.69B or more (75.7%). Dell rose 20% on Monday, so the bar for a positive reaction is higher."
-},
-{
-"key": "2026-11-24-5",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 5,
-"text": "Pre-registered 2 forecasts for 1 Dec (calibrated with k 1.15, b 0.60): ISM manufacturing for November 55.0 or more (October 55.5; flash manufacturing PMI fell to 54.5): raw 42%, calibrated 55.7%. Euro-area flash HICP for November 4.0% or more (October 4.0%; oil and PMI price gauges fell): raw 35%, calibrated 47.2%. Note that the +0.6 intercept turns both \"more likely no\" views into roughly even or \"yes\" forecasts. Salesforce reports on 2 Dec and will be pre-registered tomorrow."
-},
-{
-"key": "2026-11-24-6",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 6,
-"text": "Outside the watch list: CrowdStrike agreed to buy Zscaler in an all-stock deal worth about $43.9bn (1.135 CrowdStrike shares per Zscaler share); CrowdStrike fell 8.9% ([Wall Street Republic, secondary](https://thewallstreetrepublic.substack.com/p/nvidia-surges-3148-as-jensen-huang))."
-},
-{
-"key": "2026-11-24-7",
-"date": "2026-11-24",
-"kind": "daily",
-"title": "24 November 2026",
-"rank": 7,
-"text": "Housekeeping: no comments or edits from you on the Signal Desk docs. Today's GitHub snapshot (06:17 UTC) was not in the repository at 09:40 Dublin. No CoreWeave 2031 bond quote newer than 15.0% on 12 Nov was found."
 },
 {
 "key": "2026-47-1",
