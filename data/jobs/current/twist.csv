@@ -9,15 +9,15 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7676130,Customer Support Representative - India ,,APAC - Remote,2026-09-29T01:03:56-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/7676130,customer_support,mid_or_unknown,remote,False
 8020917,Director Global Logistics,,"USA - Portland, OR",2026-09-29T01:03:57-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8020917,other,leadership,us,False
 8382924,"Director, Protein Operations",,"USA - Portland, OR",2026-11-17T22:27:42-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382924,other,leadership,us,False
-8257271,"Director, Security and Compliance",,"USA - South San Francisco, CA",2026-10-15T15:15:41-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8257271,legal,leadership,us,False
-8395721,Equipment Engineer,,"USA - Portland, OR",2026-11-25T15:20:52-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8395721,software_engineering,mid_or_unknown,us,False
+8395721,Equipment Engineer,,"USA - Portland, OR",2026-11-30T17:49:45-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8395721,software_engineering,mid_or_unknown,us,False
+8368947,"Field Application Scientist, FAS - NGS",,APAC - Remote,2026-12-01T17:34:37-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8368947,other,mid_or_unknown,remote,False
 487462,General Job Application,,"USA - South San Francisco, CA",2026-06-08T19:04:39-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/487462,other,mid_or_unknown,us,False
 8187153,Inside Sales Specialist & Technical Concierge - Japan,,APAC - Remote,2026-09-29T01:03:58-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8187153,sales,mid_or_unknown,remote,False
 8404540,"Manager, Field Application Scientists - NGS",,USA - Remote,2026-11-19T19:04:29-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8404540,other,senior,us,False
-8400119,Manufacturing Associate ,,"USA - Portland, OR",2026-11-23T15:19:46-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8400119,other,junior,us,False
-8400121,Manufacturing Associate ,,"USA - Portland, OR",2026-11-23T12:11:13-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8400121,other,junior,us,False
-8402706,Manufacturing Associate ,,"USA - Portland, OR",2026-11-25T19:55:47-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8402706,other,junior,us,False
 4168795,Manufacturing Associate ,,"USA - Portland, OR",2026-06-08T19:04:39-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/4168795,other,junior,us,False
+8400121,Manufacturing Associate ,,"USA - Portland, OR",2026-11-23T12:11:13-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8400121,other,junior,us,False
+8400119,Manufacturing Associate ,,"USA - Portland, OR",2026-11-23T15:19:46-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8400119,other,junior,us,False
+8402706,Manufacturing Associate ,,"USA - Portland, OR",2026-11-25T19:55:47-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8402706,other,junior,us,False
 8382918,Manufacturing Associate - Characterization,,"USA - Portland, OR",2026-11-23T12:11:51-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382918,other,junior,us,False
 8382909,Manufacturing Associate - Gene Production,,"USA - Portland, OR",2026-11-16T17:14:54-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382909,other,junior,us,False
 8382914,Manufacturing Associate - IgG,,"USA - Portland, OR",2026-11-16T17:14:39-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382914,other,junior,us,False
@@ -28,17 +28,20 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8382916,Manufacturing Associate - Specialty Production,,"USA - Portland, OR",2026-11-16T17:14:20-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382916,other,junior,us,False
 8240087,"Manufacturing Lead, IgG Production",,"USA - Portland, OR",2026-11-12T20:47:41-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8240087,other,senior,us,False
 8382927,"Manufacturing Lead, Protein Characterization",,"USA - Portland, OR",2026-11-17T16:22:35-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382927,other,senior,us,False
+8382929,Manufacturing Supervisor - Oligo,,"USA - Portland, OR",2026-12-01T11:35:39-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382929,other,mid_or_unknown,us,False
 8196987,Marketing Analytics Manager,,"USA - Carlsbad, CA; USA - South San Francisco, CA",2026-10-06T19:09:48-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8196987,marketing_content,senior,us,False
 8402723,Material Handler,,"USA - South San Francisco, CA",2026-11-30T12:15:59-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8402723,other,mid_or_unknown,us,False
-8395725,Material Handler I,,"USA - Portland, OR",2026-11-23T12:10:38-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8395725,other,junior,us,False
 8382931,Material Handler I,,"USA - Portland, OR",2026-11-23T12:10:22-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382931,other,junior,us,False
+8395725,Material Handler I,,"USA - Portland, OR",2026-11-23T12:10:38-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8395725,other,junior,us,False
 8331790,Material Handler II,,"USA - South San Francisco, CA",2026-11-02T13:17:05-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8331790,other,mid_or_unknown,us,False
 8054419,NGS Sales Specialist - NY/NJ/PA,,USA - Remote,2026-09-29T01:03:57-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8054419,sales,mid_or_unknown,us,False
 8382933,Office Administrator,,"USA - Portland, OR",2026-11-19T10:13:35-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382933,other,mid_or_unknown,us,False
 8382937,Operational Excellence Specialist,,"USA - Portland, OR",2026-11-24T12:13:20-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382937,other,mid_or_unknown,us,False
-8417833,"Project Manager, Custom Antibodies",,USA - Remote,2026-11-25T14:02:14-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8417833,other,senior,us,False
-8394697,"Quality Engineer, Change Management",,"USA - South San Francisco, CA",2026-11-16T21:09:43-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8394697,software_engineering,mid_or_unknown,us,False
+8382939,Packaging Quality Engineer,,"USA - South San Francisco, CA",2026-12-01T11:28:28-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382939,software_engineering,mid_or_unknown,us,False
+8396572,Packaging Quality Engineer,,"USA - Portland, OR",2026-12-01T11:28:28-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8396572,software_engineering,mid_or_unknown,us,False
+8417833,"Project Manager, Custom Antibodies",,USA - Remote,2026-12-01T12:41:04-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8417833,other,senior,us,False
 8394684,"Quality Engineer, Change Management",,"USA - Portland, OR",2026-11-16T21:09:41-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8394684,software_engineering,mid_or_unknown,us,False
+8394697,"Quality Engineer, Change Management",,"USA - South San Francisco, CA",2026-11-16T21:09:43-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8394697,software_engineering,mid_or_unknown,us,False
 8411849,"Research Associate I, Upstream in vivo Antibody Discovery",,"USA - Quincy, MA",2026-11-25T17:38:26-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8411849,other,junior,us,False
 8167799,Senior Computational Scientist,,"USA - South San Francisco, CA",2026-09-02T16:42:11-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8167799,other,senior,us,False
 8382947,Shipping Coordinator,,"USA - Portland, OR",2026-11-25T14:37:30-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8382947,other,mid_or_unknown,us,False
@@ -47,17 +50,19 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8241320,Sr Bioinformatics Scientist,,"USA - South San Francisco, CA",2026-10-02T18:59:12-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8241320,other,senior,us,False
 8159343,"Sr Business Development Manager, Antibody Discovery - EAST",,USA - Remote,2026-09-29T01:03:58-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8159343,sales,senior,us,False
 8257834,"Sr Director, Commercial Operations",,"USA - South San Francisco, CA",2026-10-07T17:08:23-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8257834,other,leadership,us,False
-8418000,"Sr. Director, SAP & ERP Systems",,"USA - South San Francisco, CA",2026-11-25T15:18:16-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8418000,other,leadership,us,False
+8418000,"Sr. Director, SAP & ERP Systems",,"USA - South San Francisco, CA",2026-12-01T18:21:43-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8418000,other,leadership,us,False
 8278891,"Sr. Financial Analyst, Corporate FP&A",,"USA - South San Francisco, CA",2026-11-06T18:13:33-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8278891,accounting_finance,senior,us,False
 7396496,"Sr Global Product Marketing Manager, NGS",,"USA - South San Francisco, CA",2026-09-29T01:03:54-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/7396496,marketing_content,senior,us,False
 8164586,Sr Manager Protein Sciences ,,"USA - South San Francisco, CA",2026-09-29T01:03:32-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8164586,other,senior,us,False
-8250339,Sr NGS Sales Specialist - SF,,"USA - San Francisco Bay Area, CA (Field-Based Role)",2026-10-02T18:15:55-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8250339,sales,senior,us,False
 8407320,Sr NGS Sales Specialist - SF,,"USA - San Francisco Bay Area, CA (Field-Based Role)",2026-11-20T16:52:05-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8407320,sales,senior,us,False
+8250339,Sr NGS Sales Specialist - SF,,"USA - San Francisco Bay Area, CA (Field-Based Role)",2026-10-02T18:15:55-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8250339,sales,senior,us,False
 8304006,"Sr Project Manager, Custom Antibodies",,"USA - South San Francisco, CA",2026-10-28T14:50:25-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8304006,other,senior,us,False
 8357021,"Sr Research Associate, Tech Transfer ",,"USA - Portland, OR",2026-11-10T11:07:46-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8357021,other,junior,us,False
 8256416,Sr Staff Mechanical Engineer ,,"USA - Portland, OR",2026-11-09T19:20:59-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8256416,software_engineering,senior,us,False
 8357258,"Sr. Staff Program Manager, SAP Production Operations & Business Transformation",,"USA - South San Francisco, CA",2026-11-30T11:45:03-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8357258,other,senior,us,False
 8155514,Sr. Staff Scientist - Protein Sciences R&D,,"USA - South San Francisco, CA",2026-08-28T11:50:14-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8155514,other,senior,us,False
+8402717,Sr Supply Planner,,"USA - Portland, OR",2026-12-01T14:06:17-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8402717,other,senior,us,False
+8434611,Sr Supply Planner,,"USA - South San Francisco, CA",2026-12-01T14:05:19-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8434611,other,senior,us,False
 8357163,Sr Technical Product Owner,,"USA - South San Francisco, CA",2026-11-09T19:20:29-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8357163,product_management,senior,us,False
 8357608,Staff API Solutions Architect - B2B & Platform Integrations,,"USA - South San Francisco, CA",2026-11-23T15:22:19-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8357608,other,senior,us,False
 8359536,"Staff Project Manager, Custom Antibodies",,"USA - Carlsbad, CA; USA - Portland, OR; USA - Quincy, MA; USA - South San Francisco, CA",2026-11-11T15:47:21-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8359536,other,senior,us,False
@@ -66,4 +71,5 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8127073,"Supplier Quality Engineer – Plastics, China",,"APAC - China, Guangzhou",2026-09-29T21:25:11-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8127073,software_engineering,mid_or_unknown,other,False
 8202292,Technical Project Manager,,"USA - South San Francisco, CA",2026-09-29T01:03:59-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8202292,other,senior,us,False
 8257824,"VP, Global Support",,"USA - South San Francisco, CA",2026-10-07T13:39:44-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8257824,other,leadership,us,False
+8257271,"VP, Security and Compliance",,"USA - South San Francisco, CA",2026-11-30T17:33:35-05:00,https://job-boards.greenhouse.io/twistbioscience/jobs/8257271,legal,leadership,us,False
 6236520,"VP/Sr. Director, Global Marketing",,"USA - Carlsbad, CA; USA - South San Francisco, CA",2026-09-29T01:03:45-04:00,https://job-boards.greenhouse.io/twistbioscience/jobs/6236520,marketing_content,leadership,us,False
