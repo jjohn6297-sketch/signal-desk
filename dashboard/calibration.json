@@ -19,24 +19,24 @@
 "band": "40–60%",
 "lo": 0.4,
 "hi": 0.6,
-"n": 24,
-"mean_stated": 0.5192,
-"share_happened": 0.75
+"n": 26,
+"mean_stated": 0.5188,
+"share_happened": 0.7308
 },
 {
 "band": "60–80%",
 "lo": 0.6,
 "hi": 0.8,
-"n": 23,
-"mean_stated": 0.7023,
-"share_happened": 0.8261
+"n": 24,
+"mean_stated": 0.7036,
+"share_happened": 0.8333
 },
 {
 "band": "80–100%",
 "lo": 0.8,
 "hi": 1.0,
-"n": 20,
-"mean_stated": 0.8649,
-"share_happened": 0.9
+"n": 21,
+"mean_stated": 0.8652,
+"share_happened": 0.9048
 }
 ]

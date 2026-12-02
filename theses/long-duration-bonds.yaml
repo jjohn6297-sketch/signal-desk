@@ -23,6 +23,7 @@ evidence_for:
   claim: 10-year Treasury yield about 4.84% before the Black Friday half-day session, down from about 4.9% on 25 Nov; November payroll forecasts +80K to +95K (Kalshi median 90-100K) after +165K in October
   source: https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html
   engine: daily-run
+- {"date": "2026-12-02", "claim": "Euro-area flash HICP fell to 3.7% in November from 4.0% (core 2.4%); ISM prices index fell about 5 points to 70.2", "source": "https://www.eunews.it/en/2026/12/01/energy-prices-fall-and-eurozone-inflation-eases-by-0-3-percentage-points-in-november/", "engine": "daily-run"}
 evidence_against:
 - date: '2026-10-28'
   claim: 'Fed held at 3.75-4.00% but two members (Cook, Hammack) dissented for a hike; statement says inflation remains elevated'
@@ -66,6 +67,7 @@ evidence_against:
   claim: '10-year Treasury yield rose to 4.94% on 30 Nov (from about 4.84% on 27 Nov) ahead of ISM, JOLTS and payrolls this week; S&P 500 and Nasdaq posted their worst November since 2008'
   source: https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/
   engine: daily-run
+- {"date": "2026-12-02", "claim": "ISM manufacturing 55.4 in November (employment 54.2, highest since 2022); 10-year rose on 1 Dec (Yahoo ^TNX close 5.054%, FRED value not yet posted; another report gives 4.93%); markets price about 95% odds of a 9 Dec hike", "source": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html", "engine": "daily-run"}
 system_conviction: 27
 conviction_history:
 - date: '2026-11-08'

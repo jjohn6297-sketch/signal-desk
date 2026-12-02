@@ -43,6 +43,7 @@ evidence_for:
   claim: 'Alphabet rose 7.35% on 30 Nov on AI-driven search plans and led the Nasdaq +1.45% to 24,479; Anthropic shares rose more than 15% to their highest since the 19 Nov debut; equity markets are again rewarding AI spending'
   source: https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/
   engine: daily-run
+- {"date": "2026-12-02", "claim": "Marvell Q3 FY2027 revenue $3.155B (+52%), in line with guide; Q4 guide $3.90B +/- 5% (includes deal effects to check)", "source": "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf", "engine": "daily-run"}
 evidence_against:
 - date: '2026-07-30'
   claim: Amazon operating cash flow +33%; Microsoft expects <1pt margin decline in FY27

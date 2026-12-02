@@ -2254,10 +2254,13 @@
 "event_date": "2026-12-01",
 "resolves_by": "2026-12-02",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.1962,
+"evidence": {
+"summary": "ISM Manufacturing PMI registered 55.4% in November 2026 (55.5% in October), above the 55.0 line. Prices index 70.2, employment 54.2.",
+"url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+}
 },
 {
 "id": "EV-20261201-EZ-1",
@@ -2276,10 +2279,13 @@
 "event_date": "2026-12-01",
 "resolves_by": "2026-12-02",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.2228,
+"evidence": {
+"summary": "Eurostat flash estimate (1 Dec): euro-area annual HICP inflation 3.7% in November, down from 4.0% in October; energy 18.1%, services 3.1%; core 2.4% per StockAnalysis. Below the 4.0% line. Eurostat page not opened; two reports citing Eurostat agree.",
+"url": "https://www.eunews.it/en/2026/12/01/energy-prices-fall-and-eurozone-inflation-eases-by-0-3-percentage-points-in-november/"
+}
 },
 {
 "id": "EV-20261202-CRM-1",
@@ -2342,10 +2348,13 @@
 "event_date": "2026-12-01",
 "resolves_by": "2026-12-02",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0718,
+"evidence": {
+"summary": "MongoDB Q3 FY2027 total revenue $781.7M (+24%), Atlas +29%; above the $780M line. Q4 guide $814-819M, FY2027 $3.055-3.060B.",
+"url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm"
+}
 },
 {
 "id": "EV-20261202-US-1",
@@ -2477,10 +2486,13 @@
 "event_date": "2026-12-01",
 "resolves_by": "2026-12-02",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0164,
+"evidence": {
+"summary": "Marvell Q3 FY2027 net revenue $3.155B (+52%), just above the $3.15B line (in line with the guide midpoint). Q4 guide $3.90B +/- 5%.",
+"url": "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf"
+}
 },
 {
 "id": "EV-20261204-NVDA-1",
@@ -2542,6 +2554,50 @@
 "made_at": "2026-12-01",
 "event_date": "2026-12-03",
 "resolves_by": "2026-12-04",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261209-AVGO-1",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "Broadcom reports fiscal Q4 2026 (quarter ended 1 Nov 2026) revenue of $35.0B or more (results 9 Dec after the US close)",
+"probability": 0.748,
+"probability_raw": 0.6,
+"override": null,
+"reasoning": "Guidance is about $34.8B (+93%). Broadcom beat its revenue guide by about 0.65% in Q3 ($29.59B vs $29.4B) and by roughly 1% in Q1 and Q2; $35.0B needs a beat of about 0.6%, so a little better than even.",
+"expected": "Revenue about $35.0-35.2B, a small beat of the guide",
+"if_yes": "AI custom-silicon spending is still arriving on schedule; leans against the build-out delay bet",
+"if_no": "A miss or bare in-line print would be the first sign that hyperscaler orders are slipping, supporting the delay bet",
+"made_at": "2026-12-02",
+"event_date": "2026-12-09",
+"resolves_by": "2026-12-10",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261209-AVGO-2",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "Broadcom reports fiscal Q4 2026 AI semiconductor revenue of $22.0B or more (guide $21.7B; results 9 Dec after the US close)",
+"probability": 0.646,
+"probability_raw": 0.5,
+"override": null,
+"reasoning": "Hock Tan guided AI semiconductor revenue to $21.7B (+236%), a $5.0B step-up from $16.7B in Q3. $22.0B needs a beat of about 1.4%; the AI line has carried almost all of recent beats, but the step-up is already large. No consensus figure found, so even odds.",
+"expected": "AI semiconductor revenue about $21.8-22.0B",
+"if_yes": "Custom accelerator ramps (Google, Meta, OpenAI) are on or ahead of plan; weakens the delay bet",
+"if_no": "AI revenue at or below guide after a $5B step-up would hint that rack and power constraints cap shipments",
+"made_at": "2026-12-02",
+"event_date": "2026-12-09",
+"resolves_by": "2026-12-10",
 "method": "judged",
 "status": "open",
 "outcome": null,
