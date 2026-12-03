@@ -19,17 +19,17 @@
 "band": "40–60%",
 "lo": 0.4,
 "hi": 0.6,
-"n": 26,
-"mean_stated": 0.5188,
-"share_happened": 0.7308
+"n": 27,
+"mean_stated": 0.5216,
+"share_happened": 0.7037
 },
 {
 "band": "60–80%",
 "lo": 0.6,
 "hi": 0.8,
-"n": 24,
-"mean_stated": 0.7036,
-"share_happened": 0.8333
+"n": 27,
+"mean_stated": 0.7026,
+"share_happened": 0.8519
 },
 {
 "band": "80–100%",

@@ -2304,10 +2304,13 @@
 "event_date": "2026-12-02",
 "resolves_by": "2026-12-03",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0961,
+"evidence": {
+"summary": "Salesforce Q3 FY2027 total revenue $11,630M (+13% y/y, incl. $470M Informatica), above the $11.50B line; cRPO $33.6B (+14%). Shares fell more than 10% after hours on a Q4 guide of $12.14-12.29B (+8-10%).",
+"url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+}
 },
 {
 "id": "EV-20261202-CRM-2",
@@ -2326,10 +2329,13 @@
 "event_date": "2026-12-02",
 "resolves_by": "2026-12-03",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.1253,
+"evidence": {
+"summary": "Salesforce raised FY2027 revenue guidance to $46.25-46.40B (midpoint $46.325B), raising the midpoint by $75M; above the $46.25B line.",
+"url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+}
 },
 {
 "id": "EV-20261201-MDB-1",
@@ -2373,10 +2379,13 @@
 "event_date": "2026-12-02",
 "resolves_by": "2026-12-03",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.3528,
+"evidence": {
+"summary": "ADP: private employment +76,000 in November (Dow Jones consensus 75,000); October revised to 67,000 from 86,000. Below the 100,000 line. Secondary source; ADP release not opened.",
+"url": "https://stockanalysis.com/news/adp-private-payrolls-november-2026/"
+}
 },
 {
 "id": "EV-20261203-US-1",
@@ -2533,10 +2542,13 @@
 "event_date": "2026-12-02",
 "resolves_by": "2026-12-03",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0635,
+"evidence": {
+"summary": "Snowflake Q3 FY2027 product revenue $1,681.7M (+45% y/y), against a $1,588-1,593M guide; NRR 129%, RPO $9.57B. FY2027 product revenue guide raised to $6,232M from $6,070M.",
+"url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
+}
 },
 {
 "id": "EV-20261203-US-2",
@@ -2596,6 +2608,50 @@
 "if_yes": "Custom accelerator ramps (Google, Meta, OpenAI) are on or ahead of plan; weakens the delay bet",
 "if_no": "AI revenue at or below guide after a $5B step-up would hint that rack and power constraints cap shipments",
 "made_at": "2026-12-02",
+"event_date": "2026-12-09",
+"resolves_by": "2026-12-10",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261210-US-1",
+"kind": "event",
+"thesis": "long-duration-bonds",
+"thesis_title": "Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms",
+"statement": "US core CPI (all items less food and energy, seasonally adjusted) for November 2026 (BLS, 10 Dec) rises 0.3% or more month on month, as first published",
+"probability": 0.755,
+"probability_raw": 0.6,
+"override": null,
+"reasoning": "Core CPI rose 0.3% s.a. in August, September and October (3.7% annualised over three months). Shelter is still rising 0.3% a month and tariffs and higher energy feed through; a 0.2% print needs a clear break in services. No consensus found yet, so a little above even.",
+"expected": "Core +0.3% m/m; headline +0.3-0.4%",
+"if_yes": "Inflation still running near 3.5-4% annualised; supports further hikes and works against the bonds bet",
+"if_no": "A 0.2% print would be the first cooling in core since July and would support the bonds bet",
+"made_at": "2026-12-03",
+"event_date": "2026-12-10",
+"resolves_by": "2026-12-11",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261209-FED-3",
+"kind": "event",
+"thesis": "long-duration-bonds",
+"thesis_title": "Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms",
+"statement": "The median FOMC participant projection for the federal funds rate at end-2027 in the December 2026 Summary of Economic Projections is 4.6% or higher (at least two more 25bp hikes beyond a December hike to 4.00-4.25%)",
+"probability": 0.377,
+"probability_raw": 0.3,
+"override": null,
+"reasoning": "The September median was 4.1% for both 2026 and 2027. Markets price hikes in December, January and March and some officials (Logan, Musalem) want two or more further hikes, but Williams and Hammack favour a slower pace and dots usually lag market pricing in a hiking turn. A 50bp jump in the 2027 median in one meeting is less likely than not.",
+"expected": "2027 median about 4.4% (one more hike after December)",
+"if_yes": "Hits the bonds thesis kill criterion (December FOMC signals two or more further hikes); action card due",
+"if_no": "Kill criterion not hit; the bonds bet survives the meeting",
+"made_at": "2026-12-03",
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",

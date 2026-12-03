@@ -3,8 +3,8 @@
 "key": "Kind: event",
 "group_type": "Kind",
 "group": "event",
-"n": 67,
-"brier": 0.1497
+"n": 71,
+"brier": 0.1503
 },
 {
 "key": "Kind: thesis",
@@ -59,8 +59,8 @@
 "key": "Thesis: Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms",
 "group_type": "Thesis",
 "group": "Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms",
-"n": 19,
-"brier": 0.1561
+"n": 20,
+"brier": 0.166
 },
 {
 "key": "Thesis: Other",
@@ -73,8 +73,8 @@
 "key": "Thesis: Software vendors that move to usage pricing in 2027 outgrow those that stay per-seat (rewritten: original seat-loss thesis not supported by 2026 evidence)",
 "group_type": "Thesis",
 "group": "Software vendors that move to usage pricing in 2027 outgrow those that stay per-seat (rewritten: original seat-loss thesis not supported by 2026 evidence)",
-"n": 4,
-"brier": 0.1058
+"n": 7,
+"brier": 0.1012
 },
 {
 "key": "Thesis: The AI risk for 2027 is delivery delay, not demand: leveraged builders suffer, bottleneck owners gain",
