@@ -27,9 +27,9 @@
 "band": "60–80%",
 "lo": 0.6,
 "hi": 0.8,
-"n": 27,
-"mean_stated": 0.7026,
-"share_happened": 0.8519
+"n": 29,
+"mean_stated": 0.7038,
+"share_happened": 0.8621
 },
 {
 "band": "80–100%",

@@ -25,6 +25,7 @@ evidence_for:
   source: https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html
   engine: daily-run
 - {"date": "2026-12-02", "claim": "Euro-area flash HICP fell to 3.7% in November from 4.0% (core 2.4%); ISM prices index fell about 5 points to 70.2", "source": "https://www.eunews.it/en/2026/12/01/energy-prices-fall-and-eurozone-inflation-eases-by-0-3-percentage-points-in-november/", "engine": "daily-run"}
+- {"date": "2026-12-04", "claim": "ISM services prices index fell to 68.5 from 73.0, first reading below 70 in five months; services employment 48.9, back in contraction", "source": "https://www.aol.com/articles/services-pmi-55-8-november-150000000.html", "engine": "daily-run"}
 evidence_against:
 - {"date": "2026-12-02", "claim": "10-year Treasury yield closed at 5.06% on 2 Dec, the second close above 5%; below the 5.40% kill line", "source": "https://fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai", "engine": "daily-run"}
 - date: '2026-10-28'
@@ -70,6 +71,8 @@ evidence_against:
   source: https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/
   engine: daily-run
 - {"date": "2026-12-02", "claim": "ISM manufacturing 55.4 in November (employment 54.2, highest since 2022); 10-year rose on 1 Dec (Yahoo ^TNX close 5.054%, FRED value not yet posted; another report gives 4.93%); markets price about 95% odds of a 9 Dec hike", "source": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html", "engine": "daily-run"}
+- {"date": "2026-12-04", "claim": "ISM services PMI rose to 55.8 in November from 54.5, new orders 61.9 (highest since December 2021); EV-20261203-US-1 (64.6% for 54.0+) hit", "source": "https://www.aol.com/articles/services-pmi-55-8-november-150000000.html", "engine": "daily-run"}
+- {"date": "2026-12-04", "claim": "Initial claims 181,000 in the week to 28 Nov (consensus 195,000), lowest since May 1969; continuing claims up 44,000 to 1.73M. 10-year closed at 5.06% on 1 Dec (FRED DGS10); kill line 5.40% for three sessions not hit", "source": "https://gvwire.com/2026/12/03/us-weekly-jobless-claims-drop-to-57-1-2-year-low/", "engine": "daily-run"}
 system_conviction: 27
 conviction_history:
 - date: '2026-11-08'

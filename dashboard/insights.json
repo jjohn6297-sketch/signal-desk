@@ -1,5 +1,69 @@
 [
 {
+"key": "2026-12-04-1",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 1,
+"text": "Resolved 2 (both hits). ISM services PMI 55.8 for November against our 54.0 line (64.6%, hit, Brier 0.125); new orders 61.9, the highest since December 2021, but services employment fell to 48.9 and prices to 68.5 from 73.0 ([ISM via AOL](https://www.aol.com/articles/services-pmi-55-8-november-150000000.html)). Initial claims 181,000 against our 200,000 line (79.3%, hit, Brier 0.043), the lowest since May 1969; consensus was 195,000 ([Reuters via GV Wire](https://gvwire.com/2026/12/03/us-weekly-jobless-claims-drop-to-57-1-2-year-low/))."
+},
+{
+"key": "2026-12-04-2",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 2,
+"text": "Brier is 0.158 on 83 resolved (0.160 on 81). The recalibration refit to k 1.40, b 0.55 (was k 1.35); today's forecasts used k 1.35."
+},
+{
+"key": "2026-12-04-3",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 3,
+"text": "Bonds bet unchanged at 27. Strong activity and record-low claims point to more hikes (against the bet), while services prices fell below 70 for the first time in five months and services hiring contracted (for it). The 10-year closed at 5.06% on 1 Dec (FRED). Kill line 5.40% for three sessions, not hit."
+},
+{
+"key": "2026-12-04-4",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 4,
+"text": "Pre-registered 2 for Adobe on 9 Dec, a test of the usage-pricing bet with a large per-seat vendor (calibrated k 1.35, b 0.55): Q4 revenue $6.85B or more, the top of its $6.80-6.85B target (raw 65%, calibrated 80.0%); initial fiscal 2027 revenue target midpoint below $29.25B, under about 10% growth (raw 65%, calibrated 80.0%) ([Q3 release](https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results))."
+},
+{
+"key": "2026-12-04-5",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 5,
+"text": "Today at 13:30 Dublin: payrolls 100K+ (58.9%; Reuters consensus about 90,000) and unemployment 4.2%+ (58.9%; consensus 4.1%). Both resolve on Monday's run."
+},
+{
+"key": "2026-12-04-6",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 6,
+"text": "The Nvidia 10-Q forecast (85.0%, due 4 Dec) is still open: this run could not query EDGAR directly and found no search result for the filing. It will be checked on Monday."
+},
+{
+"key": "2026-12-04-7",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 7,
+"text": "Coming up: Fed hike (70%), dot plot 4.6%+ (37.7%), Broadcom (74.8%, 64.6%) and Adobe (80.0%, 80.0%) on 9 Dec; core CPI 0.3%+ (75.5%) on 10 Dec. Oracle has not confirmed its date; the most specific report says 14 Dec."
+},
+{
+"key": "2026-12-04-8",
+"date": "2026-12-04",
+"kind": "daily",
+"title": "4 December 2026",
+"rank": 8,
+"text": "No kill criteria newly hit, no action cards, no comments or edits from you on the Signal Desk docs."
+},
+{
 "key": "2026-12-03-1",
 "date": "2026-12-03",
 "kind": "daily",
@@ -238,62 +302,6 @@
 "title": "30 November 2026",
 "rank": 7,
 "text": "Housekeeping: no comments or edits from you on the Signal Desk docs. The Week 2026-48 review on the Insights log was not pushed to GitHub (that run's push was refused), so `insights/weekly/2026-48.md` is missing from the repository; the Insights log entry is the record."
-},
-{
-"key": "2026-11-27-1",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 1,
-"text": "Oil's war premium is back. The Houthis hit Saudi Arabia's 400,000 b/d Jazan refinery on 26 Nov, halting some operations, after an attack on Ras Tanura earlier in the week. Brent rose 2.1% to $96.57 on 26 Nov and was about $97.5 this morning, on track for a 7% weekly gain; Hormuz flows are about 54% of pre-war (Kpler) ([The National](https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/)). Airlines bet 30 to 28; the $126 kill line is far off. No new US strikes on Iran since the midterms. OPEC+ meets Sunday."
-},
-{
-"key": "2026-11-27-2",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 2,
-"text": "No forecasts were due today, so none resolved. The 10-year-at-or-below-5.10% line for 25 Nov resolved yes in the GitHub job (58.4%, Brier 0.173). Brier is 0.164 on 72 resolved (0.163 on 71). Recalibration unchanged at k 1.20, b 0.60."
-},
-{
-"key": "2026-11-27-3",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 3,
-"text": "Pre-registered 3 forecasts (calibrated with k 1.20, b 0.60): November payrolls 100,000 or more on 4 Dec (October +165,000; Kalshi 46% above 100K; Wells Fargo +80K, Continuum +95K): raw 45%, calibrated 58.9%. Unemployment 4.2% or more (October 4.14% unrounded; Kalshi about 50%): raw 45%, 58.9% ([Kalshi](https://kalshi.com/economics/jobs-report-predictions), [Continuum](https://continuumeconomics.com/a/13d43c4f/preview-due-december-4-us-november-employment-non-farm-payrolls-slower-but-far-from-weak)). OPEC+ leaves January targets unchanged on 29 Nov: raw 75%, 87.2%."
-},
-{
-"key": "2026-11-27-4",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 4,
-"text": "Worth a look: the recalibration's +0.60 offset now lifts every 45% raw call to about 59%, because past forecasts resolved yes more often than predicted (62 event forecasts, Brier 0.153). Next week's mostly near-even calls will test whether that offset holds."
-},
-{
-"key": "2026-11-27-5",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 5,
-"text": "Markets before today's half-day session (US close 18:00 Dublin): S&P 500 futures +2.0%, Nasdaq-100 +2.8%, Nvidia (held) up nearly 4% and Micron (held) up 6% as chip selling eased; 10-year about 4.84% ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html)). Bonds bet unchanged at 27; no kill criteria hit, no action cards."
-},
-{
-"key": "2026-11-27-6",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 6,
-"text": "Coming up: OPEC+ (29 Nov); MongoDB revenue $780M or more (73.2%), ISM manufacturing 55.0 or more (55.7%), euro-area flash HICP 4.0% or more (47.2%) on 1 Dec; Salesforce revenue $11.50B or more and a raised guide (69.0%, 64.6%) and ADP 100K or more (59.4%) on 2 Dec; ISM services 54.0 or more (64.6%) on 3 Dec; payrolls on 4 Dec."
-},
-{
-"key": "2026-11-27-7",
-"date": "2026-11-27",
-"kind": "daily",
-"title": "27 November 2026",
-"rank": 7,
-"text": "Housekeeping: no comments or edits from you on the Signal Desk docs. Today's GitHub snapshot (06:17 UTC) was not in the repository at about 10:00 Dublin; the latest is from 26 Nov."
 },
 {
 "key": "2026-47-1",

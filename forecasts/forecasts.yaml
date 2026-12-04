@@ -2487,8 +2487,12 @@ forecasts:
     guidance: ISM Services PMI Report on Business for November 2026 (3 Dec, 10:00 ET), headline Services PMI as
       first published. Prior readings https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-30112026-06122026/
       ; flash PMI https://pro.thestreet.com/market-commentary/flash-pmi-slips-to-a-4-month-low-signals-3-gdp-growth
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-04'
+  evidence:
+    summary: 'ISM Services PMI 55.8 for November 2026 (October 54.5), released 3 Dec; new orders 61.9 (highest since Dec 2021), employment 48.9, prices 68.5 (from 73.0). Cross-checked at https://gsmglobalnews.com/article/d20261203-sub9770-ismpmi1.html'
+    url: https://www.aol.com/articles/services-pmi-55-8-november-150000000.html
 - id: EV-20261204-US-1
   kind: event
   thesis: long-duration-bonds
@@ -2670,8 +2674,12 @@ forecasts:
     method: judged
     guidance: US Department of Labor weekly claims release (dol.gov/ui/data.pdf), seasonally adjusted initial claims,
       advance figure. Consensus per https://daytradingtoolkit.com/market-insights/weekly-market-insights-november-30-december-4-2026
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-04'
+  evidence:
+    summary: 'Initial claims 181,000 (SA, advance) for the week ending 28 Nov 2026, down 10,000, lowest since May 1969; consensus 195,000; continuing claims 1.730M (+44,000). Reuters via GV Wire; cross-checked at https://gsmglobalnews.com/article/d20261203-gap0612-claims1.html'
+    url: https://gvwire.com/2026/12/03/us-weekly-jobless-claims-drop-to-57-1-2-year-low/
 - id: EV-20261209-AVGO-1
   kind: event
   thesis: hyperscaler-capex-debt
@@ -2768,5 +2776,55 @@ forecasts:
     method: judged
     guidance: Federal Reserve Summary of Economic Projections, 9 Dec 2026, median of the federal funds rate projection
       for 2027. Context https://chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting
+  status: open
+  outcome: null
+- id: EV-20261209-ADBE-1
+  kind: event
+  thesis: coding-agents-usage-pricing
+  event_date: '2026-12-09'
+  statement: Adobe reports fiscal Q4 2026 total revenue of $6.85B or more (target $6.80-6.85B; results 9 Dec after the
+    US close)
+  probability_raw: 0.65
+  probability: 0.8
+  reasoning: Adobe guided $6.80-6.85B; analysts were at $6.85B in September. In Q3 it reported $6.76B, about 1% above
+    consensus, and Adobe has usually landed at or above the top of its range. A 1% beat on the midpoint gives about
+    $6.89B; the risk is a slowdown in per-seat Creative Cloud.
+  expected: About $6.86-6.90B
+  implications:
+    if_yes: A large per-seat vendor still beating its guide; weakens the usage-over-seat gap the bet relies on
+    if_no: A miss of its own top end would fit the pattern of per-seat vendors slowing (Salesforce Q4 guide +8-10%)
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-04'
+  resolves_by: '2026-12-10'
+  resolution:
+    method: judged
+    guidance: Adobe Q4 FY2026 results release (Business Wire, 9 Dec), total revenue as reported. Target per
+      https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results ; consensus and date per
+      https://finviz.com/news/391143/adobe-q3-revenue-rises-13-as-q4-guidance-comes-in-below-consensus
+  status: open
+  outcome: null
+- id: EV-20261209-ADBE-2
+  kind: event
+  thesis: coding-agents-usage-pricing
+  event_date: '2026-12-09'
+  statement: Adobe's initial fiscal 2027 total revenue target has a midpoint below $29.25B (under about 10% growth on
+    the fiscal 2026 target midpoint of $26.6B), given with Q4 results on 9 Dec
+  probability_raw: 0.65
+  probability: 0.8
+  reasoning: Fiscal 2026 revenue is tracking about 12% growth, but Adobe sets cautious initial targets; its fiscal 2026
+    target was about 9-10% growth at the start of the year, and its ending ARR growth target is 10.2%. No consensus
+    for fiscal 2027 found.
+  expected: Midpoint about $28.9-29.2B (9-10% growth)
+  implications:
+    if_yes: The largest per-seat creative vendor guiding to single-digit growth supports the usage-over-seat bet
+    if_no: Guidance of 10% or more would say per-seat pricing with AI add-ons still grows at double digits
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-04'
+  resolves_by: '2026-12-10'
+  resolution:
+    method: judged
+    guidance: Adobe Q4 FY2026 release or investor materials, fiscal 2027 total revenue target range midpoint. Void if
+      no fiscal 2027 revenue target is given by 10 Dec. Fiscal 2026 target per
+      https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results
   status: open
   outcome: null

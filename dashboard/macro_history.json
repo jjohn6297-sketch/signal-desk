@@ -936,6 +936,12 @@
 "value": 3.68
 },
 {
+"key": "hy_spread|2026-12-04",
+"id": "hy_spread",
+"date": "2026-12-04",
+"value": 3.51
+},
+{
 "key": "hy_spread|2026-12-01|last",
 "id": "hy_spread",
 "date": "2026-12-01",
@@ -2164,6 +2170,12 @@
 "id": "curve_10y2y",
 "date": "2026-11-27",
 "value": 0.25
+},
+{
+"key": "curve_10y2y|2026-12-04",
+"id": "curve_10y2y",
+"date": "2026-12-04",
+"value": 0.21
 },
 {
 "key": "curve_10y2y|2026-12-02|last",
@@ -3396,6 +3408,12 @@
 "value": 4.94
 },
 {
+"key": "ust10y|2026-12-04",
+"id": "ust10y",
+"date": "2026-12-04",
+"value": 5.06
+},
+{
 "key": "ust10y|2026-12-01|last",
 "id": "ust10y",
 "date": "2026-12-01",
@@ -4624,6 +4642,12 @@
 "id": "inflation_5y5y",
 "date": "2026-11-27",
 "value": 2.14
+},
+{
+"key": "inflation_5y5y|2026-12-04",
+"id": "inflation_5y5y",
+"date": "2026-12-04",
+"value": 2.13
 },
 {
 "key": "inflation_5y5y|2026-12-02|last",
@@ -5856,6 +5880,12 @@
 "value": 99.91
 },
 {
+"key": "brent|2026-12-04",
+"id": "brent",
+"date": "2026-12-04",
+"value": 98.28
+},
+{
 "key": "brent|2026-12-01|last",
 "id": "brent",
 "date": "2026-12-01",
@@ -7083,6 +7113,12 @@
 "key": "sahm|2026-11-27",
 "id": "sahm",
 "date": "2026-11-27",
+"value": 0.0
+},
+{
+"key": "sahm|2026-12-04",
+"id": "sahm",
+"date": "2026-12-04",
 "value": 0.0
 },
 {
@@ -8316,6 +8352,12 @@
 "value": -0.407
 },
 {
+"key": "nfci|2026-12-04",
+"id": "nfci",
+"date": "2026-12-04",
+"value": -0.407
+},
+{
 "key": "nfci|2026-11-27|last",
 "id": "nfci",
 "date": "2026-11-27",
@@ -9546,6 +9588,12 @@
 "value": 23.81
 },
 {
+"key": "vix|2026-12-04",
+"id": "vix",
+"date": "2026-12-04",
+"value": 19.26
+},
+{
 "key": "vix|2026-12-01|last",
 "id": "vix",
 "date": "2026-12-01",
@@ -9606,6 +9654,12 @@
 "value": 22.36
 },
 {
+"key": "margin_debt_yoy|2026-12-04",
+"id": "margin_debt_yoy",
+"date": "2026-12-04",
+"value": 22.36
+},
+{
 "key": "margin_debt_yoy|2026-10-31|last",
 "id": "margin_debt_yoy",
 "date": "2026-10-31",
@@ -9645,6 +9699,12 @@
 "key": "ai_financing|2026-11-27",
 "id": "ai_financing",
 "date": "2026-11-27",
+"value": 17.45
+},
+{
+"key": "ai_financing|2026-12-04",
+"id": "ai_financing",
+"date": "2026-12-04",
 "value": 17.45
 },
 {
