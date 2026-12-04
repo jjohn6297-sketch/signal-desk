@@ -11,7 +11,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8821602002,"Director, Patient Services",,"Cambridge, MA",2026-10-20T13:28:55-04:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8821602002,other,leadership,us,False
 8814985002,"Director, Regulatory CMC",,"Cambridge, MA",2026-11-24T17:35:28-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8814985002,other,leadership,us,False
 8846365002,"Engineer II/Senior Engineer I, Automation and MES",,"Durham, NC",2026-10-20T12:45:17-04:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8846365002,software_engineering,senior,us,False
-8961378002,IT Validation/Compliance Specialist II,,"Cambridge, MA",2026-11-24T16:47:00-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8961378002,legal,mid_or_unknown,us,False
 8954117002,Manufacturing Associate II (mRNA/LNP),,"Durham, NC",2026-11-24T14:44:20-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8954117002,other,junior,us,False
 8953298002,Manufacturing Specialist (Cell Therapy),,"Durham, NC",2026-11-25T14:59:55-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8953298002,other,mid_or_unknown,us,False
 8953594002,Manufacturing Specialist (mRNA/LNP),,"Durham, NC",2026-11-19T16:36:43-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8953594002,other,mid_or_unknown,us,False
@@ -29,6 +28,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 6305863002,Submit your resume for future full time openings,,"Cambridge, MA and Durham, NC",2026-02-02T10:40:26-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/6305863002,other,mid_or_unknown,us,False
 6440268002,"Submit your resume for future Manufacturing and Quality roles located in RTP, NC",,"Durham, NC",2026-10-16T11:36:43-04:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/6440268002,other,mid_or_unknown,us,False
 8594598002,"Vice President, Clinical Development",,"Cambridge, MA",2026-10-20T13:56:21-04:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8594598002,other,leadership,us,False
+8970742002,"Vice President, Commercial Operations and Analytics",,"Cambridge, MA",2026-12-03T12:31:20-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8970742002,other,leadership,us,False
 8961076002,"Vice President, Engineering & Facilities",,"Durham, NC or Cambridge, MA",2026-11-30T10:19:29-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8961076002,software_engineering,leadership,us,False
 8961109002,"Vice President, Manufacturing Sciences and Technology",,"Durham, NC or Cambridge, MA",2026-11-30T10:21:48-05:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8961109002,other,leadership,us,False
 8902715002,"Vice President, Patient Operations",,"Cambridge, MA",2026-10-27T19:41:47-04:00,https://job-boards.greenhouse.io/beamtherapeutics/jobs/8902715002,other,leadership,us,False
