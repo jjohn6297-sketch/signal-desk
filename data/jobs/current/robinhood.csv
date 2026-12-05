@@ -11,6 +11,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8379150,Benefits Partner,,"Chicago, IL; Menlo Park, CA; New York, NY",2026-12-02T12:22:09-05:00,https://boards.greenhouse.io/robinhood/jobs/8379150?t=gh_src=&gh_jid=8379150,other,mid_or_unknown,us,False
 8238565,Brokerage Operations Specialist,,"London, UK",2026-10-30T11:14:26-04:00,https://boards.greenhouse.io/robinhood/jobs/8238565?t=gh_src=&gh_jid=8238565,other,mid_or_unknown,uk,False
 8417892,Capital Markets Intern (Summer 2027),,"New York, NY",2026-12-01T03:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892,other,intern,us,False
+8447266,"Chief Compliance Officer, RH Lithuania",,"Vilnius, Lithuania",2026-12-04T17:40:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266,legal,leadership,other,False
 8415840,Corporate and Commercial Legal Intern (Summer 2027),,"Washington, DC",2026-12-01T03:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840,legal,intern,us,False
 8357464,Corporate Finance Intern (Summer 2027),,"New York, NY",2026-11-13T16:14:12-05:00,https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464,other,intern,us,False
 8383411,Corporate Systems Intern (Summer 2027),,"Menlo Park, CA",2026-12-01T03:00:34-05:00,https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411,other,intern,us,False
@@ -21,11 +22,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8331424,"Crypto Compliance Lead, DeFi",,"Menlo Park, CA; New York, NY",2026-11-25T22:07:05-05:00,https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424,legal,senior,us,False
 8399778,Crypto Compliance Senior Lead,,"Denver, CO; Menlo Park, CA; New York, NY; Westlake, TX",2026-11-20T03:03:03-05:00,https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778,legal,senior,us,False
 8417792,Crypto Legal Intern (Summer 2027),,"Washington, DC",2026-12-01T03:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792,legal,intern,us,False
-8417407,Crypto Operations Specialist,,"New York, NY",2026-12-02T15:32:10-05:00,https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407,other,mid_or_unknown,us,False
+8417407,Crypto Operations Specialist,,"New York, NY",2026-12-04T10:00:21-05:00,https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407,other,mid_or_unknown,us,False
 8226689,Crypto Product Compliance Lead,,"Menlo Park, CA; New York, NY",2026-11-10T05:31:42-05:00,https://boards.greenhouse.io/robinhood/jobs/8226689?t=gh_src=&gh_jid=8226689,legal,senior,us,False
 8327450,"Customer Experience Associate, Money",,"Denver, CO; Westlake, TX",2026-10-28T17:03:17-04:00,https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450,other,junior,us,False
 8329280,"Customer Experience Associate, Pathway",,"Denver, CO; Westlake, TX",2026-11-10T16:28:20-05:00,https://boards.greenhouse.io/robinhood/jobs/8329280?t=gh_src=&gh_jid=8329280,other,junior,us,False
-8232331,"Customer Experience Manager, Money",,"Denver, CO; Westlake, TX",2026-12-03T12:41:10-05:00,https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331,other,senior,us,False
+8232331,"Customer Experience Manager, Money",,"Denver, CO; Westlake, TX",2026-12-04T13:18:54-05:00,https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331,other,senior,us,False
 8011599,"Customer Experience Representative, Active Trader",,"Chicago, IL; Denver, CO; Westlake, TX",2026-12-02T17:25:39-05:00,https://boards.greenhouse.io/robinhood/jobs/8011599?t=gh_src=&gh_jid=8011599,other,mid_or_unknown,us,False
 7580272,"Customer Experience Representative, Advanced Services",,"Chicago, IL; Denver, CO; Westlake, TX",2026-12-02T17:24:06-05:00,https://boards.greenhouse.io/robinhood/jobs/7580272?t=gh_src=&gh_jid=7580272,other,mid_or_unknown,us,False
 7958750,"Customer Experience Representative, Brokerage Services",,"Denver, CO; Westlake, TX",2026-12-03T10:51:42-05:00,https://boards.greenhouse.io/robinhood/jobs/7958750?t=gh_src=&gh_jid=7958750,other,mid_or_unknown,us,False
@@ -60,6 +61,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8412429,Internal Communications Intern (Summer 2027),,"New York, NY",2026-12-01T12:30:00-05:00,https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429,marketing_content,intern,us,False
 8198187,"Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",,"Menlo Park, CA",2026-10-13T12:00:53-04:00,https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187,other,intern,us,False
 8421891,Investor Relations Intern (Summer 2027),,"New York, NY",2026-12-01T03:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891,other,intern,us,False
+8447883,"Investor Relations, Senior Manager",,"Menlo Park, CA",2026-12-04T16:28:09-05:00,https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883,other,senior,us,False
 6674980,"iOS Engineer, Government Products",,"New York, NY",2026-10-02T18:48:49-04:00,https://boards.greenhouse.io/robinhood/jobs/6674980?t=gh_src=&gh_jid=6674980,software_engineering,mid_or_unknown,us,False
 7794027,"iOS Engineer, Money Experience",,"Menlo Park, CA",2026-10-02T18:53:12-04:00,https://boards.greenhouse.io/robinhood/jobs/7794027?t=gh_src=&gh_jid=7794027,software_engineering,mid_or_unknown,us,False
 8074884,"Manager, Global BPO Management",,"Chicago, IL; Denver, CO; Westlake, TX",2026-12-02T12:19:41-05:00,https://boards.greenhouse.io/robinhood/jobs/8074884?t=gh_src=&gh_jid=8074884,other,senior,us,False
@@ -74,7 +76,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8197614,People Partner Intern (Summer 2027),,"New York, NY",2026-11-10T18:59:08-05:00,https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614,people_admin,intern,us,False
 8350199,PeopleX Transformation Manager,,"Chicago, IL; Menlo Park, CA; New York, NY",2026-12-02T12:21:48-05:00,https://boards.greenhouse.io/robinhood/jobs/8350199?t=gh_src=&gh_jid=8350199,other,senior,us,False
 8313806,Platforms Risk and Control Specialist,,"Chicago, IL; Denver, CO; Westlake, TX",2026-12-02T12:20:55-05:00,https://boards.greenhouse.io/robinhood/jobs/8313806?t=gh_src=&gh_jid=8313806,other,mid_or_unknown,us,False
-8350712,"President, Bitstamp Europe",,"Luxembourg, Luxembourg (Bitstamp)",2026-11-23T17:30:05-05:00,https://boards.greenhouse.io/robinhood/jobs/8350712?t=gh_src=&gh_jid=8350712,other,mid_or_unknown,other,False
+8350712,"President, Bitstamp Europe",,"Luxembourg, Luxembourg (Bitstamp)",2026-12-04T17:38:55-05:00,https://boards.greenhouse.io/robinhood/jobs/8350712?t=gh_src=&gh_jid=8350712,other,mid_or_unknown,other,False
 8265130,Principal Creative Director,,"Menlo Park, CA; New York, NY",2026-11-23T17:30:29-05:00,https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130,other,leadership,us,False
 8406644,Product Design Intern (Summer 2027),,"New York, NY",2026-12-01T03:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644,other,intern,us,False
 8331310,"Product Manager, Regulatory",,"Toronto, Canada",2026-11-10T05:31:45-05:00,https://boards.greenhouse.io/robinhood/jobs/8331310?t=gh_src=&gh_jid=8331310,product_management,mid_or_unknown,other,False
@@ -96,12 +98,14 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8080893,"Senior Data Scientist, Product",,"Menlo Park, CA",2026-11-11T19:49:38-05:00,https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893,data_ai,senior,us,False
 8404511,Senior Finance & Strategy Senior Manager,,"Menlo Park, CA",2026-12-02T14:16:58-05:00,https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511,other,senior,us,False
 7950769,"Senior Full Stack Engineer, Credit Cards & Banking",,"Bellevue, WA; Menlo Park, CA; New York, NY",2026-11-24T12:41:06-05:00,https://boards.greenhouse.io/robinhood/jobs/7950769?t=gh_src=&gh_jid=7950769,software_engineering,senior,us,False
-8319701,"Senior iOS Engineer, Crypto Trading",,"Toronto, Canada",2026-11-23T17:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701,software_engineering,senior,other,False
 8289388,"Senior iOS Engineer, Crypto Trading",,"Menlo Park, CA; New York, NY",2026-11-23T16:59:27-05:00,https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388,software_engineering,senior,us,False
+8319701,"Senior iOS Engineer, Crypto Trading",,"Toronto, Canada",2026-11-23T17:00:35-05:00,https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701,software_engineering,senior,other,False
 8180757,"Senior Manager,  Finance & Strategy Data Science",,"Menlo Park, CA; New York, NY",2026-12-02T12:20:17-05:00,https://boards.greenhouse.io/robinhood/jobs/8180757?t=gh_src=&gh_jid=8180757,data_ai,senior,us,False
+8359804,"Senior Manager of Compliance, CCO Robinhood Singapore",,Singapore,2026-12-04T17:40:26-05:00,https://boards.greenhouse.io/robinhood/jobs/8359804?t=gh_src=&gh_jid=8359804,legal,senior,other,False
 8303985,"Senior Manager, Strategic Partnerships & Integrations",,"Chicago, IL; Clearwater, FL; Westlake, TX",2026-11-13T12:25:51-05:00,https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985,other,senior,us,False
 8202858,Senior Offensive Security Engineer,,"Bellevue, WA; Denver, CO; Menlo Park, CA; New York, NY",2026-10-30T11:08:03-04:00,https://boards.greenhouse.io/robinhood/jobs/8202858?t=gh_src=&gh_jid=8202858,software_engineering,senior,us,False
 8324648,Senior Payroll Tax Specialist,,"Chicago, IL; Menlo Park, CA; New York, NY",2026-12-02T12:20:59-05:00,https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648,accounting_finance,senior,us,False
+8411973,"Senior Performance Marketing Manager, SEM",,"Menlo Park, CA; New York, NY",2026-12-04T11:32:20-05:00,https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973,marketing_content,senior,us,False
 8259652,Senior Physical Security Operations Manager,,"Menlo Park, CA; New York, NY",2026-12-02T12:20:45-05:00,https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652,other,senior,us,False
 6494244,"Senior Product Designer, Core Experience",,"Menlo Park, CA; New York, NY",2026-10-30T10:51:21-04:00,https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244,other,senior,us,False
 8262776,"Senior Product Designer, Crypto",,"Menlo Park, CA; New York, NY",2026-11-05T15:50:03-05:00,https://boards.greenhouse.io/robinhood/jobs/8262776?t=gh_src=&gh_jid=8262776,other,senior,us,False
@@ -176,5 +180,4 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7489950,"Staff Software Engineer, Web3",,"Menlo Park, CA; New York, NY",2026-11-12T11:46:59-05:00,https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950,software_engineering,senior,us,False
 8070690,"Staff Visual Designer, Product Creative",,"Bellevue, WA; Menlo Park, CA; New York, NY",2026-11-20T14:47:05-05:00,https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690,other,senior,us,False
 8302244,"Staff Web Engineer, Advisory Products",,"New York, NY",2026-10-30T11:24:55-04:00,https://boards.greenhouse.io/robinhood/jobs/8302244?t=gh_src=&gh_jid=8302244,software_engineering,senior,us,False
-8301728,Technical Program Manager,,"Menlo Park, CA; New York, NY",2026-10-30T11:24:42-04:00,https://boards.greenhouse.io/robinhood/jobs/8301728?t=gh_src=&gh_jid=8301728,other,senior,us,False
 8177444,"Web Engineer, International",,"Toronto, Canada",2026-11-12T07:15:44-05:00,https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src=&gh_jid=8177444,software_engineering,mid_or_unknown,other,False

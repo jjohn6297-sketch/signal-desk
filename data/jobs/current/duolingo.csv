@@ -20,7 +20,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8962924002,Principal AI Research Engineer,,"New York, NY; Pittsburgh, PA",2026-11-25T14:55:55-05:00,https://careers.duolingo.com/jobs/8962924002?gh_jid=8962924002,data_ai,senior,us,True
 8858333002,"Proctor Quality and Learning Manager, Scaling Operations",,"London, England",2026-12-03T13:07:58-05:00,https://careers.duolingo.com/jobs/8858333002?gh_jid=8858333002,other,senior,uk,False
 8933791002,"Product Designer, Thrive Intern",,"Pittsburgh, PA",2026-11-20T12:06:12-05:00,https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002,other,intern,other,False
-8927565002,"QA Specialist I, Recent Graduate",,"New York, NY; Pittsburgh, PA",2026-11-03T17:55:27-05:00,https://careers.duolingo.com/jobs/8927565002?gh_jid=8927565002,other,intern,us,False
 8933285002,"Senior Business Development Manager, China",,"Beijing, China",2026-11-06T11:05:06-05:00,https://careers.duolingo.com/jobs/8933285002?gh_jid=8933285002,sales,senior,other,False
 8442932002,"Senior Creative Director, Marketing",,"New York, NY",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8442932002?gh_jid=8442932002,marketing_content,leadership,us,False
 8442934002,"Senior Creative Director, Marketing",,"London, England",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8442934002?gh_jid=8442934002,marketing_content,leadership,uk,False
@@ -33,8 +32,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8393272002,Senior iOS Engineer,,"New York, NY; Pittsburgh, PA",2026-11-13T10:07:07-05:00,https://careers.duolingo.com/jobs/8393272002?gh_jid=8393272002,software_engineering,senior,us,False
 8722385002,"Senior Learning Designer, Indian Languages",,"Pittsburgh, PA",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8722385002?gh_jid=8722385002,other,senior,other,False
 8759720002,Senior Marketing Analytics Manager,,"New York, NY",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8759720002?gh_jid=8759720002,marketing_content,senior,us,False
-8489189002,Senior Product Designer,,"New York, NY; Pittsburgh, PA",2026-11-20T14:21:56-05:00,https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002,other,senior,us,False
 8675713002,Senior Product Designer,,"Beijing, China",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8675713002?gh_jid=8675713002,other,senior,other,False
+8489189002,Senior Product Designer,,"New York, NY; Pittsburgh, PA",2026-11-20T14:21:56-05:00,https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002,other,senior,us,False
 8675670002,Senior Product Manager,,"Beijing, China",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8675670002?gh_jid=8675670002,product_management,senior,other,False
 8747171002,"Senior Product Manager, Growth",,"New York, NY; Pittsburgh, PA",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002,product_management,senior,us,False
 8962987002,"Senior Product Manager, Growth ML",,"New York, NY; Pittsburgh, PA",2026-12-02T14:24:15-05:00,https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002,product_management,senior,us,True
@@ -49,6 +48,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8610345002,"Staff AI Research Engineer, Monetization",,"New York, NY; Pittsburgh, PA",2026-11-20T14:22:56-05:00,https://careers.duolingo.com/jobs/8610345002?gh_jid=8610345002,data_ai,senior,us,True
 8932683002,"Staff AI Research Engineer, Speech Recognition",,"New York, NY; Pittsburgh, PA",2026-11-20T14:21:20-05:00,https://careers.duolingo.com/jobs/8932683002?gh_jid=8932683002,data_ai,senior,us,True
 8729596002,"Staff Product Designer, Monetization",,"New York, NY; Pittsburgh, PA",2026-11-02T11:38:30-05:00,https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002,other,senior,us,False
+8973067002,"Staff Product Manager, Conversational AI",,"New York, NY; Pittsburgh, PA",2026-12-04T15:52:06-05:00,https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002,product_management,senior,us,True
 8932477002,"Staff Product Manager, Core App Experience ",,"New York, NY; Pittsburgh, PA",2026-11-05T15:58:41-05:00,https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002,product_management,senior,us,False
 8935541002,Staff Security Engineer,,"New York, NY",2026-11-09T16:11:46-05:00,https://careers.duolingo.com/jobs/8935541002?gh_jid=8935541002,software_engineering,senior,us,False
 8875080002,"Staff Technical Program Manager, Growth ",,"New York, NY",2026-11-13T10:01:26-05:00,https://careers.duolingo.com/jobs/8875080002?gh_jid=8875080002,other,senior,us,False
