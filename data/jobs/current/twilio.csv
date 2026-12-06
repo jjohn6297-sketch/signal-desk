@@ -9,13 +9,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8327942,Digital Sales Representative - Expansion,,Remote - US,2026-12-03T09:40:46-05:00,https://job-boards.greenhouse.io/twilio/jobs/8327942,sales,mid_or_unknown,us,False
 8175075,"Director, LATAM Carrier Relations",,Remote - Brazil; Remote - Colombia,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/8175075,other,leadership,remote,False
 8195222,"Director, Supplier Relations APAC",,Remote - Australia; Remote - Japan,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/8195222,other,leadership,remote,False
-8386095,"Fraud Specialist, Supplier Operations & Governance ",,Remote - US,2026-12-04T10:28:48-05:00,https://job-boards.greenhouse.io/twilio/jobs/8386095,other,mid_or_unknown,us,False
 8292798,"Fraud Specialist, Supplier Operations & Governance ",,Remote - Canada,2026-12-04T10:28:48-05:00,https://job-boards.greenhouse.io/twilio/jobs/8292798,other,mid_or_unknown,remote,False
+8386095,"Fraud Specialist, Supplier Operations & Governance ",,Remote - US,2026-12-04T10:28:48-05:00,https://job-boards.greenhouse.io/twilio/jobs/8386095,other,mid_or_unknown,us,False
 8240487,Machine Learning Engineer 2,,Remote - US,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/8240487,data_ai,mid_or_unknown,us,True
 8405831,Machine Learning Engineer 4,,Remote - US,2026-12-03T09:40:47-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405831,data_ai,mid_or_unknown,us,True
 8258587,Machine Learning Engineer (L3),,Remote - India,2026-12-04T10:29:20-05:00,https://job-boards.greenhouse.io/twilio/jobs/8258587,data_ai,mid_or_unknown,remote,True
-8125581,New Business Account Executive,,Remote - Japan,2026-12-04T10:32:17-05:00,https://job-boards.greenhouse.io/twilio/jobs/8125581,sales,mid_or_unknown,remote,False
 8385420,New Business Account Executive,,Remote - United Kingdom,2026-12-04T10:27:13-05:00,https://job-boards.greenhouse.io/twilio/jobs/8385420,sales,mid_or_unknown,uk,False
+8125581,New Business Account Executive,,Remote - Japan,2026-12-04T10:32:17-05:00,https://job-boards.greenhouse.io/twilio/jobs/8125581,sales,mid_or_unknown,remote,False
 6372770,New Business Account Executive ,,Remote - Singapore,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/6372770,sales,mid_or_unknown,remote,False
 8394774,New Business Account Executive (French speaker),,Remote - Ireland,2026-12-04T10:23:02-05:00,https://job-boards.greenhouse.io/twilio/jobs/8394774,sales,mid_or_unknown,ireland_other,False
 8143768,New Business Account Executive (German speaker),,Remote - United Kingdom,2026-12-04T10:31:52-05:00,https://job-boards.greenhouse.io/twilio/jobs/8143768,sales,mid_or_unknown,uk,False
@@ -23,8 +23,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8406763,Personalized Support Engineer 2,,Remote - Colombia,2026-12-04T10:23:49-05:00,https://job-boards.greenhouse.io/twilio/jobs/8406763,software_engineering,mid_or_unknown,remote,False
 8366792,Personalized Support Manager,,Remote - Colombia,2026-12-04T10:28:00-05:00,https://job-boards.greenhouse.io/twilio/jobs/8366792,other,senior,remote,False
 8355801,Phone Numbers Operations Specialist 2,,Remote - India,2026-12-04T10:28:15-05:00,https://job-boards.greenhouse.io/twilio/jobs/8355801,other,mid_or_unknown,remote,False
-8346263,Phone Number specialist 1,,Remote - India,2026-12-04T10:26:00-05:00,https://job-boards.greenhouse.io/twilio/jobs/8346263,other,junior,remote,False
 8334053,Phone Number specialist 1,,Remote - India,2026-12-04T10:26:16-05:00,https://job-boards.greenhouse.io/twilio/jobs/8334053,other,junior,remote,False
+8346263,Phone Number specialist 1,,Remote - India,2026-12-04T10:26:00-05:00,https://job-boards.greenhouse.io/twilio/jobs/8346263,other,junior,remote,False
 8405801,Presales Architect,,Remote - Singapore,2026-12-04T10:24:16-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405801,sales,mid_or_unknown,remote,False
 8405829,Presales Architect,,Remote - Singapore,2026-12-04T10:24:32-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405829,sales,mid_or_unknown,remote,False
 8157509,Presales Engineer ,,Remote - United Kingdom,2026-12-04T10:32:34-05:00,https://job-boards.greenhouse.io/twilio/jobs/8157509,software_engineering,mid_or_unknown,uk,False
@@ -53,13 +53,14 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8385422,"Senior Manager, Strategic Accounts Asia",,Remote - Singapore,2026-12-03T09:40:47-05:00,https://job-boards.greenhouse.io/twilio/jobs/8385422,other,senior,remote,False
 8056276,"Senior Software Engineer, Identity",,Remote - US,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/8056276,software_engineering,senior,us,False
 8007449,Senior/Staff Applied Research Software Engineer,,Remote - India,2026-12-04T10:33:15-05:00,https://job-boards.greenhouse.io/twilio/jobs/8007449,software_engineering,senior,remote,False
+7993959,Senior / Staff Applied Research Software Engineer - Emerging Tech,,Remote - US,2026-12-05T16:00:33-05:00,https://job-boards.greenhouse.io/twilio/jobs/7993959,software_engineering,senior,us,False
 8328586,Senior Strategic Account Executive,,Remote - US,2026-12-03T09:40:46-05:00,https://job-boards.greenhouse.io/twilio/jobs/8328586,sales,senior,us,False
 8405811,Senior Strategic Account Executive (Central EMEA),,"Remote - UK, Spain, Ireland",2026-12-03T09:40:47-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405811,sales,senior,ireland_other,False
 8433710,Senior Web UX Designer,,Remote - US,2026-12-04T12:56:31-05:00,https://job-boards.greenhouse.io/twilio/jobs/8433710,other,senior,us,False
 8405803,Software Development Engineer 3,,Remote - US,2026-12-03T09:40:47-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405803,software_engineering,mid_or_unknown,us,False
 8443786,Software Development Engineer (L2),,Remote - Colombia,2026-12-04T10:24:36-05:00,https://job-boards.greenhouse.io/twilio/jobs/8443786,software_engineering,mid_or_unknown,remote,False
-8443790,Software Development Engineer (L3),,Remote - Colombia,2026-12-04T10:24:54-05:00,https://job-boards.greenhouse.io/twilio/jobs/8443790,software_engineering,mid_or_unknown,remote,False
 8443792,Software Development Engineer (L3),,Remote - Colombia,2026-12-04T10:24:57-05:00,https://job-boards.greenhouse.io/twilio/jobs/8443792,software_engineering,mid_or_unknown,remote,False
+8443790,Software Development Engineer (L3),,Remote - Colombia,2026-12-04T10:24:54-05:00,https://job-boards.greenhouse.io/twilio/jobs/8443790,software_engineering,mid_or_unknown,remote,False
 8405809,Software Engineer (L2) Supernetwork,,Remote - Ireland,2026-12-04T10:24:23-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405809,software_engineering,mid_or_unknown,ireland_other,False
 8405807,Software Engineer (L2) SuperNetwork,,Remote - Estonia,2026-12-04T10:24:19-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405807,software_engineering,mid_or_unknown,remote,False
 8131089,"Software Engineer, (P2)",,Remote - US,2026-12-03T09:40:45-05:00,https://job-boards.greenhouse.io/twilio/jobs/8131089,software_engineering,mid_or_unknown,us,False
@@ -80,11 +81,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8385881,"Staff, Technical Account Manager",,Remote - India,2026-12-04T10:27:09-05:00,https://job-boards.greenhouse.io/twilio/jobs/8385881,other,senior,remote,False
 8350197,"Staff, Technical Account Manager",,Remote - US,2026-12-03T09:40:46-05:00,https://job-boards.greenhouse.io/twilio/jobs/8350197,other,senior,us,False
 8076981,Strategic Account Excecutive,,Remote - Mexico,2026-12-04T10:32:05-05:00,https://job-boards.greenhouse.io/twilio/jobs/8076981,other,mid_or_unknown,remote,False
+8160532,Strategic Account Executive,,Remote - United Kingdom,2026-12-04T10:31:03-05:00,https://job-boards.greenhouse.io/twilio/jobs/8160532,sales,mid_or_unknown,uk,False
 8411656,Strategic Account Executive,,Remote - US,2026-12-03T09:40:47-05:00,https://job-boards.greenhouse.io/twilio/jobs/8411656,sales,mid_or_unknown,us,False
 8330326,Strategic Account Executive,,Remote - Australia,2026-12-04T10:26:13-05:00,https://job-boards.greenhouse.io/twilio/jobs/8330326,sales,mid_or_unknown,remote,False
-8350289,Strategic Account Executive,,Remote - Japan,2026-12-04T10:27:53-05:00,https://job-boards.greenhouse.io/twilio/jobs/8350289,sales,mid_or_unknown,remote,False
-8160532,Strategic Account Executive,,Remote - United Kingdom,2026-12-04T10:31:03-05:00,https://job-boards.greenhouse.io/twilio/jobs/8160532,sales,mid_or_unknown,uk,False
 8405824,Strategic Account Executive,,Remote - US,2026-12-03T17:06:38-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405824,sales,mid_or_unknown,us,False
+8350289,Strategic Account Executive,,Remote - Japan,2026-12-04T10:27:53-05:00,https://job-boards.greenhouse.io/twilio/jobs/8350289,sales,mid_or_unknown,remote,False
 8405815,Strategic Account Executive 3 (Central EMEA),,"Remote - UK, Spain, Ireland",2026-12-04T10:24:29-05:00,https://job-boards.greenhouse.io/twilio/jobs/8405815,sales,mid_or_unknown,ireland_other,False
 8410798,Strategic Account Executive 4,,Remote - US,2026-12-03T10:47:02-05:00,https://job-boards.greenhouse.io/twilio/jobs/8410798,sales,mid_or_unknown,us,False
 8356811,Strategic Account Executive 4,,Remote - US,2026-12-03T09:40:46-05:00,https://job-boards.greenhouse.io/twilio/jobs/8356811,sales,mid_or_unknown,us,False
