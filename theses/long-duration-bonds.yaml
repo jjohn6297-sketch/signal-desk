@@ -12,6 +12,7 @@ consensus:
 variant_view: Inflation is energy-led (core CPI 2.6%, 5y5y 2.20%) while growth stalls (Sep payrolls +29k); if oil
   fades the hiking path breaks
 evidence_for:
+- {"date": "2026-12-04", "claim": "November payrolls -6,000; September and October revised down a combined 78,000; average hourly earnings +0.2% m/m, 3.0% y/y. Unemployment fell to 4.0%, and a 9 Dec hike is still priced at about 88%", "source": "https://www.bls.gov/news.Release/empsit.htm", "engine": "daily-run"}
 - {"date": "2026-12-02", "claim": "ADP private employment +76,000 in November, October cut to 67,000 from 86,000; large firms added only 13,000", "source": "https://stockanalysis.com/news/adp-private-payrolls-november-2026/", "engine": "daily-run"}
 - date: '2026-11-13'
   claim: 'October PPI final demand +0.3% m/m against a +0.4% consensus; energy -0.1%; core (less foods and energy) +0.3%, in line'

@@ -36,12 +36,13 @@ evidence_against:
   source: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026
   engine: daily-run
 - {"date": "2026-11-18", "claim": "UK CPI rose to 3.6% in October from 3.5% (core 2.8%, services 3.7%; motor fuels +33.2% y/y); keeps pressure for a further BoE hike and on gilt yields", "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026", "engine": "daily-run"}
-system_conviction: 55
+system_conviction: 57
 conviction_history:
 - date: '2026-11-08'
   value: 55
   reason: 'Weekly review 2026-45 (8 Nov); recovered from the Insights log because that run''s push failed'
   source: https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3
+- {"date": "2026-12-06", "value": 57, "reason": "Weekly review 2026-49 (6 Dec): tech-specific governance risk (Nvidia late filing); recovered from the Insights log because that run's push failed", "source": "https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3"}
 predictions:
 - id: p1
   statement: FTSE 100 total return in EUR beats MSCI World in EUR from the 2026-10-28 close to 2027-04-30

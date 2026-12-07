@@ -38,6 +38,7 @@ evidence_for:
 - {"date": "2026-11-20", "claim": "S&P 500 fell 3.7% to 6,910 on 20 Nov, a seventh straight fall and 11.6% below its 6 Oct record; Nasdaq -5.3%, VIX 35.9. Equity funding for leveraged AI builders is getting harder", "source": "https://www.schwab.com/learn/story/market-volatility", "engine": "daily-run"}
 - {"date": "2026-11-30", "claim": "CoreWeave 9.75% 2031 notes closed at 75.47 on 27 Nov, yield to worst 17.45% (17.91% intraday on 25 Nov per Tradeweb), up from 15.0% on 12 Nov and above the 16% stress line; neocloud debt financing is getting harder even as equity rebounded", "source": "https://bondterminal.com/calculator/US21873SAG30", "engine": "daily-run"}
 evidence_against:
+- {"date": "2026-12-03", "claim": "CoreWeave priced a $4.3bn chip-backed investment-grade loan (Meta contract) at 3 points over the benchmark and 98.75, with over $10bn of demand; its 2032 high-yield bonds yield about 15.2% (Bloomberg calculation, secondary). Financing for contracted capacity remains open", "source": "https://stocktwits.com/news-articles/markets/equity/core-weave-s-4-3-b-loan-offering-is-getting-enough-takers-helping-reduce-its-financing-cost/cN5dcVGR9A8", "engine": "daily-run"}
 - date: '2026-10-29'
   claim: 'Amazon did not cite power or site delays; Jassy: customers take capacity almost as fast as it is installed (secondary summary)'
   source: https://finance.yahoo.com/markets/stocks/articles/amazon-com-q3-earnings-call-001416198.html

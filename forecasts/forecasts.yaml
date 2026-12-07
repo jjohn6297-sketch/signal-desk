@@ -2515,8 +2515,12 @@ forecasts:
     guidance: BLS Employment Situation for November 2026 (4 Dec, 08:30 ET), change in total nonfarm payroll employment
       as first published. Market odds https://kalshi.com/economics/jobs-report-predictions ; forecasts
       https://www.fxstreet.com/analysis/economics-week-ahead-202611251909 and https://continuumeconomics.com/a/13d43c4f/preview-due-december-4-us-november-employment-non-farm-payrolls-slower-but-far-from-weak
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 0
+  resolved_at: '2026-12-07'
+  evidence:
+    summary: 'Nonfarm payrolls -6,000 in November 2026 (BLS, 4 Dec), below the 100,000 line; September revised to +3,000 and October to +144,000'
+    url: https://www.bls.gov/news.Release/empsit.htm
 - id: EV-20261204-US-2
   kind: event
   thesis: long-duration-bonds
@@ -2538,8 +2542,12 @@ forecasts:
     guidance: BLS Employment Situation for November 2026 (4 Dec), headline U-3 unemployment rate as first published
       (rounded to one decimal). Market odds https://kalshi.com/economics/jobs-report-predictions ; October unrounded
       rate https://continuumeconomics.com/a/13d43c4f/preview-due-december-4-us-november-employment-non-farm-payrolls-slower-but-far-from-weak
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 0
+  resolved_at: '2026-12-07'
+  evidence:
+    summary: 'Unemployment rate 4.0% in November 2026 (4.1% in October), below the 4.2% line'
+    url: https://www.bls.gov/news.Release/empsit.htm
 - id: EV-20261129-OPEC-1
   kind: event
   thesis: airlines-vs-oil-curve
@@ -2622,8 +2630,12 @@ forecasts:
     guidance: SEC EDGAR filings for CIK 1045810. Yes if a 10-Q for the quarter ended 25 Oct 2026 is filed on or before 4
       Dec 2026 and no NT 10-Q is filed for it. Background https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/
       and https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 0
+  resolved_at: '2026-12-07'
+  evidence:
+    summary: 'Nvidia filed Form NT 10-Q on 4 Dec 2026 for the quarter ended 25 Oct 2026, citing a board investigation and material weaknesses; it intends to file within the extension period (to 9 Dec)'
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm
 - id: EV-20261202-SNOW-1
   kind: event
   thesis: coding-agents-usage-pricing
@@ -2826,5 +2838,34 @@ forecasts:
     guidance: Adobe Q4 FY2026 release or investor materials, fiscal 2027 total revenue target range midpoint. Void if
       no fiscal 2027 revenue target is given by 10 Dec. Fiscal 2026 target per
       https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results
+  status: open
+  outcome: null
+- id: EV-20261209-NVDA-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-09'
+  statement: Nvidia files its Form 10-Q for the quarter ended 25 Oct 2026 on EDGAR by 9 Dec 2026, the end of the Rule
+    12b-25 five-day extension
+  probability_raw: 0.45
+  probability: 0.552
+  reasoning: Nvidia's NT 10-Q (4 Dec) says it intends to file within the extension period, and it says the material
+    weaknesses caused no errors in published statements. But its CFO said on 1 Dec it expected to file on time, and the
+    board investigation that began on 8 Nov is not reported as finished; filers citing an open investigation often miss
+    the extension. Revises EV-20261204-NVDA-1 (resolved no).
+  expected: Not filed by 9 Dec, or filed late on 9 Dec with expanded risk factors; a further delay would come with an
+    update on the investigation
+  implications:
+    if_yes: The filing risk narrows to the investigation itself; supports the capex-financing thesis staying on track
+    if_no: A second missed deadline puts Nvidia on a path to Nasdaq deficiency notices and keeps a governance discount on
+      the largest AI supplier; negative for AI financing, positive for the UK large caps hedge
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-07'
+  resolves_by: '2026-12-10'
+  revises: EV-20261204-NVDA-1
+  resolution:
+    method: judged
+    guidance: SEC EDGAR filings for CIK 1045810. Yes if a Form 10-Q for the quarter ended 25 Oct 2026 is accepted on or
+      before 9 Dec 2026. NT 10-Q https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm;
+      background https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157
   status: open
   outcome: null

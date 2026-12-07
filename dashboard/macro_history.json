@@ -939,13 +939,13 @@
 "key": "hy_spread|2026-12-04",
 "id": "hy_spread",
 "date": "2026-12-04",
-"value": 3.51
+"value": 3.48
 },
 {
-"key": "hy_spread|2026-12-01|last",
+"key": "hy_spread|2026-12-03|last",
 "id": "hy_spread",
-"date": "2026-12-01",
-"value": 3.51
+"date": "2026-12-03",
+"value": 3.48
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -2175,13 +2175,13 @@
 "key": "curve_10y2y|2026-12-04",
 "id": "curve_10y2y",
 "date": "2026-12-04",
-"value": 0.21
+"value": 0.22
 },
 {
-"key": "curve_10y2y|2026-12-02|last",
+"key": "curve_10y2y|2026-12-04|last",
 "id": "curve_10y2y",
-"date": "2026-12-02",
-"value": 0.21
+"date": "2026-12-04",
+"value": 0.22
 },
 {
 "key": "ust10y|2023-01-06",
@@ -3411,13 +3411,13 @@
 "key": "ust10y|2026-12-04",
 "id": "ust10y",
 "date": "2026-12-04",
-"value": 5.06
+"value": 5.08
 },
 {
-"key": "ust10y|2026-12-01|last",
+"key": "ust10y|2026-12-03|last",
 "id": "ust10y",
-"date": "2026-12-01",
-"value": 5.06
+"date": "2026-12-03",
+"value": 5.08
 },
 {
 "key": "inflation_5y5y|2023-01-06",
@@ -4647,13 +4647,13 @@
 "key": "inflation_5y5y|2026-12-04",
 "id": "inflation_5y5y",
 "date": "2026-12-04",
-"value": 2.13
+"value": 2.1
 },
 {
-"key": "inflation_5y5y|2026-12-02|last",
+"key": "inflation_5y5y|2026-12-04|last",
 "id": "inflation_5y5y",
-"date": "2026-12-02",
-"value": 2.13
+"date": "2026-12-04",
+"value": 2.1
 },
 {
 "key": "brent|2023-01-06",
@@ -7095,37 +7095,37 @@
 "key": "sahm|2026-11-06",
 "id": "sahm",
 "date": "2026-11-06",
-"value": 0.0
+"value": -0.03
 },
 {
 "key": "sahm|2026-11-13",
 "id": "sahm",
 "date": "2026-11-13",
-"value": 0.0
+"value": -0.03
 },
 {
 "key": "sahm|2026-11-20",
 "id": "sahm",
 "date": "2026-11-20",
-"value": 0.0
+"value": -0.03
 },
 {
 "key": "sahm|2026-11-27",
 "id": "sahm",
 "date": "2026-11-27",
-"value": 0.0
+"value": -0.03
 },
 {
 "key": "sahm|2026-12-04",
 "id": "sahm",
 "date": "2026-12-04",
-"value": 0.0
+"value": -0.03
 },
 {
-"key": "sahm|2026-10-01|last",
+"key": "sahm|2026-11-01|last",
 "id": "sahm",
-"date": "2026-10-01",
-"value": 0.0
+"date": "2026-11-01",
+"value": -0.03
 },
 {
 "key": "nfci|2023-01-06",
@@ -9591,13 +9591,13 @@
 "key": "vix|2026-12-04",
 "id": "vix",
 "date": "2026-12-04",
-"value": 19.26
+"value": 18.46
 },
 {
-"key": "vix|2026-12-01|last",
+"key": "vix|2026-12-03|last",
 "id": "vix",
-"date": "2026-12-01",
-"value": 19.26
+"date": "2026-12-03",
+"value": 18.46
 },
 {
 "key": "margin_debt_yoy|2026-10-02",

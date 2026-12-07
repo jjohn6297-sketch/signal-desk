@@ -2429,10 +2429,13 @@
 "event_date": "2026-12-04",
 "resolves_by": "2026-12-05",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.3469,
+"evidence": {
+"summary": "Nonfarm payrolls -6,000 in November 2026 (BLS, 4 Dec), below the 100,000 line; September revised to +3,000 and October to +144,000",
+"url": "https://www.bls.gov/news.Release/empsit.htm"
+}
 },
 {
 "id": "EV-20261204-US-2",
@@ -2451,10 +2454,13 @@
 "event_date": "2026-12-04",
 "resolves_by": "2026-12-05",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.3469,
+"evidence": {
+"summary": "Unemployment rate 4.0% in November 2026 (4.1% in October), below the 4.2% line",
+"url": "https://www.bls.gov/news.Release/empsit.htm"
+}
 },
 {
 "id": "EV-20261129-OPEC-1",
@@ -2523,10 +2529,13 @@
 "event_date": "2026-12-04",
 "resolves_by": "2026-12-05",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.7225,
+"evidence": {
+"summary": "Nvidia filed Form NT 10-Q on 4 Dec 2026 for the quarter ended 25 Oct 2026, citing a board investigation and material weaknesses; it intends to file within the extension period (to 9 Dec)",
+"url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+}
 },
 {
 "id": "EV-20261202-SNOW-1",
@@ -2702,6 +2711,28 @@
 "if_yes": "The largest per-seat creative vendor guiding to single-digit growth supports the usage-over-seat bet",
 "if_no": "Guidance of 10% or more would say per-seat pricing with AI add-ons still grows at double digits",
 "made_at": "2026-12-04",
+"event_date": "2026-12-09",
+"resolves_by": "2026-12-10",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261209-NVDA-1",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "Nvidia files its Form 10-Q for the quarter ended 25 Oct 2026 on EDGAR by 9 Dec 2026, the end of the Rule 12b-25 five-day extension",
+"probability": 0.552,
+"probability_raw": 0.45,
+"override": null,
+"reasoning": "Nvidia's NT 10-Q (4 Dec) says it intends to file within the extension period, and it says the material weaknesses caused no errors in published statements. But its CFO said on 1 Dec it expected to file on time, and the board investigation that began on 8 Nov is not reported as finished; filers citing an open investigation often miss the extension. Revises EV-20261204-NVDA-1 (resolved no).",
+"expected": "Not filed by 9 Dec, or filed late on 9 Dec with expanded risk factors; a further delay would come with an update on the investigation",
+"if_yes": "The filing risk narrows to the investigation itself; supports the capex-financing thesis staying on track",
+"if_no": "A second missed deadline puts Nvidia on a path to Nasdaq deficiency notices and keeps a governance discount on the largest AI supplier; negative for AI financing, positive for the UK large caps hedge",
+"made_at": "2026-12-07",
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",

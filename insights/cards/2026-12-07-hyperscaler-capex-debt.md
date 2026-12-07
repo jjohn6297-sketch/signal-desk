@@ -1,0 +1,11 @@
+# Action card: hyperscaler-capex-debt, 7 Dec 2026
+
+**What changed.** Nvidia did not file its 10-Q for the quarter ended 25 Oct 2026 by the 4 Dec deadline. It filed Form NT 10-Q after the close on 4 Dec (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm). The notice cites a board investigation, begun 8 Nov and run by outside counsel, into Jensen Huang's undisclosed relationships (including with a former Megaspeed executive), a former EVP's relationship with a Super Micro sales leader, and possible export-control violations. It reports material weaknesses in the control environment ("senior management failed to set an appropriate tone at the top") and says management's earlier internal-control conclusions in the FY2026 10-K and the first two FY2027 10-Qs should no longer be relied on; it says the weaknesses caused no errors in published statements and that it intends to file within the extension, to 9 Dec (https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157). Shares fell 7.8% on 4 Dec. EV-20261204-NVDA-1 (filed on time, 85.0%) resolved no; Brier 0.72. The weekly review of 6 Dec lowered conviction 64 -> 61; this run records that change because the weekly's push failed.
+
+**Rule.** A catalyst resolved against the pre-registered expectation.
+
+**Plan written in advance.** The forecast said an NT 10-Q "would point to an unresolved accounting or control issue at the largest AI supplier and the largest index weight; negative for AI financing and positive for the UK large caps hedge". No kill criterion is hit: no hyperscaler has cut 2027 capex. Nvidia is held. No trade is placed by this system; whether to review the Nvidia position before 9 Dec is John's decision.
+
+**Strongest counter-argument.** The notice says no published numbers are wrong, demand is not in question (Q4 guide $130bn), and customers' capex plans do not depend on Nvidia's governance. CoreWeave priced a $4.3bn chip-backed loan on 3 Dec with over $10bn of demand, so financing for contracted capacity is still open.
+
+**What would reverse it.** Nvidia filing a clean 10-Q by 9 Dec (EV-20261209-NVDA-1, 55.2%) with no restatement and the investigation closed without findings on the financial statements.
