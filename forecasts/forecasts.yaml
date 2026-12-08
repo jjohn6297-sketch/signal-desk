@@ -2869,3 +2869,80 @@ forecasts:
       background https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157
   status: open
   outcome: null
+- id: EV-20261214-ORCL-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-14'
+  statement: Oracle reports fiscal Q2 2027 (quarter ended 30 Nov 2026) total revenue of $21.3B or more (results 14 Dec
+    after the US close)
+  probability_raw: 0.6
+  probability: 0.718
+  reasoning: Oracle guided Q2 revenue growth of 30-34% in USD, about $20.9-21.5B on last year's $16.1B; consensus is
+    $21.33B. Q1 beat consensus by about 1% ($19.34B vs $19.13B), so the base rate favours a small beat, but $21.3B is
+    already above the guide midpoint.
+  expected: Revenue of about $21.4B, driven by cloud infrastructure growing above 100%
+  implications:
+    if_yes: AI cloud revenue is arriving on schedule, which supports Oracle carrying more debt and equity raises to fund
+      capex; neutral to positive for the capex-financing thesis
+    if_no: A miss on top of negative free cash flow and recent share sales would raise financing stress, supporting the
+      AI build-out delay bet
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-08'
+  resolves_by: '2026-12-15'
+  resolution:
+    method: judged
+    guidance: Oracle's Q2 FY27 earnings release (investor.oracle.com or the 8-K exhibit 99.1 on EDGAR, CIK 1341439). Yes
+      if reported total revenues are $21.3B or more (use the exact figure if given). Guidance source https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/;
+      consensus https://www.marketbeat.com/instant-alerts/upcoming-oracle-orcl-projected-to-announce-earnings-on-monday-2026-12-07/;
+      prior year https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx
+  status: open
+  outcome: null
+- id: EV-20261214-ORCL-2
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-14'
+  statement: Oracle reports fiscal Q2 2027 Cloud Infrastructure (IaaS) revenue growth of 110% or more year on year in
+    USD (results 14 Dec after the US close)
+  probability_raw: 0.65
+  probability: 0.767
+  reasoning: Q1 cloud infrastructure grew 121%. The Q2 guide of 65-71% total cloud growth in USD, with SaaS growing about
+    10%, implies cloud infrastructure growth of roughly 115-125% on last year's $4.1B. No consensus for the line was
+    found.
+  expected: Cloud infrastructure growth of about 115-120%
+  implications:
+    if_yes: Contracted AI capacity is converting to revenue at the planned pace; supports the capex-financing thesis and
+      weakens the build-out delay bet
+    if_no: Slower conversion of the $664B backlog points to data-centre delays (power, sites, chips), supporting the AI
+      build-out delay bet
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-08'
+  resolves_by: '2026-12-15'
+  resolution:
+    method: judged
+    guidance: Oracle's Q2 FY27 earnings release. Yes if Cloud Infrastructure (IaaS) revenue growth in USD is 110% or more
+      as stated in the release. Q1 baseline and guide https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/
+  status: open
+  outcome: null
+- id: EV-20261214-ORCL-3
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-14'
+  statement: Oracle reports remaining performance obligations (RPO) of $700B or more at the end of fiscal Q2 2027
+    (results 14 Dec after the US close)
+  probability_raw: 0.5
+  probability: 0.611
+  reasoning: RPO was $664B at the end of Q1, up $209B on a year earlier, an average of about $50B a quarter; $700B needs
+    $36B of net additions while revenue recognition is accelerating. Large contracts arrive unevenly, and recent reports
+    of cancelled AI projects add downside, so this is close to a coin flip.
+  expected: RPO of about $680-720B
+  implications:
+    if_yes: More contracted capacity to build, so more capex and borrowing; supports the capex-financing thesis
+    if_no: Backlog growth is slowing, an early sign that hyperscaler capex plans for 2027 may be cut (kill criterion 1)
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-08'
+  resolves_by: '2026-12-15'
+  resolution:
+    method: judged
+    guidance: Oracle's Q2 FY27 earnings release. Yes if stated RPO is $700B or more. Q1 baseline https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/
+  status: open
+  outcome: null

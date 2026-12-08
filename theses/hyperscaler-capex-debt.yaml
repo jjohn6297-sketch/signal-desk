@@ -8,6 +8,7 @@ opened: '2026-10-26'
 horizon: 12-18 months
 owner_conviction: null
 evidence_for:
+- {"date": "2026-12-07", "claim": "Oracle sold about $10bn of shares, 65% to its top 10 investors (Bloomberg, reported by Investing.com), after a $20bn at-the-market sale in its August quarter, when free cash flow was -$5bn; results on 14 Dec", "source": "https://investing.com/news/analyst-ratings/oracle-stock-buy-rating-reiterated-by-bofa-ahead-of-q2-results-93CH-5070452", "engine": "daily-run"}
 - date: '2026-10-21'
   claim: Meta Q3 capex $34.9bn = 106% of operating cash flow; FCF -$2.1bn; long-term debt $80.9bn
   source: https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm

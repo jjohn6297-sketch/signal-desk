@@ -1,5 +1,69 @@
 [
 {
+"key": "2026-12-08-1",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 1,
+"text": "No forecasts were due, so none resolved. Brier unchanged at 0.169 on 86 resolved; recalibration unchanged at k 1.20, b 0.45."
+},
+{
+"key": "2026-12-08-2",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 2,
+"text": "Pre-registered 3 for Oracle, whose Q2 date is now confirmed as 14 Dec after the US close (calibrated k 1.20, b 0.45). Revenue $21.3B or more (guide +30-34%, about $20.9-21.5B; consensus $21.33B): raw 60%, calibrated 71.8%. Cloud infrastructure growth 110% or more (Q1 +121%; the cloud guide implies about 115-125%): raw 65%, 76.7%. RPO $700B or more (Q1 $664B): raw 50%, 61.1% ([Q1 release](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/), [MarketBeat](https://www.marketbeat.com/instant-alerts/upcoming-oracle-orcl-projected-to-announce-earnings-on-monday-2026-12-07/), secondary)."
+},
+{
+"key": "2026-12-08-3",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 3,
+"text": "Our core CPI line now sits above consensus: the calendar consensus for November core CPI on 10 Dec is +0.2% m/m, against our 75.5% on +0.3% or more ([Investing.com](https://ca.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-4999997)). The forecast stands; a 0.2% print would be a second miss for the +0.45 offset this week and support the bonds bet."
+},
+{
+"key": "2026-12-08-4",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 4,
+"text": "A 25bp Fed hike on 9 Dec is priced as near certain, with about a 4-5% chance of 50bp, against our 70% (same source). Futures imply about 3.2 hikes over 12 months, which is the risk to our dot-plot line (37.7%) and to the bonds bet's fourth kill criterion."
+},
+{
+"key": "2026-12-08-5",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 5,
+"text": "Nvidia had still not filed its 10-Q as of 7 Dec; the extension ends 9 Dec (our forecast 55.2%). Shares fell more than 5% on 7 Dec; Huang is reported to testify to the House Intelligence Committee this week ([CFO Dive](https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/), [note.com market recap](https://note.com/nk_advisory/n/ne75096d36fd7?hl=en), secondary)."
+},
+{
+"key": "2026-12-08-6",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 6,
+"text": "Markets on 7 Dec: S&P 500 -1.21% to 7,209.11, Nasdaq -1.74%; 10-year 5.01%; Brent $90.48, WTI $81.99 (same recap). Bonds (27) and airlines (28) bets unchanged; no kill criteria hit. Oracle sold about $10bn of shares to large investors (Bloomberg, via [Investing.com](https://investing.com/news/analyst-ratings/oracle-stock-buy-rating-reiterated-by-bofa-ahead-of-q2-results-93CH-5070452)), added as evidence for the capex-financing thesis (61, unchanged)."
+},
+{
+"key": "2026-12-08-7",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 7,
+"text": "Coming up: Fed (70%), dot plot (37.7%), Broadcom (74.8%, 64.6%), Adobe (80.0%, 80.0%) and the Nvidia 10-Q (55.2%) on 9 Dec; core CPI (75.5%) on 10 Dec; Oracle (71.8%, 76.7%, 61.1%) on 14 Dec. No action cards."
+},
+{
+"key": "2026-12-08-8",
+"date": "2026-12-08",
+"kind": "daily",
+"title": "8 December 2026",
+"rank": 8,
+"text": "Housekeeping: the GitHub snapshot job has not run since 6 Dec (no 7 or 8 Dec snapshot in the repository). No comments or edits from you on the Signal Desk docs."
+},
+{
 "key": "2026-12-07-1",
 "date": "2026-12-07",
 "kind": "daily",
@@ -254,62 +318,6 @@
 "title": "2 December 2026",
 "rank": 8,
 "text": "No kill criteria newly hit, no conviction changes, no action cards. No comments or edits from you on the Signal Desk docs."
-},
-{
-"key": "2026-12-01-1",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 1,
-"text": "No forecasts were due, so none resolved. Brier is unchanged at 0.162 on 73 resolved; recalibration unchanged at k 1.20, b 0.60. Four of today's open lines report after this run: euro-area flash HICP 4.0% or more (47.2%; consensus 3.9%, one tracker 3.7%) at 10:00 Dublin, ISM manufacturing 55.0 or more (55.7%; consensus 55.0) at 15:00, and MongoDB $780M or more (73.2%; consensus $762M) and Marvell $3.15B or more (87.2%; consensus $3.15B) after the US close."
-},
-{
-"key": "2026-12-01-2",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 2,
-"text": "Markets ended a weak November with a rebound on 30 Nov: S&P 500 +0.65% to 7,344.73, Nasdaq +1.45% to 24,479.21, Dow +0.10% to 50,823.73; the S&P 500 and Nasdaq still had their worst November since 2008. Alphabet rose 7.35% on AI search plans and Anthropic more than 15% ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/), [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/), secondary)."
-},
-{
-"key": "2026-12-01-3",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 3,
-"text": "The 10-year rose to 4.94% from about 4.84% on Friday, a small move against the bonds bet (27, unchanged; kill line 5.40% for three sessions). Brent's January contract expired at $95.66 while February fell to $90.44, a $5 gap between the first two months; airlines bet unchanged at 28."
-},
-{
-"key": "2026-12-01-4",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 4,
-"text": "Pre-registered 2 (calibrated k 1.20, b 0.60): Snowflake Q3 product revenue $1,620M or more on 2 Dec (guide $1,588-1,593M, +37-38%): raw 60%, calibrated 74.8% ([Snowflake Q2 release](https://finviz.com/news/388294/snowflake-reports-financial-results-for-the-second-quarter-of-fiscal-2027)). Initial jobless claims 200,000 or fewer on 3 Dec (consensus 195,000, prior 189,000): raw 65%, 79.3%."
-},
-{
-"key": "2026-12-01-5",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 5,
-"text": "Consensus still sits below several of this week's calibrated lines: ADP 80K against our 100K line (59.4%), payrolls about 90K against 100K (58.9%), unemployment 4.1% against our 4.2% line (58.9%) ([DayTradingToolkit](https://daytradingtoolkit.com/market-insights/weekly-market-insights-november-30-december-4-2026)). Friday's jobs report is the main test of the +0.60 offset."
-},
-{
-"key": "2026-12-01-6",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 6,
-"text": "No kill criteria newly hit, no conviction changes, no action cards."
-},
-{
-"key": "2026-12-01-7",
-"date": "2026-12-01",
-"kind": "daily",
-"title": "1 December 2026",
-"rank": 7,
-"text": "Housekeeping: no comments or edits from you on the Signal Desk docs. Today's GitHub snapshot (06:17 UTC) was not in the repository at 09:40 Dublin; the latest is from 30 Nov."
 },
 {
 "key": "2026-49-1",
