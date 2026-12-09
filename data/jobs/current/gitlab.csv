@@ -1,4 +1,5 @@
 job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_related
+8955474002,Associate Backend Engineer,,"Remote, United Kingdom",2026-12-09T10:55:24-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8955474002,software_engineering,junior,uk,False
 8771512002,"Backend Engineer, GitLab Orbit",,"Remote, Canada; Remote, United States",2026-11-20T11:49:04-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8771512002,software_engineering,mid_or_unknown,us,False
 8962191002,"Backend Engineer (Go), Primitives: Workflow Engine",,"Remote, United Kingdom",2026-12-01T04:33:59-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8962191002,software_engineering,mid_or_unknown,uk,False
 8704363002,"Backend Engineer (Python),AI Engineering: Agent Foundations",,"Remote, Canada; Remote, Poland; Remote, United Kingdom",2026-11-10T10:45:04-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8704363002,data_ai,mid_or_unknown,uk,True
@@ -6,8 +7,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8922427002,"Backend Engineer, Source Code: Repository Services (Ruby) ",,"Remote, Canada",2026-12-08T11:14:45-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8922427002,software_engineering,mid_or_unknown,remote,False
 8912709002,"BackendEngineer, Source Code: Repository Services (Ruby)",,"Remote, United Kingdom",2026-12-04T08:35:53-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8912709002,software_engineering,mid_or_unknown,uk,False
 8935315002,"Backend Engineer, Trusted Agentic Development",,"Remote, Poland",2026-12-03T12:15:11-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8935315002,software_engineering,mid_or_unknown,remote,True
-8532272002,Business Development Representative ,,"Remote, North America",2026-12-01T12:28:41-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8532272002,sales,mid_or_unknown,remote,False
 8532274002,Business Development Representative ,,"Remote, Ireland; Remote, Spain; Remote, United Kingdom",2026-12-01T12:29:11-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8532274002,sales,mid_or_unknown,ireland_other,False
+8532272002,Business Development Representative ,,"Remote, North America",2026-12-01T12:28:41-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8532272002,sales,mid_or_unknown,remote,False
 8959549002,"Business Development Representative, Australia	",,"Remote, Australia",2026-11-25T00:15:42-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8959549002,sales,mid_or_unknown,remote,False
 8950909002,"Business Development Representative, Japan",,Remote,2026-11-23T21:05:22-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8950909002,sales,mid_or_unknown,remote,False
 8932282002,"Business Development Representative, SLED - West",,"Remote, United States",2026-11-16T15:47:36-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8932282002,sales,mid_or_unknown,us,False
@@ -21,7 +22,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8962373002,"Commercial Account Executive, Named - East",,"Remote, United States",2026-12-03T16:09:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8962373002,sales,mid_or_unknown,us,False
 8592555002,"Commercial Account Executive, Named - West",,"Remote, United States",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8592555002,sales,mid_or_unknown,us,False
 8887241002,Commercial Account Executive - South Korea,,"Remote, South Korea",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8887241002,sales,mid_or_unknown,remote,False
-8904961002,"Contract Talent Acquisition Sourcer, Sales (APJ)",,"Remote, Singapore",2026-12-04T13:04:58-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8904961002,sales,mid_or_unknown,remote,False
 8872259002,Corporate Development Director,,"Remote, United States",2026-11-13T11:00:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8872259002,other,leadership,us,False
 8920912002,Customer Experience Enablement Lead,,"Remote, United States",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8920912002,other,senior,us,False
 8877426002,Customer Success Architect,,"Remote, United States",2026-11-16T18:42:19-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8877426002,customer_support,mid_or_unknown,us,False
@@ -48,6 +48,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8636648002," Engineering Manager, Dedicated Integrations",,"Remote, United Kingdom",2026-12-01T12:11:08-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8636648002,software_engineering,senior,uk,False
 8929723002,"Engineering Manager, Security Platform: Authentication",,"Bangalore, India",2026-11-27T06:51:42-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8929723002,software_engineering,senior,other,False
 8478405002,"Engineering Manager, SSCS: Supply Chain",,"Bangalore, India; Remote Ireland; Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",2026-11-25T04:28:50-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8478405002,software_engineering,senior,ireland_other,False
+8586632002,"Engineering Manager, Switchboard",,"Remote, United Kingdom",2026-12-09T11:10:20-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8586632002,software_engineering,senior,uk,False
 8640151002,Enterprise Account Executive - Singapore ,,"Remote, Singapore",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8640151002,sales,mid_or_unknown,remote,False
 8887322002,Enterprise Account Executive - South Korea,,"Remote, South Korea",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8887322002,sales,mid_or_unknown,remote,False
 8940982002,"Enterprise Applications Developer, Enterprise AI",,"Bangalore, India",2026-12-01T07:37:56-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8940982002,data_ai,mid_or_unknown,other,True
@@ -57,8 +58,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8940703002,"Executive Assistant, Office of the CTO ",,"Remote, Canada; Remote, United States",2026-11-30T15:02:54-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8940703002,people_admin,mid_or_unknown,us,False
 8948559002,"Executive Assistant, Product and Marketing",,"Remote, Canada; Remote, United States",2026-11-30T15:02:33-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8948559002,marketing_content,mid_or_unknown,us,False
 8884627002,Field CTO ,,"Remote, Australia; Remote, Singapore",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8884627002,other,mid_or_unknown,remote,False
-8698330002,"Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",,"Remote, Canada",2026-12-07T18:48:55-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8698330002,data_ai,mid_or_unknown,remote,True
+8698330002,"Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",,"Remote, Canada",2026-12-09T08:33:57-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8698330002,data_ai,mid_or_unknown,remote,True
 8968064002,Incident & Escalation Lead- Enterprise Customers   ,,"Remote, Australia",2026-12-06T23:15:15-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8968064002,other,senior,remote,False
+8973111002,Intermediate Backend Engineer,,"Remote, Israel",2026-12-09T10:58:55-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8973111002,software_engineering,mid_or_unknown,remote,False
+8955478002,Intermediate Backend Engineer,,"Remote, Poland",2026-12-09T13:08:50-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8955478002,software_engineering,mid_or_unknown,remote,False
+8955470002,Intermediate Backend Engineer,,"Remote, United Kingdom",2026-12-08T19:03:01-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8955470002,software_engineering,mid_or_unknown,uk,False
+8952867002,Intermediate Backend Engineer,,"Remote, Canada; Remote, United States",2026-12-08T16:24:49-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8952867002,software_engineering,mid_or_unknown,us,False
 8950620002,"Intermediate Backend Engineer, Abuse Engineering",,"Remote, Canada",2026-11-30T16:09:29-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8950620002,software_engineering,mid_or_unknown,remote,False
 8773028002,"Intermediate Backend Engineer, Pipeline Authoring",,"Remote, Poland",2026-12-04T04:17:03-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8773028002,software_engineering,mid_or_unknown,remote,False
 8890971002,"Intermediate Backend Engineer , Security Factory",,"Bangalore, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8890971002,software_engineering,mid_or_unknown,other,False
@@ -75,10 +80,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8860275002,Major Account Executive Netherlands,,"Remote, Netherlands",2026-11-25T06:28:16-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8860275002,sales,mid_or_unknown,remote,False
 8860271002,"Major Account Executive, UK Public Sector",,"Remote, United Kingdom",2026-11-25T06:46:32-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8860271002,sales,mid_or_unknown,uk,False
 8861795002,"Manager, Assigned Support Engineering (EMEA)",,"Remote, United Kingdom",2026-12-01T12:21:51-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8861795002,software_engineering,senior,uk,False
-8940626002,"Manager, Corporate Security - Platform Security ",,"Remote, United States",2026-11-20T17:10:19-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8940626002,other,senior,us,False
 8916753002,"Manager, Professional Services Engineers, EMEA",,"Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",2026-11-23T05:32:55-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8916753002,software_engineering,senior,ireland_other,False
 8922862002,"Manager, Sales Recruiting (AMER)",,"Remote, United States",2026-11-30T16:43:46-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8922862002,sales,senior,us,False
 8963537002,"Manager, SMB Regional Sales",,"Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",2026-12-07T13:40:50-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8963537002,sales,senior,ireland_other,False
+8970783002,"Manager, Solutions Architects LATAM ",,"Remote, Brazil",2026-12-09T11:17:20-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8970783002,other,senior,remote,False
 8928325002,"Manager, SOX PMO - Business Process ",,"Remote, Canada; Remote, India; Remote, United States",2026-11-30T15:03:30-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8928325002,other,senior,us,False
 8877510002,"Manager, Support Engineering (AMER)",,"Remote, Canada; Remote, United States",2026-12-01T12:23:50-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8877510002,software_engineering,senior,us,False
 8710061002,Migration Engineer - GitLab Dedicated,,"Remote, United States",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8710061002,software_engineering,mid_or_unknown,us,False
@@ -93,18 +98,18 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8957104002,Principal Revenue Strategist,,"Remote, Canada",2026-11-20T14:10:21-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8957104002,other,senior,remote,False
 8935860002,Principal Revenue Strategist ,,"Remote, United States",2026-11-20T14:09:32-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8935860002,other,senior,us,False
 8927630002,"Principal Security GRC Manager, Legal Assurance (USA)",,"Remote, United States",2026-11-20T17:09:28-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8927630002,legal,senior,us,False
-8731718002,Principal Security Researcher,,"Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",2026-11-20T17:09:54-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8731718002,other,senior,uk,False
 8642786002,Principal Strategic Sourcing Lead - Technology,,"Remote, United States",2026-11-09T20:12:18-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8642786002,other,senior,us,False
 8693068002,Principal Technical Program Manager,,"Remote, Canada; Remote, United States",2026-11-30T15:04:46-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8693068002,other,senior,us,False
 8929468002,"Professional Services, Program Manager",,"Remote, United States",2026-11-20T14:05:29-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8929468002,other,senior,us,False
 8957093002,"Professional Services, Program Manager",,"Remote, Canada",2026-11-20T14:05:59-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8957093002,other,senior,remote,False
-8961873002,"Professional Services Technical Architect, EMEA",,"Remote, France; Remote, Spain",2026-12-03T10:12:23-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8961873002,other,mid_or_unknown,remote,False
+8961873002,"Professional Services Technical Architect, EMEA",,"Remote, France; Remote, Spain",2026-12-09T06:37:56-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8961873002,other,mid_or_unknown,remote,False
 8957054002,Professional Services Technical Architect - West,,"Remote, Canada",2026-11-20T13:54:40-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8957054002,other,mid_or_unknown,remote,False
 8857335002,Professional Services Technical Architect - West ,,"Remote, United States",2026-11-20T13:53:40-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8857335002,other,mid_or_unknown,us,False
 8891730002,"Public Sector Account Executive, Canada - Local Governments",,"Remote, Canada",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8891730002,sales,mid_or_unknown,remote,False
 8814596002,Public Sector Enablement Lead,,"Remote, United States",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8814596002,other,senior,us,False
 8876823002,Public Sector Strategic Account Executive - Brazil,,"Remote, Brazil",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8876823002,sales,mid_or_unknown,remote,False
 8737840002,"Public Sector Strategic Account Executive, DoW",,"Remote, United States",2026-11-20T11:43:32-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8737840002,sales,mid_or_unknown,us,False
+8970804002,Quality Assurance Engineer,,"Bangalore, India",2026-12-09T05:42:50-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8970804002,software_engineering,mid_or_unknown,other,False
 8912969002,"Recruiter, GTM (EMEA)",,"Remote Ireland; Remote, Netherlands; Remote, United Kingdom",2026-12-01T13:06:23-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8912969002,people_admin,mid_or_unknown,ireland_other,False
 8912848002,"Recruiter, R&D (AMER)",,"Remote, Canada; Remote, United States",2026-11-23T17:59:38-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8912848002,people_admin,mid_or_unknown,us,False
 8956660002,"Recruiter, R&D (APJ)",,"Bangalore, India",2026-11-24T12:24:14-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8956660002,people_admin,mid_or_unknown,other,False
@@ -127,12 +132,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8709925002,Senior Assigned Support Engineer (AMER),,"Remote, Canada; Remote, United States",2026-12-01T12:24:31-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8709925002,software_engineering,senior,us,False
 8918853002,Senior Assigned Support Engineer-(Designated / Premier Support),,"Bangalore, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8918853002,software_engineering,senior,other,False
 8701290002,Senior Assigned Support Engineer (EMEA),,"Remote, United Kingdom",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8701290002,software_engineering,senior,uk,False
+8955472002,Senior Backend Engineer,,"Remote, United Kingdom",2026-12-09T10:57:21-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8955472002,software_engineering,senior,uk,False
+8955480002,Senior Backend Engineer,,"Remote, Poland",2026-12-09T13:07:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8955480002,software_engineering,senior,remote,False
 8689243002,"Senior Backend Engineer, Core DevOps",,"Remote, United Kingdom",2026-11-17T16:01:06-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8689243002,software_engineering,senior,uk,False
 8687958002,"Senior Backend Engineer, Core DevOps: Artifact Central",,"Remote, United States",2026-11-18T09:53:43-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8687958002,software_engineering,senior,us,False
 8750842002,"Senior Backend Engineer, Platform Enablement",,"Remote, United States",2026-12-01T12:09:57-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8750842002,software_engineering,senior,us,False
 8922013002,"Senior Data Scientist, Enterprise Analytics",,"Remote, Canada; Remote, United States",2026-11-26T19:42:26-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8922013002,data_ai,senior,us,False
 8838202002,Senior Developer Advocate,,"Remote, Canada; Remote, United States",2026-11-20T11:55:47-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8838202002,software_engineering,senior,us,False
-8926435002,"Senior Ecosystems Sales Manager: Scale, India",,"Remote, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8926435002,sales,senior,remote,False
 8937862002,"Senior Engagement Manager - Professional Services Sales,  EMEA",,"Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",2026-11-23T05:33:38-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8937862002,sales,senior,ireland_other,False
 8725981002,"Senior Engagement Manager, PS Sales - DACH ",,"Remote, Austria; Remote, Germany",2026-11-15T03:21:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8725981002,sales,senior,remote,False
 8954207002,"Senior Executive Assistant, Office of the CRO (EST / CST)",,"Remote, United States",2026-11-23T18:11:41-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8954207002,people_admin,senior,us,False
@@ -145,7 +151,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8974924002,"Senior Manager, Global Events",,"Remote, United Kingdom",2026-12-07T18:19:36-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8974924002,other,senior,uk,False
 8909192002,"Senior Manager, Total Rewards Operations",,"Remote, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8909192002,other,senior,remote,False
 8863314002,"Senior Partner Solutions Manager, Strategic Partnerships",,"Remote, Canada; Remote, India; Remote, United States",2026-12-07T13:45:32-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8863314002,other,senior,us,False
-8882519002,"Senior People Business Partner, Engineering",,"Remote, United States",2026-11-30T16:45:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8882519002,software_engineering,senior,us,False
 8894806002,"Senior Product Manager, Switchboard",,"Remote, United States",2026-11-23T11:18:54-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8894806002,product_management,senior,us,False
 8920764002,"Senior Professional Services Engineer - Charlotte, NC",,"Remote, United States",2026-11-18T12:52:11-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8920764002,software_engineering,senior,us,False
 8859657002,"Senior Professional Services Engineer, Japan",,"Remote, Japan",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8859657002,software_engineering,senior,remote,False
@@ -157,7 +162,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8957653002,"Senior Recruiter, Product",,"Remote, United States",2026-12-01T11:38:40-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8957653002,people_admin,senior,us,False
 8945990002,"Senior Recruiter, Public Sector GTM",,"Remote, United States",2026-11-18T20:54:18-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8945990002,people_admin,senior,us,False
 8957660002,"Senior Recruiter, Security",,"Remote, United States",2026-12-01T11:39:53-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8957660002,people_admin,senior,us,False
-8846304002,Senior Security Risk Engineer,,"Remote, Canada; Remote, United States",2026-11-20T17:08:34-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8846304002,software_engineering,senior,us,False
 8738179002,"Senior Software Engineer, Security Factory: Code Security",,"Remote, Canada; Remote, United States",2026-12-01T21:28:16-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8738179002,software_engineering,senior,us,False
 8878486002,"Senior Software Engineer, SSCS : Authentication",,"Bangalore, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8878486002,software_engineering,senior,other,False
 8731996002,Senior Solutions Architect,,"Bangalore, India",2026-11-06T15:25:07-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8731996002,other,senior,other,False
@@ -180,7 +184,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8692880002,Senior Support Engineer,,"Remote, South Korea",2026-11-25T20:33:55-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8692880002,software_engineering,senior,remote,False
 8949468002,Senior TA Operations Specialist,,"Remote, United States",2026-11-23T18:25:08-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8949468002,other,senior,us,False
 8937275002,"Senior Threat Research Engineer, Security Factory: Threat Research",,"Remote, Israel; Remote, Poland; Remote, United Kingdom",2026-12-03T04:21:16-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8937275002,software_engineering,senior,uk,False
-8928762002,"Senior Website Manager, about.gitlab.com",,"Remote, Canada; Remote, United States",2026-11-20T11:56:01-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8928762002,other,senior,us,False
 8973337002,"Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",,"Remote, Canada",2026-12-04T17:25:47-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8973337002,software_engineering,senior,remote,False
 8623389002,"Site Reliability Engineer, Infrastructure Platforms —(Intermediate to Staff)",,"Remote, US",2026-12-04T17:25:47-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8623389002,software_engineering,senior,us,False
 8773546002,"Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)",,Remote,2026-12-08T11:58:52-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8773546002,software_engineering,senior,remote,False
@@ -197,6 +200,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8689236002,"Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",,"Remote, United States",2026-11-20T11:47:47-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8689236002,software_engineering,senior,us,False
 8770702002,"Staff Backend Engineer, Database Automation (Go)",,"Remote, Canada; Remote, United States",2026-11-20T11:49:23-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8770702002,software_engineering,senior,us,False
 8926105002,"Staff Backend Engineer, Performance Enablement",,"Remote, Poland",2026-11-12T09:14:54-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8926105002,software_engineering,senior,remote,False
+8965472002,"Staff Backend Engineer, SF Extensibility and Ecosystem",,"Remote, United Kingdom",2026-12-09T12:04:00-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8965472002,software_engineering,senior,uk,False
+8965449002,"Staff Backend Engineer, Unified Search and Query API",,"Remote, United States",2026-12-09T12:07:18-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8965449002,software_engineering,senior,us,False
 8909618002,"Staff Product Manager, Agentic Planning",,"Remote, United States",2026-11-23T11:19:34-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8909618002,product_management,senior,us,True
 8920177002,"Staff Regional Marketing Manager, West",,"Remote, Canada; Remote, United States",2026-11-20T11:55:14-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8920177002,marketing_content,senior,us,False
 8970034002,"Staff Security Engineer, IAM",,"Remote, Canada; Remote, United States",2026-12-07T16:21:02-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8970034002,software_engineering,senior,us,False
