@@ -2946,3 +2946,26 @@ forecasts:
     guidance: Oracle's Q2 FY27 earnings release. Yes if stated RPO is $700B or more. Q1 baseline https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/
   status: open
   outcome: null
+- id: EV-20261216-UK-1
+  kind: event
+  thesis: uk-large-caps-tech-hedge
+  event_date: '2026-12-16'
+  statement: UK CPI 12-month rate for November 2026 (ONS, 16 Dec 07:00) is 3.6% or higher
+  probability_raw: 0.6
+  probability: 0.718
+  reasoning: October was 3.6%. November 2025 CPI fell 0.2% m/m, so that month drops out of the annual rate and the rate
+    holds or rises unless November 2026 also falls about 0.2% m/m; November m/m was +0.1% in 2024 and -0.2% in 2025.
+    No published consensus found; motor fuels were +33.2% y/y in October.
+  expected: About 3.6-3.8%
+  implications:
+    if_yes: Keeps a further BoE hike and high gilt yields in play; raises the risk to the 10-year gilt kill line (6.0%)
+    if_no: Inflation easing, less pressure for more BoE hikes; mildly supportive of UK domestic earners
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-09'
+  resolves_by: '2026-12-17'
+  resolution:
+    method: judged
+    guidance: ONS Consumer price inflation, UK, November 2026 bulletin. Yes if the CPI 12-month rate is 3.6% or higher. Release
+      https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries ; base month https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2025/pdf
+  status: open
+  outcome: null

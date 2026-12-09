@@ -1,11 +1,5 @@
 [
 {
-"key": "hy_spread|2023-12-08",
-"id": "hy_spread",
-"date": "2023-12-08",
-"value": 3.75
-},
-{
 "key": "hy_spread|2023-12-15",
 "id": "hy_spread",
 "date": "2023-12-15",
@@ -939,13 +933,13 @@
 "key": "hy_spread|2026-12-04",
 "id": "hy_spread",
 "date": "2026-12-04",
-"value": 3.48
+"value": 3.55
 },
 {
-"key": "hy_spread|2026-12-03|last",
+"key": "hy_spread|2026-12-07|last",
 "id": "hy_spread",
-"date": "2026-12-03",
-"value": 3.48
+"date": "2026-12-07",
+"value": 3.63
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -2178,9 +2172,9 @@
 "value": 0.22
 },
 {
-"key": "curve_10y2y|2026-12-04|last",
+"key": "curve_10y2y|2026-12-07|last",
 "id": "curve_10y2y",
-"date": "2026-12-04",
+"date": "2026-12-07",
 "value": 0.22
 },
 {
@@ -3411,13 +3405,13 @@
 "key": "ust10y|2026-12-04",
 "id": "ust10y",
 "date": "2026-12-04",
-"value": 5.08
+"value": 5.01
 },
 {
-"key": "ust10y|2026-12-03|last",
+"key": "ust10y|2026-12-04|last",
 "id": "ust10y",
-"date": "2026-12-03",
-"value": 5.08
+"date": "2026-12-04",
+"value": 5.01
 },
 {
 "key": "inflation_5y5y|2023-01-06",
@@ -4650,10 +4644,10 @@
 "value": 2.1
 },
 {
-"key": "inflation_5y5y|2026-12-04|last",
+"key": "inflation_5y5y|2026-12-07|last",
 "id": "inflation_5y5y",
-"date": "2026-12-04",
-"value": 2.1
+"date": "2026-12-07",
+"value": 2.13
 },
 {
 "key": "brent|2023-01-06",
@@ -9585,19 +9579,19 @@
 "key": "vix|2026-11-27",
 "id": "vix",
 "date": "2026-11-27",
-"value": 23.81
+"value": 23.76
 },
 {
 "key": "vix|2026-12-04",
 "id": "vix",
 "date": "2026-12-04",
-"value": 18.46
+"value": 21.67
 },
 {
-"key": "vix|2026-12-03|last",
+"key": "vix|2026-12-07|last",
 "id": "vix",
-"date": "2026-12-03",
-"value": 18.46
+"date": "2026-12-07",
+"value": 23.26
 },
 {
 "key": "margin_debt_yoy|2026-10-02",
