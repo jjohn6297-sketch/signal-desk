@@ -15,23 +15,25 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8178696,"Director of Sales, Europe",,"United Kingdom, Remote",2026-12-09T04:08:10-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8178696,sales,leadership,uk,False
 8245407,"Director of Sales, Europe",,"Germany, Remote",2026-12-09T04:07:53-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8245407,sales,leadership,remote,False
 8249630,"Director of Software Engineering, Analytics",,"Arlington, VA; Denver, CO",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8249630,software_engineering,leadership,us,False
-7907733,Electrical Engineer,,"San Francisco, CA",2026-12-07T18:00:32-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7907733,software_engineering,mid_or_unknown,us,False
 8221862,Electrical Engineer,,"San Francisco, CA",2026-12-07T17:59:43-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8221862,software_engineering,mid_or_unknown,us,False
+7907733,Electrical Engineer,,"San Francisco, CA",2026-12-07T18:00:32-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7907733,software_engineering,mid_or_unknown,us,False
 8407489,Employment Counsel,,"San Francisco, CA",2026-12-08T14:01:03-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8407489,legal,mid_or_unknown,us,False
-8258316,EU Regulatory Licensing & Spectrum Manager,,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8258316,other,senior,other,False
 8258424,EU Regulatory Licensing & Spectrum Manager,,"Haarlem, Netherlands",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8258424,other,senior,other,False
+8258316,EU Regulatory Licensing & Spectrum Manager,,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8258316,other,senior,other,False
 8345709,"FP&A Manager, Commercial & Marketing",,"San Francisco, CA",2026-11-20T20:14:33-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8345709,accounting_finance,senior,us,False
 8337790,Geospatial Data Scientist,,"Arlington, VA",2026-12-03T17:04:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8337790,data_ai,mid_or_unknown,us,False
 8431599,Global Head of Customer Services (VP),,"Arlington, VA",2026-12-08T15:28:10-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8431599,customer_support,leadership,us,False
+8460727,"Intern, Content Marketing (Customer Storytelling)",,"San Francisco, CA",2026-12-10T17:19:50-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8460727,marketing_content,intern,us,False
+8458747,"Intern, Finance & Accounting",,"San Francisco, CA",2026-12-10T15:15:50-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8458747,accounting_finance,intern,us,False
 8458233,"Intern, Inventory and Procurement Operations",,"San Francisco, CA",2026-12-08T17:52:53-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8458233,other,intern,us,False
+8458229,"Intern, Spacecraft Systems Engineering",,"San Francisco, CA",2026-12-10T10:53:34-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8458229,software_engineering,intern,us,False
 8211718,Inventory Analyst,,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8211718,other,mid_or_unknown,us,False
 8354040,Inventory Operations Specialist,,"San Francisco, CA",2026-11-17T14:00:24-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8354040,other,mid_or_unknown,us,False
 8353172,Manufacturing Engineer,,"San Francisco, CA",2026-11-13T20:03:57-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8353172,software_engineering,mid_or_unknown,us,False
 8354045,Materials Coordinator,,"San Francisco, CA",2026-11-17T14:00:07-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8354045,other,mid_or_unknown,us,False
-8394110,Mission Operations Training Specialist,,"United Arab Emirates, Remote",2026-11-24T09:04:22-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8394110,other,mid_or_unknown,remote,False
 7476623,Opto-Mechanical Engineer,,"United States, Remote",2026-11-30T12:03:28-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7476623,software_engineering,mid_or_unknown,us,False
-8140278,PCB Design Engineer,,"United States, Remote",2026-12-09T15:08:14-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8140278,software_engineering,mid_or_unknown,us,False
 8470546,PCB Design Engineer,,"Canada, Remote",2026-12-09T15:10:10-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8470546,software_engineering,mid_or_unknown,remote,False
+8140278,PCB Design Engineer,,"United States, Remote",2026-12-09T15:08:14-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8140278,software_engineering,mid_or_unknown,us,False
 8226128,"Program Manager, German Civil Government",,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8226128,other,senior,other,False
 8204476,Sales Development Representative,,"Berlin, Germany",2026-11-19T13:18:49-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8204476,sales,mid_or_unknown,other,False
 8094173,"Sales Development Representative, North America Civil Government",,"San Francisco, CA",2026-11-16T12:37:37-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8094173,sales,mid_or_unknown,us,False
@@ -50,50 +52,50 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8291896,Senior Flight Software Engineer,,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8291896,software_engineering,senior,us,False
 8231897,"Senior Forward Deployment Engineer, Strategic Customer Engagements U.S.",,"Washington, D.C.",2026-11-04T16:30:51-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8231897,software_engineering,senior,us,False
 7527437,Senior FP&A Revenue Manager,,"United States, Remote ",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7527437,accounting_finance,senior,us,False
-8128479,Senior General Ledger Accountant / Bilanzbuchhalter (m/w/f),,"Berlin, Germany",2026-11-16T05:17:39-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8128479,accounting_finance,senior,other,False
+8185816,Senior Identity Platform Engineer,,"Ljubljana, Slovenia",2026-11-05T06:50:21-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8185816,software_engineering,senior,other,False
 8276008,Senior Identity Platform Engineer,,"Haarlem, Netherlands",2026-11-05T06:50:23-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8276008,software_engineering,senior,other,False
 8276009,Senior Identity Platform Engineer,,"Berlin, Germany",2026-11-05T06:50:25-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8276009,software_engineering,senior,other,False
-8185816,Senior Identity Platform Engineer,,"Ljubljana, Slovenia",2026-11-05T06:50:21-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8185816,software_engineering,senior,other,False
 8223348,Senior Infrastructure Solutions Engineer,,"Germany, Remote",2026-12-08T07:35:54-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8223348,software_engineering,senior,remote,False
 8226246,Senior Infrastructure Solutions Engineer,,"Netherlands, Remote",2026-12-08T07:36:14-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8226246,software_engineering,senior,remote,False
 8226250,Senior Infrastructure Solutions Engineer,,"Slovenia, Remote",2026-12-08T07:36:26-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8226250,software_engineering,senior,remote,False
 8302862,Senior IT Audit Analyst ,,"San Francisco, CA",2026-12-03T16:45:11-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8302862,accounting_finance,senior,us,False
-8414721,"Senior Product Manager, Civil Government Solutions",,"Berlin, Germany",2026-12-02T11:57:49-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8414721,product_management,senior,other,False
+8412678,"Senior Manufacturing Production Manager, Optical Payloads",,"Tucson, AZ",2026-12-10T14:08:48-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8412678,other,senior,other,False
 8429118,"Senior Product Manager, Civil Government Solutions",,"Ljubljana, Slovenia",2026-12-02T11:58:15-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429118,product_management,senior,other,False
-8429119,"Senior Product Manager, Civil Government Solutions",,"Graz, Austria",2026-12-02T11:58:33-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429119,product_management,senior,other,False
+8414721,"Senior Product Manager, Civil Government Solutions",,"Berlin, Germany",2026-12-02T11:57:49-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8414721,product_management,senior,other,False
 8429117,"Senior Product Manager, Civil Government Solutions",,"Haarlem, Netherlands",2026-12-02T11:58:02-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429117,product_management,senior,other,False
-8288673,"Senior Product Manager, Sovereign & Hybrid Deployments",,"Ljubljana, Slovenia",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8288673,product_management,senior,other,False
+8429119,"Senior Product Manager, Civil Government Solutions",,"Graz, Austria",2026-12-02T11:58:33-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429119,product_management,senior,other,False
 8284784,"Senior Product Manager, Sovereign & Hybrid Deployments",,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8284784,product_management,senior,other,False
 8287081,"Senior Product Manager, Sovereign & Hybrid Deployments",,"Haarlem, Netherlands",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8287081,product_management,senior,other,False
+8288673,"Senior Product Manager, Sovereign & Hybrid Deployments",,"Ljubljana, Slovenia",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8288673,product_management,senior,other,False
 8350905,Senior Security Engineer,,"United States, Remote",2026-11-20T19:18:23-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8350905,software_engineering,senior,us,False
 8106198,Senior Site Reliability Engineer,,"US, Remote; Canada, Remote",2026-11-13T11:04:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8106198,software_engineering,senior,us,False
 8255417,  Senior Software Engineer,,"Ljubljana, Slovenia",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8255417,software_engineering,senior,other,False
-8346050,Senior Software Engineer,,"Graz, Austria",2026-11-06T06:54:40-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8346050,software_engineering,senior,other,False
 8337803,Senior Software Engineer,,"Ljubljana, Slovenia",2026-11-06T06:54:37-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8337803,software_engineering,senior,other,False
+8346050,Senior Software Engineer,,"Graz, Austria",2026-11-06T06:54:40-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8346050,software_engineering,senior,other,False
 8396492,"Senior Software Engineer, Platform",,"Canada, Remote",2026-11-25T12:31:51-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8396492,software_engineering,senior,remote,False
-8154780,"Senior Software Engineer, Storage Infrastructure",,"United States, Remote",2026-12-08T14:34:43-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8154780,software_engineering,senior,us,False
 8160294,"Senior Software Engineer, Storage Infrastructure",,"Canada, Remote",2026-12-08T14:34:46-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8160294,software_engineering,senior,remote,False
+8154780,"Senior Software Engineer, Storage Infrastructure",,"United States, Remote",2026-12-08T14:34:43-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8154780,software_engineering,senior,us,False
 8412633,"Senior Solutions Architect I, Pre-Sales",,"Italy, Remote",2026-12-09T07:35:27-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8412633,sales,senior,remote,False
 8394389,"Senior Solutions Architect I, Pre-Sales - UK Defence & Intelligence",,"United Kingdom, Remote",2026-11-23T05:46:23-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8394389,sales,senior,uk,False
-8240591,"Senior Solutions Architect I, Pre-Sales - US Government Defense & Intelligence",,"Arlington, VA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8240591,sales,senior,us,False
 8188420,"Senior Solutions Architect I, Pre-Sales - US Government Defense & Intelligence",,"Arlington, VA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8188420,sales,senior,us,False
-8221584,Senior Spacecraft Systems Engineer,,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8221584,software_engineering,senior,us,False
+8240591,"Senior Solutions Architect I, Pre-Sales - US Government Defense & Intelligence",,"Arlington, VA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8240591,sales,senior,us,False
 7774850,Senior Spacecraft Systems Engineer,,"San Francisco, CA",2026-12-07T18:13:26-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7774850,software_engineering,senior,us,False
+8221584,Senior Spacecraft Systems Engineer,,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8221584,software_engineering,senior,us,False
 8211706,"Senior Space Systems Engineer, Mission Optimization",,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8211706,software_engineering,senior,other,False
 8410942,Senior Structural Analyst,,"United States, Remote",2026-12-08T17:27:46-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8410942,other,senior,us,False
 8306456,"Senior Technical Program Manager, Solutions",,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8306456,other,senior,other,False
-8233192,Software Engineer,,"Haarlem, Netherlands",2026-12-08T07:38:44-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8233192,software_engineering,mid_or_unknown,other,False
-8190766,Software Engineer,,"Berlin, Germany",2026-12-08T07:38:34-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8190766,software_engineering,mid_or_unknown,other,False
 8233193,Software Engineer,,"Ljubljana, Slovenia",2026-12-08T07:38:59-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8233193,software_engineering,mid_or_unknown,other,False
+8233192,Software Engineer,,"Haarlem, Netherlands",2026-12-08T07:38:44-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8233192,software_engineering,mid_or_unknown,other,False
 8337813,Software Engineer,,"Berlin, Germany",2026-11-05T08:54:47-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8337813,software_engineering,mid_or_unknown,other,False
 8345618,Software Engineer,,"Ljubljana, Slovenia",2026-11-05T08:54:50-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8345618,software_engineering,mid_or_unknown,other,False
-8429373,"Software Engineer, Missions Software",,"Canada, Remote",2026-12-03T17:46:14-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429373,software_engineering,mid_or_unknown,remote,False
+8190766,Software Engineer,,"Berlin, Germany",2026-12-08T07:38:34-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8190766,software_engineering,mid_or_unknown,other,False
 8414742,"Software Engineer, Missions Software",,"United States, Remote",2026-12-03T17:46:11-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8414742,software_engineering,mid_or_unknown,us,False
-7555019,"Software Engineer, Platform Operations (Kubernetes)",,"United States, Remote",2026-12-07T18:03:01-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7555019,software_engineering,mid_or_unknown,us,False
+8429373,"Software Engineer, Missions Software",,"Canada, Remote",2026-12-03T17:46:14-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8429373,software_engineering,mid_or_unknown,remote,False
 7593419,"Software Engineer, Platform Operations (Kubernetes)",,"Canada, Remote",2026-12-07T18:04:16-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7593419,software_engineering,mid_or_unknown,remote,False
+7555019,"Software Engineer, Platform Operations (Kubernetes)",,"United States, Remote",2026-12-07T18:03:01-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7555019,software_engineering,mid_or_unknown,us,False
 7377994,Solutions Architect Deployment Strategist,,"Abu Dhabi, UAE",2026-11-25T03:48:11-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7377994,other,mid_or_unknown,other,False
-8161967,"Solutions Architect I, Professional Services",,"Berlin, Germany",2026-11-30T08:21:09-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8161967,other,mid_or_unknown,other,False
 8239815,"Solutions Architect I, Professional Services",,"Arlington, VA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8239815,other,mid_or_unknown,us,False
+8161967,"Solutions Architect I, Professional Services",,"Berlin, Germany",2026-11-30T08:21:09-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8161967,other,mid_or_unknown,other,False
 8393040,Spacecraft Propulsion Engineer,,"San Francisco, CA",2026-12-03T10:00:59-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8393040,software_engineering,mid_or_unknown,us,False
 8302165,Space Systems Engineer,,"San Francisco, CA",2026-11-19T17:48:06-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8302165,software_engineering,mid_or_unknown,us,False
 8276027,"Space Systems Engineer, Space Operations",,"San Francisco, CA",2026-11-06T14:21:10-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8276027,software_engineering,mid_or_unknown,us,False
@@ -104,12 +106,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8263932,Supply Chain Analyst - Data and Controls,,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8263932,other,mid_or_unknown,us,False
 8289157,"Supply Chain Manager, Procurement & Logistics Operations",,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8289157,other,senior,other,False
 8224148,"Tech Lead, System Validation",,"San Francisco, CA",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8224148,other,senior,us,False
+8457455,Technical Export Compliance Engineer,,"United States, Remote",2026-12-09T16:48:27-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8457455,software_engineering,mid_or_unknown,us,False
 8396499,"Technical Program Manager, Solutions",,"Ljubljana, Slovenia",2026-11-24T05:51:54-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8396499,other,senior,other,False
 8042428,Technical Support Engineer III,,"Berlin, Germany",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8042428,software_engineering,mid_or_unknown,other,False
 7704446,US Army Account Executive,,"Washington, D.C.",2026-11-04T13:44:08-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/7704446,sales,mid_or_unknown,us,False
-8167760,Vice President Defense and Intelligence Engineering,,"Denver, CO",2026-11-30T15:08:30-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8167760,software_engineering,leadership,us,False
-8165021,Vice President Defense and Intelligence Engineering,,"Arlington, VA",2026-11-30T15:08:28-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8165021,software_engineering,leadership,us,False
 8163185,Vice President Defense and Intelligence Engineering,,"San Francisco, CA",2026-11-30T15:08:26-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8163185,software_engineering,leadership,us,False
+8165021,Vice President Defense and Intelligence Engineering,,"Arlington, VA",2026-11-30T15:08:28-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8165021,software_engineering,leadership,us,False
+8167760,Vice President Defense and Intelligence Engineering,,"Denver, CO",2026-11-30T15:08:30-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8167760,software_engineering,leadership,us,False
 8396468,"Working Student, Export Control/ International Trade Compliance (m/f/d)",,"Berlin, Germany",2026-12-04T04:44:01-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8396468,legal,mid_or_unknown,other,False
 8164904,"Working Student, Professional Services",,"Berlin, Germany",2026-12-04T04:42:30-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8164904,other,mid_or_unknown,other,False
 8287776,"Working Student, SpaceOps",,"Berlin, Germany",2026-12-04T04:45:42-05:00,https://job-boards.greenhouse.io/planetlabs/jobs/8287776,other,mid_or_unknown,other,False

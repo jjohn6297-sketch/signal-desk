@@ -22,7 +22,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8201668,Industry Manager II,,"Toronto, ON, CA",2026-12-04T12:16:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8201668,other,senior,us,False
 8219728,"Lead Ads Product Marketing Manager, RMNs & CPG",,"San Francisco, CA, US; Remote, US",2026-11-30T12:55:28-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8219728,marketing_content,senior,us,False
 8268340,Lead Art Director,,"London, UK",2026-11-25T13:55:47-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8268340,other,leadership,uk,False
-8384909,"Lead Client Partner, Retail (12 month fixed-term)",,"Toronto, ON, CA",2026-11-16T13:06:01-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8384909,other,senior,us,False
 8268344,Lead Copywriter,,"London, UK",2026-11-25T13:55:47-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8268344,marketing_content,senior,uk,False
 8239002,Lead Industry Manager,,"Singapore, SG",2026-11-10T02:35:56-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8239002,other,senior,other,False
 7678354,Lead Industry Manager,,"Dublin, Ireland",2026-11-25T13:55:46-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7678354,other,senior,dublin,False
@@ -42,11 +41,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7683981,"Principal Engineer, Big Data Platform",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7683981,software_engineering,senior,us,False
 8386360,"Principal Machine Learning Engineer, Ads Quality",,"San Francisco, CA, US; Palo Alto, CA, US",2026-11-30T14:20:36-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8386360,data_ai,senior,us,True
 7685466,"Principal Software Engineer, ML & Media Infra",,"Palo Alto, CA; US;  San Francisco, CA, US",2026-11-06T16:55:09-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7685466,data_ai,senior,us,True
-8312674,Programmatic Ads Sales Lead,,"Chicago, IL, US ; New York, NY, US",2026-11-20T13:43:59-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8312674,sales,senior,us,False
 8129654,Programmatic Ads Sales Lead,,"Chicago, IL, US",2026-11-06T16:55:10-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8129654,sales,senior,us,False
+8312674,Programmatic Ads Sales Lead,,"Chicago, IL, US ; New York, NY, US",2026-11-20T13:43:59-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8312674,sales,senior,us,False
 8214783,Sales Analytics Intern 2027 (USA),,"San Francisco, CA, US; Remote, US",2026-11-12T14:42:59-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8214783,sales,intern,us,False
 8450284,Senior Client Account Manager  (eCommerce) - Greater China Region,,"Singapore, SG",2026-12-05T08:30:44-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8450284,other,senior,other,False
-8324804,"Senior Lead Client Partner, Beauty",,"New York, NY, US",2026-11-06T16:55:13-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8324804,other,senior,us,False
 8247248,"Senior Manager, Integrated Marketing Manager",,"Singapore, SG",2026-12-09T15:01:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8247248,marketing_content,senior,other,False
 7718015,"Senior Product Manager, Deceptive Content",,"San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",2026-12-05T04:16:24-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7718015,product_management,senior,us,False
 8234538,"Senior Product Manager, Privacy-Centric Measurement",,"Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",2026-11-25T16:06:31-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8234538,product_management,senior,us,False
@@ -69,9 +67,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8410813,Sr. Client Partner,,"Singapore, SG",2026-11-26T00:10:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8410813,other,senior,other,False
 8381752,Sr. Client Partner,,"Tokyo, Japan",2026-11-12T20:18:35-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8381752,other,senior,other,False
 8280215,"Sr. Communications Lead, Product & Consumer Communications",,"Los Angeles, CA, US; Remote, US",2026-11-19T12:11:07-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8280215,marketing_content,senior,us,False
+8413811,Sr. Counsel,,"San Francisco, CA, US; Remote, US",2026-12-09T16:29:02-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8413811,legal,senior,us,False
 8402791,"Sr. Counsel - Product, Engineering & AI ",,"New York, NY, US; Remote, US",2026-11-19T14:28:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8402791,data_ai,senior,us,True
 6659114,Sr. Data Scientist,,"Toronto, ON, CA",2026-11-06T16:50:40-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6659114,data_ai,senior,us,False
-6087213,"Sr. Data Scientist, Core",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:07-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6087213,data_ai,senior,us,False
 5740948,"Sr. Data Scientist, Monetization",,"San Francisco, CA, US; Seattle, WA, US",2026-11-06T16:55:08-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=5740948,data_ai,senior,us,False
 8280111,"Sr. Data Scientist, Performance Marketing",,"San Francisco, CA, US; Remote, US",2026-11-06T16:55:13-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8280111,data_ai,senior,us,False
 8226882,"Sr. Industry Manager, Fashion",,"San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US",2026-11-06T16:55:11-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8226882,other,senior,us,False
