@@ -8,6 +8,7 @@ opened: '2026-10-26'
 horizon: 12-24 months
 owner_conviction: null
 evidence_for:
+- {"date": "2026-12-10", "claim": "Adobe guided FY2027 revenue to $27.90-28.10B (+5% including a 53rd week worth about $520M), ending ARR growth about 3% and Creativity subscription revenue about flat, after +12% in FY2026; EV-20261209-ADBE-2 (80%) resolved yes", "source": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm", "engine": "daily-run"}
 - {"date": "2026-12-02", "claim": "Snowflake FQ3 2027 product revenue $1,681.7m (+45% y/y, from 29% a year ago), about 5.6% above the top of its guide; NRR 129%; FY product revenue guide raised to $6,232m", "source": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm", "engine": "daily-run"}
 - {"date": "2026-12-02", "claim": "Salesforce beat Q3 ($11.63B, +13% incl. about 4 points from Informatica) but guided Q4 to +8-10% and Q4 cRPO to about 9%; shares fell more than 10% after hours", "source": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm", "engine": "daily-run"}
 - date: 2026 Q2 results
@@ -41,8 +42,9 @@ evidence_against:
   claim: 'Atlassian FQ1 2027 revenue $1,772m (+24%), cloud +31%; Teamwork Collection customers expanding Jira and Confluence seats faster than others. No net retention figure given, so kill criterion 2 is not hit'
   source: https://newshub.medianet.com.au/2026/11/atlassian-announces-first-quarter-fiscal-year-2027-results/180552/
   engine: daily-run
-system_conviction: 61
+system_conviction: 64
 conviction_history:
+- {"date": "2026-12-10", "value": 64, "reason": "Adobe, the largest per-seat creative vendor, guided FY2027 to about 5% revenue and 3% ARR growth"}
 - date: '2026-11-08'
   value: 60
   reason: 'Weekly review 2026-45 (8 Nov); recovered from the Insights log because that run''s push failed'

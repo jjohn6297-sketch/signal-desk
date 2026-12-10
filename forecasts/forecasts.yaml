@@ -536,8 +536,12 @@ forecasts:
   resolution:
     method: judged
     guidance: FOMC statement, 9 Dec 2026.
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Fed raised the target range 25bp to 4.00-4.25% on 9 Dec 2026, vote 12-0 (second hike of 2026). Federal Reserve SEP footnoted by StockTitan; Chase cross-check https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    url: https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026
 - id: EV-20261029-ECB-1
   kind: event
   thesis: long-duration-bonds
@@ -2715,8 +2719,12 @@ forecasts:
     guidance: Broadcom Q4 FY2026 press release (investors.broadcom.com or the 8-K on EDGAR), total net revenue. Guide per
       https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm; date per
       https://trendandticker.com/news/markets/semiconductors/2026-11-30/broadcom-avgo-q4-guide-ai-revenue-62-percent-december-9
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Broadcom Q4 FY2026 revenue $35,442M (+97% y/y), release 9 Dec 2026; Q1 FY2027 guide about $38.7B"
+    url: https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm
 - id: EV-20261209-AVGO-2
   kind: event
   thesis: hyperscaler-capex-debt
@@ -2739,8 +2747,12 @@ forecasts:
     method: judged
     guidance: Broadcom Q4 FY2026 release or call remarks, AI semiconductor revenue figure. Guide per
       https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Broadcom Q4 FY2026 AI semiconductor revenue $22.3B (+245% y/y) against a $21.7B guide; Q1 FY2027 AI guide $26.0B"
+    url: https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm
 - id: EV-20261210-US-1
   kind: event
   thesis: long-duration-bonds
@@ -2788,8 +2800,12 @@ forecasts:
     method: judged
     guidance: Federal Reserve Summary of Economic Projections, 9 Dec 2026, median of the federal funds rate projection
       for 2027. Context https://chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "December SEP median fed funds rate for end-2027 is 4.6% (September 4.1%); 2027 dots: 9 at 4.625%, 8 at 4.875%, 1 at 3.625%. Longer run 3.4% (from 3.2%). Cross-checked at https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points and https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026 (Fed table fomcprojtabl20261209.htm)"
+    url: https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
 - id: EV-20261209-ADBE-1
   kind: event
   thesis: coding-agents-usage-pricing
@@ -2813,8 +2829,12 @@ forecasts:
     guidance: Adobe Q4 FY2026 results release (Business Wire, 9 Dec), total revenue as reported. Target per
       https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results ; consensus and date per
       https://finviz.com/news/391143/adobe-q3-revenue-rises-13-as-q4-guidance-comes-in-below-consensus
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Adobe Q4 FY2026 revenue $6,866M (+11% y/y), release 9 Dec 2026"
+    url: https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm
 - id: EV-20261209-ADBE-2
   kind: event
   thesis: coding-agents-usage-pricing
@@ -2838,8 +2858,12 @@ forecasts:
     guidance: Adobe Q4 FY2026 release or investor materials, fiscal 2027 total revenue target range midpoint. Void if
       no fiscal 2027 revenue target is given by 10 Dec. Fiscal 2026 target per
       https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Adobe FY2027 total revenue target $27.90-28.10B, midpoint $28.0B (+5% on FY2026 actual $26.64B, including a 53rd week worth about $520M); ending ARR growth target about 3%; Creativity subscription revenue about flat"
+    url: https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm
 - id: EV-20261209-NVDA-1
   kind: event
   thesis: hyperscaler-capex-debt
@@ -2867,8 +2891,12 @@ forecasts:
     guidance: SEC EDGAR filings for CIK 1045810. Yes if a Form 10-Q for the quarter ended 25 Oct 2026 is accepted on or
       before 9 Dec 2026. NT 10-Q https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm;
       background https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-10'
+  evidence:
+    summary: "Nvidia Form 10-Q for the quarter ended 25 Oct 2026 (accession 0001045810-26-000101) was on EDGAR by 22:06 UTC on 9 Dec 2026 (17:06 ET), within the extension; it reports material weaknesses, no restatement, and an ongoing board investigation. CNBC 9 Dec headline: 'Nvidia files delayed 10-Q after Jensen Huang return' https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html (not read)"
+    url: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm
 - id: EV-20261214-ORCL-1
   kind: event
   thesis: hyperscaler-capex-debt
@@ -2967,5 +2995,105 @@ forecasts:
     method: judged
     guidance: ONS Consumer price inflation, UK, November 2026 bulletin. Yes if the CPI 12-month rate is 3.6% or higher. Release
       https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries ; base month https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2025/pdf
+  status: open
+  outcome: null
+- id: EV-20261217-MU-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-17'
+  statement: Micron reports fiscal Q1 2027 revenue of $63.0B or more, the top of its $61.5B +/- $1.5B guide (results 17 Dec after the US close)
+  probability_raw: 0.55
+  probability: 0.666
+  reasoning: Micron guided $61.5B +/- $1.5B. In fiscal Q4 2026 it reported $54.23B against a $50.45B consensus, a large beat, and management says more than 75% of fiscal 2027 output is committed at higher prices. Beating the top of the range needs a second large beat; slightly better than even.
+  expected: Revenue about $62.5-64B
+  implications:
+    if_yes: Memory pricing still rising with AI demand; supports the capex-financing thesis and weakens the delay bet
+    if_no: A result inside the range would suggest the memory price surge is levelling off
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-10'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Micron fiscal Q1 2027 earnings release, total revenue. Guide per https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/ and https://finviz.com/news/397483/micron-forecasts-first-quarter-revenue-above-expectations-on-ai-demand ; context https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch
+  status: open
+  outcome: null
+- id: EV-20261217-MU-2
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-17'
+  statement: Micron reports a fiscal Q1 2027 non-GAAP gross margin of 87.0% or higher (guide about 86.25%; fiscal Q4 2026 87.0%)
+  probability_raw: 0.45
+  probability: 0.552
+  reasoning: The guide implies a small step down from 87.0%, partly from rising costs and opex; Micron has beaten its margin guides through the upturn, but 75bp above guide is a high bar. Slightly below even.
+  expected: About 86.5-87.2%
+  implications:
+    if_yes: Pricing power intact; memory is not yet the weak link in AI supply
+    if_no: Margins have peaked; an early sign the memory cycle is turning
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-10'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Micron fiscal Q1 2027 release, non-GAAP gross margin. Guide per https://finviz.com/news/397483/micron-forecasts-first-quarter-revenue-above-expectations-on-ai-demand
+  status: open
+  outcome: null
+- id: EV-20261217-ACN-1
+  kind: event
+  thesis: ai-service-agents-bpo
+  event_date: '2026-12-17'
+  statement: Accenture reports fiscal Q1 2027 (quarter ended 30 Nov 2026) revenue of $19.36B or more (guide $18.95-19.60B; results 17 Dec before the US open)
+  probability_raw: 0.55
+  probability: 0.666
+  reasoning: $19.36B is the pre-report expectation cited from Benzinga and sits in the upper half of the guide. Accenture beat consensus by about 3.6% in fiscal Q4 2026 ($18.7B vs $18.05B), but about 2.5 points of fiscal 2027 growth is acquired and FX is a 1-point drag.
+  expected: Revenue about $19.3-19.5B
+  implications:
+    if_yes: IT services demand holding up; weakens the case that AI agents are cutting services spend now
+    if_no: A miss would support the AI-service-agents thesis that labour-based services are losing spend
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-10'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Accenture Q1 FY2027 earnings release, revenues. Guide and expectation per https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026 ; Q4 FY2026 per https://finviz.com/news/397737/accenture-shares-rise-after-fourth-quarter-earnings-and-revenue-beat-estimates
+  status: open
+  outcome: null
+- id: EV-20261217-ACN-2
+  kind: event
+  thesis: ai-service-agents-bpo
+  event_date: '2026-12-17'
+  statement: Accenture keeps the bottom of its fiscal 2027 local-currency revenue growth range at 3% or higher in its Q1 release (range now 3-6%)
+  probability_raw: 0.8
+  probability: 0.892
+  reasoning: Accenture rarely lowers annual guidance in its first quarter; it usually keeps or narrows the range. The risk is a weak consulting market and the acquired share of growth.
+  expected: Range kept at 3-6% or narrowed to 4-6%
+  implications:
+    if_yes: No sign yet that AI is shrinking services budgets at the largest provider
+    if_no: A cut in Q1 would be strong evidence for the AI-service-agents thesis
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-10'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Accenture Q1 FY2027 release, business outlook for fiscal 2027, local-currency revenue growth range. Current range per https://finviz.com/news/397737/accenture-shares-rise-after-fourth-quarter-earnings-and-revenue-beat-estimates
+  status: open
+  outcome: null
+- id: EV-20261217-BOE-1
+  kind: event
+  thesis: uk-large-caps-tech-hedge
+  event_date: '2026-12-17'
+  statement: Bank of England holds Bank Rate at 4.00% at its 17 December 2026 decision
+  probability_raw: 0.75
+  probability: 0.854
+  reasoning: The MPC raised to 4.00% on 5 Nov by 8-1 (Mann for 50bp). In a mid-November Reuters poll 64 of 65 economists expected a hold in December and a hike in February, though markets were reported to be leaning towards a December hike. No current market pricing found; the UK CPI print on 16 Dec could move this.
+  expected: Hold at 4.00%, with a split vote and some members voting for a hike
+  implications:
+    if_yes: No further pressure on gilts from the BoE this month; neutral to mildly positive for UK large caps
+    if_no: A second consecutive hike would push gilt yields up and test the 10-year gilt kill line (6.0%)
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-10'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Bank of England Monetary Policy Summary, 17 Dec 2026. Date per https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026 ; expectations per https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402
   status: open
   outcome: null

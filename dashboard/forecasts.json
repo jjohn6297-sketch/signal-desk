@@ -665,10 +665,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-09",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.09,
+"evidence": {
+"summary": "Fed raised the target range 25bp to 4.00-4.25% on 9 Dec 2026, vote 12-0 (second hike of 2026). Federal Reserve SEP footnoted by StockTitan; Chase cross-check https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+"url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+}
 },
 {
 "id": "EV-20261029-ECB-1",
@@ -2604,10 +2607,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0635,
+"evidence": {
+"summary": "Broadcom Q4 FY2026 revenue $35,442M (+97% y/y), release 9 Dec 2026; Q1 FY2027 guide about $38.7B",
+"url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+}
 },
 {
 "id": "EV-20261209-AVGO-2",
@@ -2626,10 +2632,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.1253,
+"evidence": {
+"summary": "Broadcom Q4 FY2026 AI semiconductor revenue $22.3B (+245% y/y) against a $21.7B guide; Q1 FY2027 AI guide $26.0B",
+"url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+}
 },
 {
 "id": "EV-20261210-US-1",
@@ -2670,10 +2679,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.3881,
+"evidence": {
+"summary": "December SEP median fed funds rate for end-2027 is 4.6% (September 4.1%); 2027 dots: 9 at 4.625%, 8 at 4.875%, 1 at 3.625%. Longer run 3.4% (from 3.2%). Cross-checked at https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points and https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026 (Fed table fomcprojtabl20261209.htm)",
+"url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+}
 },
 {
 "id": "EV-20261209-ADBE-1",
@@ -2692,10 +2704,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.04,
+"evidence": {
+"summary": "Adobe Q4 FY2026 revenue $6,866M (+11% y/y), release 9 Dec 2026",
+"url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
+}
 },
 {
 "id": "EV-20261209-ADBE-2",
@@ -2714,10 +2729,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.04,
+"evidence": {
+"summary": "Adobe FY2027 total revenue target $27.90-28.10B, midpoint $28.0B (+5% on FY2026 actual $26.64B, including a 53rd week worth about $520M); ending ARR growth target about 3%; Creativity subscription revenue about flat",
+"url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
+}
 },
 {
 "id": "EV-20261209-NVDA-1",
@@ -2736,10 +2754,13 @@
 "event_date": "2026-12-09",
 "resolves_by": "2026-12-10",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.2007,
+"evidence": {
+"summary": "Nvidia Form 10-Q for the quarter ended 25 Oct 2026 (accession 0001045810-26-000101) was on EDGAR by 22:06 UTC on 9 Dec 2026 (17:06 ET), within the extension; it reports material weaknesses, no restatement, and an ongoing board investigation. CNBC 9 Dec headline: 'Nvidia files delayed 10-Q after Jensen Huang return' https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html (not read)",
+"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+}
 },
 {
 "id": "EV-20261214-ORCL-1",
@@ -2823,6 +2844,116 @@
 "made_at": "2026-12-09",
 "event_date": "2026-12-16",
 "resolves_by": "2026-12-17",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261217-MU-1",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "Micron reports fiscal Q1 2027 revenue of $63.0B or more, the top of its $61.5B +/- $1.5B guide (results 17 Dec after the US close)",
+"probability": 0.666,
+"probability_raw": 0.55,
+"override": null,
+"reasoning": "Micron guided $61.5B +/- $1.5B. In fiscal Q4 2026 it reported $54.23B against a $50.45B consensus, a large beat, and management says more than 75% of fiscal 2027 output is committed at higher prices. Beating the top of the range needs a second large beat; slightly better than even.",
+"expected": "Revenue about $62.5-64B",
+"if_yes": "Memory pricing still rising with AI demand; supports the capex-financing thesis and weakens the delay bet",
+"if_no": "A result inside the range would suggest the memory price surge is levelling off",
+"made_at": "2026-12-10",
+"event_date": "2026-12-17",
+"resolves_by": "2026-12-18",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261217-MU-2",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "Micron reports a fiscal Q1 2027 non-GAAP gross margin of 87.0% or higher (guide about 86.25%; fiscal Q4 2026 87.0%)",
+"probability": 0.552,
+"probability_raw": 0.45,
+"override": null,
+"reasoning": "The guide implies a small step down from 87.0%, partly from rising costs and opex; Micron has beaten its margin guides through the upturn, but 75bp above guide is a high bar. Slightly below even.",
+"expected": "About 86.5-87.2%",
+"if_yes": "Pricing power intact; memory is not yet the weak link in AI supply",
+"if_no": "Margins have peaked; an early sign the memory cycle is turning",
+"made_at": "2026-12-10",
+"event_date": "2026-12-17",
+"resolves_by": "2026-12-18",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261217-ACN-1",
+"kind": "event",
+"thesis": "ai-service-agents-bpo",
+"thesis_title": "AI service agents cut outsourced call-centre volumes faster than the market expects",
+"statement": "Accenture reports fiscal Q1 2027 (quarter ended 30 Nov 2026) revenue of $19.36B or more (guide $18.95-19.60B; results 17 Dec before the US open)",
+"probability": 0.666,
+"probability_raw": 0.55,
+"override": null,
+"reasoning": "$19.36B is the pre-report expectation cited from Benzinga and sits in the upper half of the guide. Accenture beat consensus by about 3.6% in fiscal Q4 2026 ($18.7B vs $18.05B), but about 2.5 points of fiscal 2027 growth is acquired and FX is a 1-point drag.",
+"expected": "Revenue about $19.3-19.5B",
+"if_yes": "IT services demand holding up; weakens the case that AI agents are cutting services spend now",
+"if_no": "A miss would support the AI-service-agents thesis that labour-based services are losing spend",
+"made_at": "2026-12-10",
+"event_date": "2026-12-17",
+"resolves_by": "2026-12-18",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261217-ACN-2",
+"kind": "event",
+"thesis": "ai-service-agents-bpo",
+"thesis_title": "AI service agents cut outsourced call-centre volumes faster than the market expects",
+"statement": "Accenture keeps the bottom of its fiscal 2027 local-currency revenue growth range at 3% or higher in its Q1 release (range now 3-6%)",
+"probability": 0.892,
+"probability_raw": 0.8,
+"override": null,
+"reasoning": "Accenture rarely lowers annual guidance in its first quarter; it usually keeps or narrows the range. The risk is a weak consulting market and the acquired share of growth.",
+"expected": "Range kept at 3-6% or narrowed to 4-6%",
+"if_yes": "No sign yet that AI is shrinking services budgets at the largest provider",
+"if_no": "A cut in Q1 would be strong evidence for the AI-service-agents thesis",
+"made_at": "2026-12-10",
+"event_date": "2026-12-17",
+"resolves_by": "2026-12-18",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261217-BOE-1",
+"kind": "event",
+"thesis": "uk-large-caps-tech-hedge",
+"thesis_title": "UK large caps outperform global equities in euros as a cheap, low-tech hedge against an AI correction",
+"statement": "Bank of England holds Bank Rate at 4.00% at its 17 December 2026 decision",
+"probability": 0.854,
+"probability_raw": 0.75,
+"override": null,
+"reasoning": "The MPC raised to 4.00% on 5 Nov by 8-1 (Mann for 50bp). In a mid-November Reuters poll 64 of 65 economists expected a hold in December and a hike in February, though markets were reported to be leaning towards a December hike. No current market pricing found; the UK CPI print on 16 Dec could move this.",
+"expected": "Hold at 4.00%, with a split vote and some members voting for a hike",
+"if_yes": "No further pressure on gilts from the BoE this month; neutral to mildly positive for UK large caps",
+"if_no": "A second consecutive hike would push gilt yields up and test the 10-year gilt kill line (6.0%)",
+"made_at": "2026-12-10",
+"event_date": "2026-12-17",
+"resolves_by": "2026-12-18",
 "method": "judged",
 "status": "open",
 "outcome": null,

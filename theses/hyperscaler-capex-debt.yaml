@@ -8,6 +8,8 @@ opened: '2026-10-26'
 horizon: 12-18 months
 owner_conviction: null
 evidence_for:
+- {"date": "2026-12-10", "claim": "Nvidia filed its Q3 FY2027 10-Q on 9 Dec within the extension; material weaknesses remain and the board investigation is ongoing, but no restatement", "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm", "engine": "daily-run"}
+- {"date": "2026-12-10", "claim": "Broadcom Q4 FY2026 revenue $35.44B (+97%), AI semiconductor revenue $22.3B (+245%) vs $21.7B guide; Q1 FY2027 AI guide $26.0B", "source": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm", "engine": "daily-run"}
 - {"date": "2026-12-07", "claim": "Oracle sold about $10bn of shares, 65% to its top 10 investors (Bloomberg, reported by Investing.com), after a $20bn at-the-market sale in its August quarter, when free cash flow was -$5bn; results on 14 Dec", "source": "https://investing.com/news/analyst-ratings/oracle-stock-buy-rating-reiterated-by-bofa-ahead-of-q2-results-93CH-5070452", "engine": "daily-run"}
 - date: '2026-10-21'
   claim: Meta Q3 capex $34.9bn = 106% of operating cash flow; FCF -$2.1bn; long-term debt $80.9bn
@@ -58,8 +60,9 @@ evidence_against:
   source: https://fortune.com/2026/11/04/democrats-midterm-election-2026-anti-data-center-governors-texas-georgia-ohio-ai-infrastructure-big-tech-spending-moratorium-regulations/
 - {"date": "2026-11-20", "claim": "Reuters: SEC enforcement staff examining potential accounting issues at Nvidia; Nvidia closed $125.53 on 20 Nov, down about 14% on the day and 23% on the week, about 48% below its 6 Oct high; its Q3 10-Q is not yet filed (due 4 Dec). Financing risk for the AI build-out rises; no capex cut announced", "source": "https://ca.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4973044", "engine": "daily-run"}
 - {"date": "2026-11-24", "claim": "Chip stocks reversed Monday's rally: Philadelphia semiconductor index -7.9%, Nvidia -5.9% to $155.38, Micron -11%; Anthropic shares closed about $81.91, below the $83 IPO price", "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262321021-market-recap-nasdaq-slips-nvidia-anthropic-breaks-ipo-price-dell-tradingkey", "engine": "daily-run"}
-system_conviction: 61
+system_conviction: 64
 conviction_history:
+- {"date": "2026-12-10", "value": 64, "reason": "Broadcom AI revenue beat and a $26.0B AI guide; Nvidia filed its 10-Q within the extension with no restatement"}
 - date: '2026-11-08'
   value: 60
   reason: 'Weekly review 2026-45 (8 Nov); recovered from the Insights log because that run''s push failed'

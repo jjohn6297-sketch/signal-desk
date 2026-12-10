@@ -1,9 +1,9 @@
 {
-  "k": 1.2,
-  "b": 0.45,
-  "n": 86,
+  "k": 1.1,
+  "b": 0.6,
+  "n": 93,
   "min_n": 20,
   "active": true,
-  "fitted_at": "2026-12-09",
+  "fitted_at": "2026-12-10",
   "rule": "new system forecasts: p_final = sigmoid(k * logit(p_raw) + b); record both"
 }

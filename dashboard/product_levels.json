@@ -2,20 +2,20 @@
 {
 "level": "leadership",
 "order": 0,
-"open_roles": 15,
+"open_roles": 16,
 "ireland": 0
 },
 {
 "level": "senior",
 "order": 1,
-"open_roles": 175,
+"open_roles": 171,
 "ireland": 14
 },
 {
 "level": "mid_or_unknown",
 "order": 2,
-"open_roles": 83,
-"ireland": 2
+"open_roles": 84,
+"ireland": 3
 },
 {
 "level": "junior",

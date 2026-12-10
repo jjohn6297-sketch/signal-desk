@@ -1,338 +1,338 @@
 [
 {
 "key": "accounting_finance|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "accounting_finance",
 "seniority": "intern",
 "open_roles": 9
 },
 {
 "key": "accounting_finance|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "accounting_finance",
 "seniority": "junior",
 "open_roles": 5
 },
 {
 "key": "accounting_finance|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "accounting_finance",
 "seniority": "leadership",
-"open_roles": 10
+"open_roles": 11
 },
 {
 "key": "accounting_finance|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "accounting_finance",
 "seniority": "mid_or_unknown",
-"open_roles": 30
+"open_roles": 28
 },
 {
 "key": "accounting_finance|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "accounting_finance",
 "seniority": "senior",
-"open_roles": 95
+"open_roles": 93
 },
 {
 "key": "customer_support|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "customer_support",
 "seniority": "junior",
 "open_roles": 7
 },
 {
 "key": "customer_support|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "customer_support",
 "seniority": "leadership",
 "open_roles": 6
 },
 {
 "key": "customer_support|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "customer_support",
 "seniority": "mid_or_unknown",
-"open_roles": 54
+"open_roles": 56
 },
 {
 "key": "customer_support|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "customer_support",
 "seniority": "senior",
-"open_roles": 93
+"open_roles": 98
 },
 {
 "key": "data_ai|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "data_ai",
 "seniority": "intern",
-"open_roles": 22
-},
-{
-"key": "data_ai|leadership",
-"date": "2026-12-08",
-"role_group": "data_ai",
-"seniority": "leadership",
 "open_roles": 21
 },
 {
+"key": "data_ai|leadership",
+"date": "2026-12-09",
+"role_group": "data_ai",
+"seniority": "leadership",
+"open_roles": 20
+},
+{
 "key": "data_ai|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "data_ai",
 "seniority": "mid_or_unknown",
 "open_roles": 382
 },
 {
 "key": "data_ai|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "data_ai",
 "seniority": "senior",
-"open_roles": 358
+"open_roles": 351
 },
 {
 "key": "legal|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "legal",
 "seniority": "intern",
 "open_roles": 8
 },
 {
 "key": "legal|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "legal",
 "seniority": "junior",
-"open_roles": 12
+"open_roles": 11
 },
 {
 "key": "legal|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "legal",
 "seniority": "leadership",
-"open_roles": 7
+"open_roles": 9
 },
 {
 "key": "legal|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "legal",
 "seniority": "mid_or_unknown",
-"open_roles": 42
+"open_roles": 44
 },
 {
 "key": "legal|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "legal",
 "seniority": "senior",
-"open_roles": 71
+"open_roles": 70
 },
 {
 "key": "marketing_content|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "marketing_content",
 "seniority": "intern",
 "open_roles": 5
 },
 {
 "key": "marketing_content|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "marketing_content",
 "seniority": "junior",
 "open_roles": 5
 },
 {
 "key": "marketing_content|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "marketing_content",
 "seniority": "leadership",
 "open_roles": 26
 },
 {
 "key": "marketing_content|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "marketing_content",
 "seniority": "mid_or_unknown",
-"open_roles": 22
+"open_roles": 21
 },
 {
 "key": "marketing_content|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "marketing_content",
 "seniority": "senior",
 "open_roles": 177
 },
 {
 "key": "other|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "other",
 "seniority": "intern",
-"open_roles": 75
+"open_roles": 76
 },
 {
 "key": "other|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "other",
 "seniority": "junior",
-"open_roles": 120
+"open_roles": 122
 },
 {
 "key": "other|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "other",
 "seniority": "leadership",
-"open_roles": 250
+"open_roles": 252
 },
 {
 "key": "other|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "other",
 "seniority": "mid_or_unknown",
-"open_roles": 716
+"open_roles": 712
 },
 {
 "key": "other|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "other",
 "seniority": "senior",
-"open_roles": 1188
+"open_roles": 1191
 },
 {
 "key": "people_admin|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "people_admin",
 "seniority": "intern",
 "open_roles": 1
 },
 {
 "key": "people_admin|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "people_admin",
 "seniority": "junior",
 "open_roles": 6
 },
 {
 "key": "people_admin|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "people_admin",
 "seniority": "leadership",
-"open_roles": 8
+"open_roles": 9
 },
 {
 "key": "people_admin|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "people_admin",
 "seniority": "mid_or_unknown",
-"open_roles": 123
+"open_roles": 122
 },
 {
 "key": "people_admin|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "people_admin",
 "seniority": "senior",
-"open_roles": 57
+"open_roles": 55
 },
 {
 "key": "product_management|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "product_management",
 "seniority": "intern",
 "open_roles": 5
 },
 {
 "key": "product_management|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "product_management",
 "seniority": "junior",
 "open_roles": 1
 },
 {
 "key": "product_management|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "product_management",
 "seniority": "leadership",
-"open_roles": 15
+"open_roles": 16
 },
 {
 "key": "product_management|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "product_management",
 "seniority": "mid_or_unknown",
-"open_roles": 83
+"open_roles": 84
 },
 {
 "key": "product_management|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "product_management",
 "seniority": "senior",
-"open_roles": 175
+"open_roles": 171
 },
 {
 "key": "sales|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "sales",
 "seniority": "intern",
 "open_roles": 9
 },
 {
 "key": "sales|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "sales",
 "seniority": "junior",
 "open_roles": 7
 },
 {
 "key": "sales|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "sales",
 "seniority": "leadership",
-"open_roles": 69
+"open_roles": 71
 },
 {
 "key": "sales|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "sales",
 "seniority": "mid_or_unknown",
-"open_roles": 855
+"open_roles": 861
 },
 {
 "key": "sales|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "sales",
 "seniority": "senior",
 "open_roles": 334
 },
 {
 "key": "software_engineering|intern",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "software_engineering",
 "seniority": "intern",
-"open_roles": 70
+"open_roles": 69
 },
 {
 "key": "software_engineering|junior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "software_engineering",
 "seniority": "junior",
-"open_roles": 76
+"open_roles": 78
 },
 {
 "key": "software_engineering|leadership",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "software_engineering",
 "seniority": "leadership",
 "open_roles": 42
 },
 {
 "key": "software_engineering|mid_or_unknown",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "software_engineering",
 "seniority": "mid_or_unknown",
-"open_roles": 832
+"open_roles": 850
 },
 {
 "key": "software_engineering|senior",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "role_group": "software_engineering",
 "seniority": "senior",
-"open_roles": 1370
+"open_roles": 1403
 }
 ]
