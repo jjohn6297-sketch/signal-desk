@@ -2,7 +2,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8402025,Accountant,,New York City,2026-11-23T11:25:18-05:00,http://www.squarespace.com/about/careers?gh_jid=8402025,accounting_finance,mid_or_unknown,us,False
 8429741,Associate Creative Director- Copy,,New York City,2026-12-04T14:32:40-05:00,http://www.squarespace.com/about/careers?gh_jid=8429741,other,leadership,us,False
 8249787,"Director, Corporate Communications",,New York City,2026-10-30T09:01:32-04:00,http://www.squarespace.com/about/careers?gh_jid=8249787,marketing_content,leadership,us,False
-8429737,Director of Enterprise Technology,,New York City,2026-12-03T11:26:12-05:00,http://www.squarespace.com/about/careers?gh_jid=8429737,other,leadership,us,False
+8429737,Director of Enterprise Technology,,New York City,2026-12-11T16:01:13-05:00,http://www.squarespace.com/about/careers?gh_jid=8429737,other,leadership,us,False
 8406769,"Executive Assistant, R&D",,New York City,2026-11-20T13:18:18-05:00,http://www.squarespace.com/about/careers?gh_jid=8406769,people_admin,mid_or_unknown,us,False
 8013780,"Head of Domains & Email, VP",,New York City,2026-11-20T15:21:31-05:00,http://www.squarespace.com/about/careers?gh_jid=8013780,other,leadership,us,False
 8013777,Security Engineer - Incident Response,,Dublin,2026-11-10T14:46:02-05:00,http://www.squarespace.com/about/careers?gh_jid=8013777,software_engineering,mid_or_unknown,dublin,False
@@ -10,13 +10,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8356156,Senior Brand Designer,,New York City,2026-11-19T03:01:31-05:00,http://www.squarespace.com/about/careers?gh_jid=8356156,marketing_content,senior,us,False
 8463355,Senior FP&A Analyst,,New York City,2026-12-08T10:58:25-05:00,http://www.squarespace.com/about/careers?gh_jid=8463355,accounting_finance,senior,us,False
 8205265,"Senior Lead, AI Pricing & Margin Strategy",,New York City,2026-10-30T09:00:15-04:00,http://www.squarespace.com/about/careers?gh_jid=8205265,data_ai,senior,us,True
-8249791,"Senior Manager, Data Science and Machine Learning",,New York City,2026-10-30T09:01:44-04:00,http://www.squarespace.com/about/careers?gh_jid=8249791,data_ai,senior,us,True
+8249791,"Senior Manager, Data Science and Machine Learning",,New York City,2026-12-11T16:01:05-05:00,http://www.squarespace.com/about/careers?gh_jid=8249791,data_ai,senior,us,True
 8232378,"Senior Media Strategist, Creator & Affiliate",,New York City,2026-10-30T09:01:14-04:00,http://www.squarespace.com/about/careers?gh_jid=8232378,other,senior,us,False
 8205239,"Senior Product Manager, Acuity Scheduling, Commerce & Checkout",,New York City,2026-12-03T13:21:28-05:00,http://www.squarespace.com/about/careers?gh_jid=8205239,product_management,senior,us,False
 8413804,Senior Security Analyst,,Dublin,2026-12-03T14:55:10-05:00,http://www.squarespace.com/about/careers?gh_jid=8413804,other,senior,dublin,False
 8372277,Senior Security Engineer,,New York City; Remote,2026-12-08T16:32:50-05:00,http://www.squarespace.com/about/careers?gh_jid=8372277,software_engineering,senior,us,False
-8174790,"Senior Software Engineer Backend, Database",,Dublin,2026-12-10T05:26:45-05:00,http://www.squarespace.com/about/careers?gh_jid=8174790,software_engineering,senior,dublin,False
 8472759,"Senior Software Engineer Backend, Database",,Aveiro,2026-12-10T05:30:25-05:00,http://www.squarespace.com/about/careers?gh_jid=8472759,software_engineering,senior,other,False
+8174790,"Senior Software Engineer Backend, Database",,Dublin,2026-12-10T05:26:45-05:00,http://www.squarespace.com/about/careers?gh_jid=8174790,software_engineering,senior,dublin,False
 8378691,"Senior Software Engineer, Business Systems",,Dublin,2026-12-03T09:59:40-05:00,http://www.squarespace.com/about/careers?gh_jid=8378691,software_engineering,senior,dublin,False
 8413807,"Staff Product Manager, Internal Developer Experience",,New York City,2026-12-03T18:19:54-05:00,http://www.squarespace.com/about/careers?gh_jid=8413807,product_management,senior,us,False
 8392750,"Staff Software Engineer, Backend (Communications Platform)",,New York City,2026-11-30T08:41:11-05:00,http://www.squarespace.com/about/careers?gh_jid=8392750,software_engineering,senior,us,False

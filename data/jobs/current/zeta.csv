@@ -12,8 +12,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5998538004,"Director, Agency Services",,"New York, NY",2026-11-04T11:39:47-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5998538004,other,leadership,us,False
 5541205004,"Director, Application Security",,"San Francisco, CA",2026-10-30T10:14:26-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5541205004,other,leadership,us,False
 6165086004,"Director, Application Security",,Remote - United States,2026-10-30T10:14:26-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6165086004,other,leadership,us,False
-6093475004,"Director, Client Partnerships",,Paris,2026-10-30T10:21:25-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6093475004,other,leadership,other,False
 6030642004,"Director, Client Partnerships",,Paris,2026-10-30T10:21:25-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6030642004,other,leadership,other,False
+6093475004,"Director, Client Partnerships",,Paris,2026-10-30T10:21:25-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6093475004,other,leadership,other,False
 6238983004,"Director, Client Partnerships ",,Remote - Texas,2026-10-29T17:02:47-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6238983004,other,leadership,remote,False
 6270338004,"Director, Client Partnerships - Media",,Remote - Canada,2026-11-24T12:22:23-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6270338004,other,leadership,remote,False
 6135595004,"Director, Client Partnerships (Publisher Cloud)",,"New York, NY",2026-11-12T11:31:57-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6135595004,other,leadership,us,False
@@ -22,21 +22,23 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5573705004,"Director, Enterprise Sales - ESP/CDP",,Remote - United States,2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5573705004,sales,leadership,us,False
 5987393004,Director of Engineering,,"Bengaluru, Karnataka, India",2026-10-30T10:19:44-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5987393004,software_engineering,leadership,other,False
 6123537004,"Director of Paid Search, EDU",,Remote - United States,2026-12-02T17:01:29-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6123537004,other,leadership,us,False
-6219228004,"Director of Product Management, Acquisition Intelligence",,"New York, NY",2026-10-30T10:25:52-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6219228004,product_management,leadership,us,False
-6224152004,"Director of Product Management, Acquisition Intelligence",,"Atlanta, GA",2026-10-30T10:25:52-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6224152004,product_management,leadership,us,False
 6264260004,"Director, Political Partnerships ",,Remote - District of Columbia,2026-11-17T13:20:01-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6264260004,other,leadership,remote,False
 6190959004,Enterprise Sales - CRM,,"London, UK",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6190959004,sales,mid_or_unknown,uk,False
 6021993004,General Ledger & Commissions Analyst,,"Hyderabad, Telangana, India",2026-10-30T10:21:22-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6021993004,other,mid_or_unknown,other,False
-6115724004,Lead Application Security Engineer,,Remote - United States,2026-10-30T10:21:54-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6115724004,software_engineering,senior,us,False
 6103718004,Lead Application Security Engineer,,"San Francisco, CA",2026-10-30T10:21:54-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6103718004,software_engineering,senior,us,False
+6115724004,Lead Application Security Engineer,,Remote - United States,2026-10-30T10:21:54-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6115724004,software_engineering,senior,us,False
 5978699004,Lead Backend Engineer ,,"Bangalore, India",2026-10-30T10:19:27-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5978699004,software_engineering,senior,other,False
-5982747004,Lead Data Engineer - Healthcare Data & Audience Applications,,"Nashville, TN",2026-10-30T10:19:24-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5982747004,data_ai,senior,other,False
+6281759004,Lead Data Engineer,,"San Francisco, CA",2026-12-11T17:01:24-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281759004,data_ai,senior,us,False
+6290645004,Lead Data Engineer,,Remote - United States,2026-12-11T16:42:31-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004,data_ai,senior,us,False
 5978158004,Lead Data Engineer - Healthcare Data & Audience Applications,,Remote - United States,2026-10-30T10:19:24-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5978158004,data_ai,senior,us,False
+5982747004,Lead Data Engineer - Healthcare Data & Audience Applications,,"Nashville, TN",2026-10-30T10:19:24-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5982747004,data_ai,senior,other,False
+6281765004,Lead Full Stack Engineer,,"San Francisco, CA",2026-12-11T15:50:09-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281765004,software_engineering,senior,us,False
+6290587004,Lead Full Stack Engineer,,Remote - United States,2026-12-11T15:50:20-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290587004,software_engineering,senior,us,False
 5824252004,Lead Full Stack Engineer,,"Hyderabad, India",2026-12-02T04:46:27-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5824252004,software_engineering,senior,other,False
 6110468004,Lead Site Reliability Engineer,,"Bengaluru, Karnataka, India",2026-10-30T10:22:04-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6110468004,software_engineering,senior,other,False
 6240760004,Lead Software Engineer,,"Bangalore, India",2026-11-03T03:28:19-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6240760004,software_engineering,senior,other,False
-5687056004,"Lead Software Engineer, Identity",,"San Francisco, California, United States",2026-10-30T10:15:04-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5687056004,software_engineering,senior,us,False
 5685356004,"Lead Software Engineer, Identity",,Remote - United States,2026-10-30T10:15:04-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5685356004,software_engineering,senior,us,False
+5687056004,"Lead Software Engineer, Identity",,"San Francisco, California, United States",2026-10-30T10:15:04-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5687056004,software_engineering,senior,us,False
 6165145004,Lead Software Engineer – Real-Time Events,,"San Francisco, CA",2026-10-30T10:23:43-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6165145004,software_engineering,senior,us,False
 6147695004,Lead Software Engineer – Real-Time Events,,Remote - United States,2026-10-30T10:23:43-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6147695004,software_engineering,senior,us,False
 6253001004,"Manager, YouTube Ads",,Remote - United States,2026-11-09T15:48:55-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6253001004,other,senior,us,False
@@ -44,45 +46,54 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 6274140004,Payroll Manager,,"London, UK",2026-12-04T10:17:50-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6274140004,accounting_finance,senior,uk,False
 6255217004,Principal Infrastructure Security Engineer,,Remote - United States,2026-11-11T10:31:22-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6255217004,software_engineering,senior,us,False
 6250839004,Principal Infrastructure Security Engineer,,"San Francisco, CA",2026-11-11T10:31:22-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6250839004,software_engineering,senior,us,False
-6151402004,Principal Product Manager,,"New York, NY",2026-10-30T10:24:14-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6151402004,product_management,senior,us,False
 6166995004,Principal Product Manager,,"Atlanta, GA",2026-10-30T10:24:14-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6166995004,product_management,senior,us,False
+6151402004,Principal Product Manager,,"New York, NY",2026-10-30T10:24:14-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6151402004,product_management,senior,us,False
 5093514004,Programmatic Associate,,Bangalore - IN,2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5093514004,other,junior,other,False
 6126447004,QA Engineer,,"Hyderabad, India",2026-10-30T10:22:46-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6126447004,software_engineering,mid_or_unknown,other,False
 5811400004,Revenue Analyst,,"Hyderabad, Telangana, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5811400004,other,mid_or_unknown,other,False
 6162295004,"Senior Analyst, Analytics and Insights (Programmatic)",,"Bangalore, India",2026-10-30T10:24:03-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6162295004,other,senior,other,False
 6234720004,"Senior Analyst, Analytics & Insights - Programmatic",,"Bangalore, India",2026-11-02T07:48:15-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6234720004,other,senior,other,False
 6202678004,Senior Art Director,,"New York, NY",2026-10-30T10:25:04-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6202678004,other,leadership,us,False
-5997281004,"Senior Associate, Data & Intelligence Strategy ",,"New York, NY; Remote - United States",2026-10-30T10:20:01-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5997281004,other,junior,us,False
 5978700004,Senior Backend Engineer,,"Bengaluru, Karnataka, India",2026-10-30T10:19:33-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5978700004,software_engineering,senior,other,False
-6252434004,Senior Backend Engineer,,"Bangalore, India",2026-11-13T03:01:26-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6252434004,software_engineering,senior,other,False
 5117219004,Senior Backend Engineer,,"Bangalore, IN",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5117219004,software_engineering,senior,other,False
+6252434004,Senior Backend Engineer,,"Bangalore, India",2026-11-13T03:01:26-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6252434004,software_engineering,senior,other,False
 6205848004,Senior Client Success Manager - Programmatic,,"New York, NY",2026-12-09T15:32:28-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6205848004,other,senior,us,False
 6223557004,Senior Customer Success Manager,,Remote - United States,2026-10-30T10:26:06-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6223557004,customer_support,senior,us,False
 6008972004,Senior Data Analyst,,"Hyderabad, India",2026-11-30T03:01:55-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6008972004,other,senior,other,False
+6281757004,Senior Data Engineer,,"San Francisco, CA",2026-12-11T14:41:20-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281757004,data_ai,senior,us,False
+6290539004,Senior Data Engineer,,Remote - United States,2026-12-11T14:41:23-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004,data_ai,senior,us,False
+6290551004,Senior Data Scientist,,Remote - United States,2026-12-11T14:52:49-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290551004,data_ai,senior,us,False
+6281755004,Senior Data Scientist,,"San Francisco, CA",2026-12-11T14:52:47-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281755004,data_ai,senior,us,False
 6178958004,Senior Data Scientist — Data Cloud Acceleration,,"Berlin, Germany; Copenhagen, Denmark; Prague",2026-10-30T10:24:24-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6178958004,data_ai,senior,other,False
 6184166004,"Senior Engineer, Data Platform",,"Bangalore, India",2026-10-30T10:24:42-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6184166004,software_engineering,senior,other,False
+6290563004,Senior Frontend Engineer,,Remote - United States,2026-12-11T15:10:29-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004,software_engineering,senior,us,False
+6281761004,Senior Frontend Engineer,,"San Francisco, CA",2026-12-11T15:10:14-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004,software_engineering,senior,us,False
+6281753004,Senior Full Stack Engineer,,"San Francisco, CA",2026-12-11T16:03:17-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281753004,software_engineering,senior,us,False
+6290616004,Senior Full Stack Engineer,,Remote - United States,2026-12-11T16:03:15-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004,software_engineering,senior,us,False
 6264162004,Senior Payroll Associate,,"Hyderabad, India",2026-11-19T07:58:21-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6264162004,accounting_finance,junior,other,False
-5520068004,Senior Software Engineer,,"Bengaluru, Karnataka, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5520068004,software_engineering,senior,other,False
-6208553004,Senior Software Engineer,,"Berlin, Germany",2026-10-30T10:25:32-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6208553004,software_engineering,senior,other,False
+6281763004,"Senior QA Engineer, Data Analytics  ",,"San Francisco, CA",2026-12-11T16:20:31-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6281763004,software_engineering,senior,us,False
+6290630004,"Senior QA Engineer, Data Analytics  ",,Remote - United States,2026-12-11T16:20:33-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6290630004,software_engineering,senior,us,False
 5671126004,Senior Software Engineer,,"Bangalore, India",2026-10-30T10:14:50-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5671126004,software_engineering,senior,other,False
+6208553004,Senior Software Engineer,,"Berlin, Germany",2026-10-30T10:25:32-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6208553004,software_engineering,senior,other,False
+5520068004,Senior Software Engineer,,"Bengaluru, Karnataka, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5520068004,software_engineering,senior,other,False
 6147722004,Senior Software Engineer - Automation & Tooling,,"Bangalore, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6147722004,software_engineering,senior,other,False
-6285187004,"Senior Software Engineer, Data Platform",,Prague,2026-12-09T10:45:34-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6285187004,software_engineering,senior,other,False
 6285188004,"Senior Software Engineer, Data Platform",,"London, UK",2026-12-09T10:45:36-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6285188004,software_engineering,senior,uk,False
+6285187004,"Senior Software Engineer, Data Platform",,Prague,2026-12-09T10:45:34-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6285187004,software_engineering,senior,other,False
 6273136004,"Senior Software Engineer, Data Platform",,"Berlin, Germany",2026-12-09T10:45:30-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6273136004,software_engineering,senior,other,False
 6285185004,"Senior Software Engineer, Data Platform",,"Copenhagen, Denmark",2026-12-09T10:45:32-05:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6285185004,software_engineering,senior,other,False
 6179913004,Senior Software Engineer – Forecasting & Recommendations,,"Bangalore, India",2026-10-30T10:24:31-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6179913004,software_engineering,senior,other,False
 6180411004,"Senior Software Engineer, Identity",,"San Francisco, CA",2026-10-30T10:24:33-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6180411004,software_engineering,senior,us,False
 6191802004,"Senior Software Engineer, Identity",,Remote - United States,2026-10-30T10:24:33-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6191802004,software_engineering,senior,us,False
 5841825004,Senior Software Engineer — Real-Time Ad Serving ,,"Prague, Czech Republic",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5841825004,software_engineering,senior,other,False
-5869865004,Senior Software Engineer — Real-Time Ad Serving ,,"London, England, United Kingdom",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5869865004,software_engineering,senior,uk,False
 5869852004,Senior Software Engineer — Real-Time Ad Serving ,,"Berlin, Germany",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5869852004,software_engineering,senior,other,False
+5869865004,Senior Software Engineer — Real-Time Ad Serving ,,"London, England, United Kingdom",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5869865004,software_engineering,senior,uk,False
 5594985004,Sr. Graphic Designer,,"Hyderabad, Telangana, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5594985004,other,senior,other,False
 5594984004,Sr. Systems Administrator,,"Hyderabad, Telangana, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5594984004,other,senior,other,False
 5594986004,Sr. Systems Engineer,,"Hyderabad, Telangana, India",2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5594986004,software_engineering,senior,other,False
 6005470004,Staff QA Automation Engineer,,"Bengaluru, Karnataka, India",2026-10-30T10:20:13-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6005470004,software_engineering,senior,other,False
 6179911004,Staff Software Engineer,,"Bangalore, India",2026-10-30T10:24:23-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6179911004,software_engineering,senior,other,False
-6141018004,Staff Software Engineer - Performance Advisor,,"San Francisco, CA",2026-10-30T10:23:10-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6141018004,software_engineering,senior,us,False
 6132234004,Staff Software Engineer - Performance Advisor,,Remote - United States,2026-10-30T10:23:10-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6132234004,software_engineering,senior,us,False
+6141018004,Staff Software Engineer - Performance Advisor,,"San Francisco, CA",2026-10-30T10:23:10-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6141018004,software_engineering,senior,us,False
 6148603004,Treasury Analyst,,"Hyderabad, India",2026-10-30T10:23:33-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6148603004,other,mid_or_unknown,other,False
 5996214004,"Vice President, Enterprise Sales - ESP/CDP",,Remote - United States,2026-10-02T18:53:12-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/5996214004,sales,leadership,us,False
 6004350004,"VP, Data Cloud Consulting",,Remote - US,2026-10-30T10:20:14-04:00,https://job-boards.greenhouse.io/zetaglobal/jobs/6004350004,other,leadership,us,False

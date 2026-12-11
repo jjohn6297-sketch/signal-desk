@@ -2,11 +2,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5456619008,3P Revenue Accounting & Reporting,,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5456619008,accounting_finance,mid_or_unknown,us,False
 4461450008,"Account Executive, AI Native",,"New York City, NY; San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4461450008,data_ai,mid_or_unknown,us,True
 5499991008,"Account Executive, Beneficial Deployments ",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5499991008,sales,mid_or_unknown,uk,False
-5505190008,"Account Executive, Beneficial Deployments - India",,"Bangalore, India; Delhi, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505190008,sales,mid_or_unknown,other,False
+5505190008,"Account Executive, Beneficial Deployments - India",,"Bangalore, India",2026-12-11T09:33:23-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505190008,sales,mid_or_unknown,other,False
 4976314008,"Account Executive, Nonprofit ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4976314008,sales,mid_or_unknown,us,False
-5391381008,Account Executive - Public Sector (ASEAN),,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391381008,sales,mid_or_unknown,other,False
-5391313008,"Account Executive, Startups",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391313008,sales,mid_or_unknown,dublin,False
+5391381008,Account Executive - Public Sector (ASEAN),,Singapore,2026-12-10T18:41:16-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391381008,sales,mid_or_unknown,other,False
 5400138008,"Account Executive, Startups",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5400138008,sales,mid_or_unknown,us,False
+5391313008,"Account Executive, Startups",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391313008,sales,mid_or_unknown,dublin,False
+5474624008,"Accounts Receivable Lead, EMEA",,"Dublin, IE",2026-12-11T11:04:38-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5474624008,other,senior,dublin,False
 5497773008,"Administrative Business Partner, People & Program Manager",,"San Francisco, CA",2026-12-10T15:08:04-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5497773008,people_admin,senior,us,False
 5503243008,"Administrative Business Partner, Reinforcement Learning",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5503243008,people_admin,mid_or_unknown,us,False
 5382750008,"AI Infrastructure Operations, Demand Planning",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5382750008,data_ai,mid_or_unknown,us,True
@@ -22,36 +23,38 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5183051008,"Anthropic Fellows Program, ML Systems & Reinforcement Learning",,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183051008,data_ai,mid_or_unknown,uk,True
 5183053008,"Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183053008,other,mid_or_unknown,uk,False
 5426627008, APAC GTM Enablement Lead,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5426627008,other,senior,other,False
-5427309008,APAC Recruiting Coordinator,,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5427309008,people_admin,mid_or_unknown,other,False
+5427309008,APAC Recruiting Coordinator,,Singapore,2026-12-10T18:41:17-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5427309008,people_admin,mid_or_unknown,other,False
 5500029008,APAC Regional Workplace Manager,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5500029008,other,senior,other,False
-5358148008,APAC Tax Lead,,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358148008,accounting_finance,senior,other,False
-5450798008,Applied AI Architect,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5450798008,data_ai,mid_or_unknown,other,True
+5358148008,APAC Tax Lead,,Singapore,2026-12-10T18:41:16-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358148008,accounting_finance,senior,other,False
 5076109008,Applied AI Architect,,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5076109008,data_ai,mid_or_unknown,other,True
-5476577008,Applied AI Architect,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5476577008,data_ai,mid_or_unknown,other,True
 5424310008,Applied AI Architect,,"Mumbai, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424310008,data_ai,mid_or_unknown,other,True
-5486776008,"Applied AI Architect, Beneficial Deployment",,"Bangalore, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5486776008,data_ai,mid_or_unknown,other,True
+5450798008,Applied AI Architect,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5450798008,data_ai,mid_or_unknown,other,True
+5476577008,Applied AI Architect,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5476577008,data_ai,mid_or_unknown,other,True
 5486780008,"Applied AI Architect, Beneficial Deployment",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5486780008,data_ai,mid_or_unknown,other,True
+5486776008,"Applied AI Architect, Beneficial Deployment",,"Bangalore, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5486776008,data_ai,mid_or_unknown,other,True
 5502942008,"Applied AI Architect, Beneficial Deployments (Global Education)",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502942008,data_ai,mid_or_unknown,uk,True
 5471361008,"Applied AI Architect, Beneficial Deployments (Global & Public Health)",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5471361008,data_ai,mid_or_unknown,us,True
 5484035008,"Applied AI Architect, Beneficial Deployments (Non-Profits)",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5484035008,data_ai,mid_or_unknown,us,True
 5192805008,"Applied AI Architect, Commercial",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5192805008,data_ai,mid_or_unknown,us,True
+5507949008,"Applied AI Architect,Cybersecurity",,"Sydney, Australia",2026-12-11T09:24:50-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507949008,data_ai,mid_or_unknown,other,True
+5507943008,"Applied AI Architect,Cybersecurity",,Singapore,2026-12-11T09:22:37-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507943008,data_ai,mid_or_unknown,other,True
+5507935008,"Applied AI Architect, Cybersecurity",,"Bangalore, India",2026-12-11T09:26:03-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507935008,data_ai,mid_or_unknown,other,True
 5445806008,"Applied AI Architect, Cyber Specialist ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5445806008,data_ai,mid_or_unknown,us,True
 5473198008,"Applied AI Architect, Democratic Partnerships ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5473198008,data_ai,mid_or_unknown,us,True
 5226862008,"Applied AI Architect, Digital Natives Business ",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5226862008,data_ai,mid_or_unknown,other,True
 5383335008,"Applied AI Architect, Enterprise Tech",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5383335008,data_ai,mid_or_unknown,us,True
 5461252008,Applied AI Architect ( Global Customers),,"Bangalore, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5461252008,data_ai,mid_or_unknown,other,True
-5502013008,"Applied AI Architect, Industries",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502013008,data_ai,mid_or_unknown,uk,True
-5390765008,"Applied AI Architect, Industries",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390765008,data_ai,mid_or_unknown,uk,True
 5482967008,"Applied AI Architect, Industries",,"Paris, France",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5482967008,data_ai,mid_or_unknown,other,True
-4461444008,"Applied AI Architect, Industries",,"New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4461444008,data_ai,mid_or_unknown,us,True
 5466640008,"Applied AI Architect, Industries",,"Zürich, CH",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5466640008,data_ai,mid_or_unknown,other,True
-5390770008,"Applied AI Architect, Industries ",,"Milan, Italy",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390770008,data_ai,mid_or_unknown,other,True
+5390765008,"Applied AI Architect, Industries",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390765008,data_ai,mid_or_unknown,uk,True
+5502013008,"Applied AI Architect, Industries",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502013008,data_ai,mid_or_unknown,uk,True
+4461444008,"Applied AI Architect, Industries",,"New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4461444008,data_ai,mid_or_unknown,us,True
 5390778008,"Applied AI Architect, Industries ",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390778008,data_ai,mid_or_unknown,other,True
-5473195008,"Applied AI Architect, International Policy",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5473195008,data_ai,mid_or_unknown,us,True
-5432583008,"Applied AI Architect, Partnerships",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432583008,data_ai,mid_or_unknown,uk,True
-5472677008,"Applied AI Architect, Partnerships",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5472677008,data_ai,mid_or_unknown,other,True
+5390770008,"Applied AI Architect, Industries ",,"Milan, Italy",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390770008,data_ai,mid_or_unknown,other,True
 5426933008,"Applied AI Architect, Partnerships",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5426933008,data_ai,mid_or_unknown,other,True
+5432583008,"Applied AI Architect, Partnerships",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432583008,data_ai,mid_or_unknown,uk,True
 5447368008,"Applied AI Architect, Partnerships",,"Bangalore, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5447368008,data_ai,mid_or_unknown,other,True
+5472677008,"Applied AI Architect, Partnerships",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5472677008,data_ai,mid_or_unknown,other,True
 5300430008,"Applied AI Architect, Partnerships ",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5300430008,data_ai,mid_or_unknown,us,True
 5382518008,"Applied AI Architect, Public Sector ",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5382518008,data_ai,mid_or_unknown,us,True
 5455627008,"Applied AI Architect, Public Sector (Federal Civilan)",,"New York City, NY; San Francisco, CA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5455627008,data_ai,mid_or_unknown,us,True
@@ -59,8 +62,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5455618008,"Applied AI Architect, Public Sector (State & Local Government)",,"Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5455618008,data_ai,mid_or_unknown,us,True
 5432554008,"Applied AI Architects, Partner",,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432554008,data_ai,mid_or_unknown,other,True
 5439499008,"Applied AI Architects, Partner ",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5439499008,data_ai,mid_or_unknown,other,True
-5432573008,"Applied AI Architect, Startups",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432573008,data_ai,mid_or_unknown,uk,True
 5406982008,"Applied AI Architect, Startups",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5406982008,data_ai,mid_or_unknown,us,True
+5432573008,"Applied AI Architect, Startups",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432573008,data_ai,mid_or_unknown,uk,True
 5409008008,"Applied AI Architect, Strategic Enterprise Tech",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5409008008,data_ai,mid_or_unknown,us,True
 5491480008,"Applied AI Architect, Technology Partnerships",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5491480008,data_ai,mid_or_unknown,us,True
 5445760008,"Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5445760008,data_ai,mid_or_unknown,uk,True
@@ -72,7 +75,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5506988008,"Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506988008,data_ai,senior,us,True
 5445410008,"Applied AI Engineer, Public Sector ",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5445410008,data_ai,mid_or_unknown,us,True
 5432575008,"Applied AI Engineer, Startups",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432575008,data_ai,mid_or_unknown,uk,True
-5454650008,"Applied AI Engineer, Startups (Life Sciences)",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5454650008,data_ai,mid_or_unknown,us,True
 5454673008,"Applied AI Engineer, Startups (Physical AI)",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5454673008,data_ai,mid_or_unknown,us,True
 5390811008,"Applied AI, Research Engineer ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390811008,data_ai,mid_or_unknown,us,True
 5468939008,"Applied Scientist, Engineering",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5468939008,software_engineering,mid_or_unknown,us,False
@@ -87,8 +89,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5379593008,AV Production Specialist,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5379593008,other,mid_or_unknown,us,False
 5391184008,"AWS GTM Partnership Lead, Global System Integrators",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391184008,other,senior,us,False
 5391227008,"AWS GTM Partnership Lead, Public Sector & Nonprofits",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391227008,other,senior,us,False
-5396186008,Business Development Representative,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5396186008,sales,mid_or_unknown,us,False
 5496157008,Business Development Representative,,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5496157008,sales,mid_or_unknown,other,False
+5396186008,Business Development Representative,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5396186008,sales,mid_or_unknown,us,False
 5471118008,Business Recruiter,,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5471118008,people_admin,mid_or_unknown,dublin,False
 5471100008,"Business Recruiter, London",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5471100008,people_admin,mid_or_unknown,uk,False
 5416829008,"Business Systems Analyst, New Product Introduction",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5416829008,other,mid_or_unknown,us,False
@@ -96,6 +98,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5432020008,Capacity Deployment Lead - Data Center Operations,,"Remote-Friendly, United States",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432020008,other,senior,us,False
 5391257008,Channel Partner Manager,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391257008,other,senior,other,False
 5441387008,"Channel Partner Manager, Public Sector",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5441387008,other,senior,us,False
+5504163008,"Channel Partner Manager, Public Sector",,"London, UK",2026-12-11T11:40:49-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504163008,other,senior,uk,False
 5506994008,Chip Design Verification Engineer,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506994008,software_engineering,mid_or_unknown,us,False
 5506813008,Chip Physical Design Engineer,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506813008,software_engineering,mid_or_unknown,us,False
 5481396008,"CMC & Manufacturing Lead, Life Sciences",,"Remote-Friendly, United States",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5481396008,other,senior,us,False
@@ -140,21 +143,23 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5497271008,"Customer Marketing Manager, Enterprise Tech",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5497271008,marketing_content,senior,us,False
 5449415008,"Customer Program Manager, Executive Briefings",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5449415008,other,senior,us,False
 5451376008,Customer  Success Manager,,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5451376008,other,senior,other,False
-5391112008,Customer Success Manager,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391112008,customer_support,senior,other,False
 5456491008,Customer Success Manager,,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5456491008,customer_support,senior,other,False
 5391102008,Customer Success Manager,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391102008,customer_support,senior,uk,False
+5391112008,Customer Success Manager,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391112008,customer_support,senior,other,False
 5398438008,"Customer Success Manager, Beneficial Deployments",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5398438008,customer_support,senior,us,False
 5462040008,"Customer Success Manager, Beneficial Deployments EMEA",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5462040008,customer_support,senior,uk,False
 5416026008,"Customer Success Manager, Beneficial Deployments - Life Sciences",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5416026008,customer_support,senior,us,False
 5427479008,"Customer Success Manager, Public Sector (National Security) ",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5427479008,customer_support,senior,us,False
 5063099008,"Customer Success Manager, Southern Europe",,"Paris, France",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5063099008,customer_support,senior,other,False
 5392957008,"Customer Success Manager, Top Accounts",,"San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5392957008,customer_support,senior,us,False
-5406367008,Cyber Evaluations Engineer,,"San Francisco, CA | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5406367008,software_engineering,mid_or_unknown,us,False
+5406367008,Cyber Evaluations Engineer,,"San Francisco, CA | Washington, DC",2026-12-10T18:20:37-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5406367008,software_engineering,mid_or_unknown,us,False
 5449091008,Cybersecurity Sales Specialist,,"Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5449091008,sales,mid_or_unknown,us,False
 5468352008,"Data Center Asset Management, Commercial Associate ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5468352008,other,junior,us,False
 5446290008,"Data Center Capacity Delivery, Canada",,Remote-Friendly (Travel Required) | Canada,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446290008,other,mid_or_unknown,remote,False
+5508491008,Data Center Electrical Engineer,,"Remote-Friendly (Travel Required), United States",2026-12-11T12:26:02-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508491008,software_engineering,mid_or_unknown,us,False
 5454474008,Data Center Energy Lead,,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5454474008,other,senior,us,False
 5386214008,Data Center Facility Operations Lead,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5386214008,other,senior,other,False
+5508496008,Data Center Mechanical Engineer,,"Remote-Friendly (Travel Required), United States",2026-12-11T12:27:27-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508496008,software_engineering,mid_or_unknown,us,False
 5409569008,"Data Center OFE - Sourcing Lead, Data Center Power & Cooling",,"Remote-Friendly, United States",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5409569008,other,senior,us,False
 5507342008,Data Center Operations Lead - Partner Site Operations,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507342008,other,senior,other,False
 5464234008,"Data Foundations, GTM Systems",,"San Francisco, CA | New York City, NY; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5464234008,other,mid_or_unknown,us,False
@@ -168,13 +173,14 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5409055008,"Director, Finance Systems - QTC ",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5409055008,other,leadership,us,False
 5441867008,"Director, Infrastructure Lease Accounting",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5441867008,accounting_finance,leadership,us,False
 5430222008,"Director, IT SOX",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5430222008,other,leadership,us,False
-5357955008,"Director of Payroll, APAC",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5357955008,accounting_finance,leadership,other,False
+5357955008,"Director of Payroll, APAC",,Singapore,2026-12-10T18:41:15-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5357955008,accounting_finance,leadership,other,False
 5451912008,"Director, Order-to-Cash Assurance",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5451912008,other,leadership,us,False
 5076754008,"Director, Revenue Accounting",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5076754008,accounting_finance,leadership,us,False
 5444583008,"Director, SOX Infrastructure",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5444583008,other,leadership,us,False
 5501861008,"Director, Tax Policy and Special Projects",,"New York City, NY; San Francisco, CA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5501861008,accounting_finance,leadership,us,False
 5504226008,"Director, Technical Accounting - Investments",,"San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504226008,accounting_finance,leadership,us,False
 5205541008,"Director, Technical Revenue Accounting",,"San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5205541008,accounting_finance,leadership,us,False
+5507727008,Discovery Operations Analyst,,"New York City, NY; San Francisco, CA; Washington, DC",2026-12-11T15:06:02-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507727008,other,mid_or_unknown,us,False
 5482310008,"Docs Lead, Platform ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5482310008,other,senior,us,False
 5468392008,Electrical Engineer,,"Austin, TX",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5468392008,software_engineering,mid_or_unknown,us,False
 5506393008,EMEA Communications Associate,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506393008,marketing_content,junior,uk,False
@@ -204,6 +210,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5506255008,Enterprise Account Executive - Banking,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506255008,sales,mid_or_unknown,uk,False
 5449831008,Enterprise Account Executive - CEE,,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5449831008,sales,mid_or_unknown,other,False
 5507652008,"Enterprise Account Executive, Cyber ",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507652008,sales,mid_or_unknown,other,False
+5508615008,"Enterprise Account Executive, Cybersecurity ",,"Bangalore, India",2026-12-11T08:07:37-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508615008,sales,mid_or_unknown,other,False
 5227904008,"Enterprise Account Executive, Digital Native Business - Munich",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5227904008,sales,mid_or_unknown,other,False
 5391340008,Enterprise Account Executive - DNB,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391340008,sales,mid_or_unknown,other,False
 5118189008,"Enterprise Account Executive, DoW/IC",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5118189008,sales,mid_or_unknown,us,False
@@ -215,7 +222,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5470905008,Enterprise Account Executive - FSI,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5470905008,sales,mid_or_unknown,other,False
 5470906008,Enterprise Account Executive - Healthcare & Life Science,,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5470906008,sales,mid_or_unknown,other,False
 5506257008,Enterprise Account Executive - Insurance,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506257008,sales,mid_or_unknown,uk,False
-5448366008,"Enterprise Account Executive - Manufacturing Industries, Taiwan",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5448366008,sales,mid_or_unknown,other,False
+5448366008,"Enterprise Account Executive - Manufacturing Industries, Taiwan",,Singapore,2026-12-10T18:41:18-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5448366008,sales,mid_or_unknown,other,False
 5497703008,"Enterprise Account Executive, Pharma, Healthcare & Life Science",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5497703008,sales,mid_or_unknown,other,False
 5458689008,"Enterprise Account Executive, Public Sector",,"Milan, Italy",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5458689008,sales,mid_or_unknown,other,False
 5458064008,"Enterprise Account Executive, Public Sector",,"Madrid, Spain",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5458064008,sales,mid_or_unknown,other,False
@@ -226,28 +233,30 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5385626008,Executive Services Program Manager,,"Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5385626008,other,senior,us,False
 4610158008,"[Expression of Interest] Research Engineer / Scientist, Alignment - London",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4610158008,software_engineering,mid_or_unknown,uk,False
 4980436008," [Expression of Interest] Research Manager, Interpretability",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4980436008,other,senior,us,False
-5479890008,"External Affairs, Southeast Asia",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5479890008,other,mid_or_unknown,other,False
+5479890008,"External Affairs, Southeast Asia",,Singapore,2026-12-10T18:41:18-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5479890008,other,mid_or_unknown,other,False
 5498556008,"External Affairs, US Federal ",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498556008,other,mid_or_unknown,us,False
 5277776008,Field Executive Architect,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5277776008,other,mid_or_unknown,us,False
-5444773008,"Field Marketing Lead, Cybersecurity ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5444773008,marketing_content,senior,us,False
+5443875008,"Finance & Strategy Compute, Infrastructure",,"San Francisco, CA",2026-12-10T23:13:23-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5443875008,other,mid_or_unknown,us,False
+5107489008,"Finance & Strategy, Datacenters",,"San Francisco, CA | New York City, NY",2026-12-11T11:19:44-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5107489008,other,mid_or_unknown,us,False
 5358090008,"Finance & Strategy, Deal Strategy",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358090008,other,mid_or_unknown,us,False
-5437933008,"Finance & Strategy, Deal Strategy",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5437933008,other,mid_or_unknown,dublin,False
 5433843008,"Finance & Strategy, Deal Strategy",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5433843008,other,mid_or_unknown,uk,False
-5448886008,"Finance & Strategy, Deal Strategy - APAC",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5448886008,other,mid_or_unknown,other,False
-5505693008,"Finance & Strategy, GTM AMER Sales",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505693008,sales,mid_or_unknown,us,False
+5437933008,"Finance & Strategy, Deal Strategy",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5437933008,other,mid_or_unknown,dublin,False
+5448886008,"Finance & Strategy, Deal Strategy - APAC",,Singapore,2026-12-10T18:41:17-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5448886008,other,mid_or_unknown,other,False
+5505693008,"Finance & Strategy, GTM AMER Sales",,"San Francisco, CA",2026-12-11T17:07:56-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505693008,sales,mid_or_unknown,us,False
 5079133008,"Finance & Strategy, GTM - Korea",,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5079133008,other,mid_or_unknown,other,False
 5475456008,"Finance Systems Lead, International",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5475456008,other,senior,dublin,False
 5483403008,Finance Systems Production Support Lead,,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5483403008,other,senior,us,False
+5423029008,Forward Deployed Engineer,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5423029008,software_engineering,mid_or_unknown,uk,False
+5302966008,Forward Deployed Engineer,,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5302966008,software_engineering,mid_or_unknown,us,False
 5391021008,Forward Deployed Engineer,,"Paris, France",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391021008,software_engineering,mid_or_unknown,other,False
 5391016008,Forward Deployed Engineer,,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391016008,software_engineering,mid_or_unknown,other,False
-5302966008,Forward Deployed Engineer,,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5302966008,software_engineering,mid_or_unknown,us,False
-5423029008,Forward Deployed Engineer,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5423029008,software_engineering,mid_or_unknown,uk,False
 5497409008,Forward Deployed  Engineer,,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5497409008,software_engineering,mid_or_unknown,other,False
 5500970008,Frontend Chip Design Engineer,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5500970008,software_engineering,mid_or_unknown,us,False
 5386971008,"Front End Engineer, Marketing",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5386971008,software_engineering,mid_or_unknown,us,False
 5498373008,Global Entity Expansion Lead,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498373008,other,senior,us,False
 5237923008,"Global Head of Renewals, Product & Engineering",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5237923008,software_engineering,leadership,us,False
 5500928008,Global Partner Community & Engagement Lead,,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5500928008,other,senior,us,False
+5507497008,"Grants Manager, Corporate Philanthropy",,"San Francisco, CA",2026-12-10T21:35:59-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507497008,other,senior,us,False
 4423394008,"Growth Account Executive, AI Native",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4423394008,data_ai,mid_or_unknown,us,True
 5079916008,"Growth Account Executive, Startups",,"New York City, NY; San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5079916008,sales,mid_or_unknown,us,False
 5440799008,"Growth Account Executive, Startups",,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5440799008,sales,mid_or_unknown,dublin,False
@@ -258,16 +267,16 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5378092008,Hardware Lab Manager,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5378092008,other,senior,us,False
 5505954008,"Hardware Systems Engineer, Signal Integrity",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505954008,software_engineering,mid_or_unknown,us,False
 5505796008,"Hardware Systems Engineer, Thermal",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505796008,software_engineering,mid_or_unknown,us,False
-5424312008,"Head of ASEAN, Applied AI",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424312008,data_ai,leadership,other,True
+5424312008,"Head of ASEAN, Applied AI",,Singapore,2026-12-10T18:41:16-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424312008,data_ai,leadership,other,True
 5491578008,Head of Campaign Operations,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5491578008,other,leadership,us,False
 5456315008,"Head of Community Relations, Compute",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5456315008,other,leadership,us,False
 5424443008," Head of Customer Success, APAC ",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424443008,customer_support,leadership,other,False
 5358100008,Head of Deal Desk - International,,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358100008,other,leadership,dublin,False
-5502037008,"Head of Digital Natives & Startups, ASEAN",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502037008,other,leadership,other,False
+5502037008,"Head of Digital Natives & Startups, ASEAN",,Singapore,2026-12-10T18:41:18-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502037008,other,leadership,other,False
 5461190008,Head of Enablement Experience & Innovation,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5461190008,other,leadership,us,False
 5390992008,"Head of Field Programs, EMEA",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390992008,other,leadership,uk,False
 5504706008,Head of GSOC,,"New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504706008,other,leadership,us,False
-5502035008,"Head of Industries, ASEAN",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502035008,other,leadership,other,False
+5502035008,"Head of Industries, ASEAN",,Singapore,2026-12-10T18:41:18-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502035008,other,leadership,other,False
 5490494008,Head of Laboratory Facilities,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5490494008,other,leadership,us,False
 5391504008,Head of National Security Sales (DoW/IC),,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391504008,sales,leadership,us,False
 5391207008,"Head of Partnerships, Japan",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391207008,other,leadership,other,False
@@ -287,6 +296,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5463197008,International Equity Accounting and Reporting,,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5463197008,accounting_finance,mid_or_unknown,us,False
 5460837008,International Finance Program Management,,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460837008,other,mid_or_unknown,dublin,False
 5475136008,International Infrastructure Accounting,,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5475136008,accounting_finance,mid_or_unknown,dublin,False
+5507996008,"International Policy Lead, Technical Government Partnerships",,"San Francisco, CA",2026-12-11T16:41:13-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5507996008,other,senior,us,False
 5506885008,"International Policy Lead, Technical Government Partnerships",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506885008,other,senior,uk,False
 5498882008,"IP Counsel, Copyright",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498882008,legal,mid_or_unknown,us,False
 5453569008,"IP Counsel, Life Sciences Patents",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5453569008,legal,mid_or_unknown,us,False
@@ -300,7 +310,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5445625008,"IT Systems Engineer, Client Platform Engineer, macOS",,"Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5445625008,software_engineering,mid_or_unknown,us,False
 5450479008,"IT Systems Engineer, M&A",,"Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5450479008,software_engineering,mid_or_unknown,us,False
 5396384008,"IT Systems Engineer, Mobile Client Platform Engineer ",,"Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5396384008,software_engineering,mid_or_unknown,us,False
-5415537008,Lead Technical Instructor,,"New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5415537008,other,senior,us,False
 5462661008,Learning & Education Specialist,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5462661008,other,mid_or_unknown,us,False
 5501622008,Legal Operations Specialist,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5501622008,legal,mid_or_unknown,us,False
 5274117008,"Legal Program Manager, Compute & Infrastructure",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5274117008,legal,senior,us,False
@@ -310,10 +319,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5391356008,"Manager, Account Executive",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391356008,sales,senior,other,False
 5502443008,"Manager, Account Executive - Startups",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502443008,sales,senior,us,False
 5492007008,"Manager, Account Executive - Strategic  AI Native Businesses",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5492007008,data_ai,senior,us,True
-5443331008,"Manager, Applied AI Architect",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5443331008,data_ai,senior,other,True
 5480986008,"Manager, Applied AI Architect",,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5480986008,data_ai,senior,other,True
+5443331008,"Manager, Applied AI Architect",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5443331008,data_ai,senior,other,True
 5390890008,"Manager Applied AI Architecture, Healthcare & Life Sciences",,"New York City, NY; San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390890008,data_ai,senior,us,True
 5442934008,"Manager, Applied AI Engineering (Megas) ",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5442934008,data_ai,senior,us,True
+5390774008,"Manager, Applied AI Engineer Specialists",,"London, UK",2026-12-11T16:12:20-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390774008,data_ai,senior,uk,True
 5489900008,"Manager, Compliance & Regulatory Operations",,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5489900008,legal,senior,us,False
 5502282008,"Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",,"San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502282008,other,senior,us,False
 5391782008,"Manager, Corporate Network Engineering",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391782008,software_engineering,senior,us,False
@@ -326,10 +336,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5473344008,"Manager, Enterprise Sales - Industries, ANZ",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5473344008,sales,senior,other,False
 5138289008,"Manager, Enterprise Sales - MedTech",,"Boston, MA; New York City, NY; San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5138289008,sales,senior,us,False
 5464926008,"Manager, Enterprise Sales - Pharma",,"Boston, MA; San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5464926008,sales,senior,us,False
-5385634008,"Manager, Forward Deployed Engineering",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5385634008,software_engineering,senior,uk,False
-5442048008,"Manager, Forward Deployed Engineering",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5442048008,software_engineering,senior,other,False
 5099753008,"Manager, Forward Deployed Engineering",,"New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5099753008,software_engineering,senior,us,False
+5385634008,"Manager, Forward Deployed Engineering",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5385634008,software_engineering,senior,uk,False
 5471721008,"Manager, Forward Deployed Engineering",,"Paris, France",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5471721008,software_engineering,senior,other,False
+5442048008,"Manager, Forward Deployed Engineering",,"Munich, Germany",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5442048008,software_engineering,senior,other,False
 4976328008,Manager– Growth Sales (AI-Native),,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4976328008,data_ai,senior,us,True
 5390865008,"Manager of Applied AI Architecture, Commercial",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390865008,data_ai,senior,us,True
 5446029008,"Manager of Applied AI Architecture, Startups",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446029008,data_ai,senior,us,True
@@ -350,8 +360,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 4949336008,"ML/Research Engineer, Safeguards",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4949336008,data_ai,mid_or_unknown,us,True
 5098025008,"Model Performance Software Engineer, Claude Code",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5098025008,software_engineering,mid_or_unknown,us,False
 5501536008,"Offensive Hardware Security Engineer, Platform Security",,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5501536008,software_engineering,mid_or_unknown,us,False
-5498173008,Office Experience Coordinator - Distributed Offices,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498173008,other,mid_or_unknown,uk,False
 5498169008,Office Experience Coordinator - Distributed Offices,,"Dublin, IE",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498169008,other,mid_or_unknown,dublin,False
+5498173008,Office Experience Coordinator - Distributed Offices,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498173008,other,mid_or_unknown,uk,False
 5358138008,"Operations Lead, Investor Relations",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358138008,other,senior,us,False
 5426617008,"[Paris] Enterprise Account Executive, Public Sector  ",,"Paris, France",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5426617008,sales,mid_or_unknown,other,False
 5475150008,"Partner Account Manager, ANZ",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5475150008,other,senior,other,False
@@ -380,6 +390,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5499471008,"Policy Communications Manager, DC",,"Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5499471008,marketing_content,senior,us,False
 5445316008,"Policy Communications Manager, Responsible Scaling, Security, and Governance",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5445316008,marketing_content,senior,us,False
 5392184008,"Policy Design Manager, Conventional Weapons",,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5392184008,other,senior,us,False
+5508116008,"Policy Development, Competition",,"New York City, NY; San Francisco, CA; Washington, DC",2026-12-10T21:26:31-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508116008,other,mid_or_unknown,us,False
 5453564008,"Policy Program Manager, Safeguards Regulatory ",,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5453564008,other,senior,us,False
 5477753008,"Principal Engineer, Privacy",,"London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5477753008,software_engineering,senior,uk,False
 5430695008,Privacy Counsel ,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5430695008,legal,mid_or_unknown,us,False
@@ -389,11 +400,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5425680008,"Procurement Operations Business Partner - Workplace, Security and People",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5425680008,other,mid_or_unknown,us,False
 5462761008,Product Counsel,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5462761008,legal,mid_or_unknown,us,False
 5152817008,Product Designer,,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5152817008,other,mid_or_unknown,us,False
-5446776008,"Product Designer, Growth",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446776008,other,mid_or_unknown,us,False
+5446776008,"Product Designer, Growth",,"New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA",2026-12-11T12:21:13-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446776008,other,mid_or_unknown,us,False
 5503755008,"Product Engineer, Finetuning ",,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5503755008,software_engineering,mid_or_unknown,us,False
 5358096008,"Product Finance & Strategy, Claude Platform, Forecasting & Rhythms",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5358096008,other,mid_or_unknown,us,False
 5123082008,"Product Management, Research",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5123082008,product_management,mid_or_unknown,us,False
 5394887008,"Product Manager, Claude Science",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5394887008,product_management,mid_or_unknown,us,False
+5504455008,"Product Manager, Compute",,"San Francisco, CA | New York City, NY",2026-12-11T13:39:10-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504455008,product_management,mid_or_unknown,us,False
 5497327008,"Product Manager, GTM Agents",,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5497327008,product_management,mid_or_unknown,us,False
 5504571008,"Product Manager, Platform Intelligence",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504571008,product_management,mid_or_unknown,us,False
 5393452008,"Product Manager, Public Sector",,"Remote-Friendly (Travel-Required) |  Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5393452008,product_management,mid_or_unknown,us,False
@@ -401,13 +413,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5400720008,"Product Manager, Safeguards (Generalist) ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5400720008,product_management,mid_or_unknown,us,False
 5477601008,"Product Manager, Seller Experience ",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5477601008,product_management,mid_or_unknown,us,False
 5502425008,"Product Marketing Manager, Integrations and Partners for Claude Apps",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5502425008,marketing_content,senior,us,False
-5470528008,"Product Marketing Manager, Knowledge Work - Enterprise",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5470528008,marketing_content,senior,us,False
 5424078008,"Product Marketing Manager, Platform",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424078008,marketing_content,senior,us,False
 5498210008,"Product Policy Manager, Access Programs",,"San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498210008,other,senior,us,False
 5498228008,"Product Policy Manager, Product Risk",,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5498228008,other,senior,us,False
 5499871008,"Product Policy Manager, Technical Policy",,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5499871008,other,senior,us,False
 5409551008,Product Support Specialist ,,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5409551008,customer_support,mid_or_unknown,other,False
 5491573008,"Program Manager, Cloud Partners",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5491573008,other,senior,us,False
+5508322008,"Program Manager, Corporate Accounting",,"San Francisco, CA",2026-12-11T16:05:27-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508322008,accounting_finance,senior,us,False
 5422952008,Protective Intelligence Analyst ,,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5422952008,other,mid_or_unknown,us,False
 5473110008,"Public Policy, Strategic Advisory ",,"San Francisco, CA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5473110008,other,mid_or_unknown,us,False
 5487213008,Public Sector Partner Program Lead,,"New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5487213008,other,senior,us,False
@@ -422,14 +434,14 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5424111008,Recruiting Analytics Data Engineer ,,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5424111008,data_ai,mid_or_unknown,us,False
 5501564008,"Red Team Engineer, Safeguards",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5501564008,software_engineering,mid_or_unknown,us,False
 5460519008,"Regional Research Economist, Economic Research",,"Seoul, South Korea",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460519008,other,mid_or_unknown,other,False
-5231200008,"Regional Research Economist, Economic Research",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5231200008,other,mid_or_unknown,uk,False
-5231205008,"Regional Research Economist, Economic Research",,Singapore,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5231205008,other,mid_or_unknown,other,False
 5460524008,"Regional Research Economist, Economic Research",,"Bangalore, India",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460524008,other,mid_or_unknown,other,False
-5460521008,"Regional Research Economist, Economic Research",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460521008,other,mid_or_unknown,other,False
 5460515008,"Regional Research Economist, Economic Research",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460515008,other,mid_or_unknown,other,False
+5231200008,"Regional Research Economist, Economic Research",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5231200008,other,mid_or_unknown,uk,False
+5460521008,"Regional Research Economist, Economic Research",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5460521008,other,mid_or_unknown,other,False
+5231205008,"Regional Research Economist, Economic Research",,Singapore,2026-12-10T18:41:15-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5231205008,other,mid_or_unknown,other,False
 5468548008,Resale Operations Lead,,"San Francisco, CA | New York City, NY",2026-12-10T17:35:04-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5468548008,other,senior,us,False
 5285248008,"Research Associate, Biology",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5285248008,other,junior,us,False
-5413418008,Research Counsel,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5413418008,legal,mid_or_unknown,us,False
+5413418008,Research Counsel,,"San Francisco, CA | New York City, NY",2026-12-10T19:39:31-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5413418008,legal,mid_or_unknown,us,False
 5505985008,"Research Counsel, Bio & Life Sciences",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505985008,legal,mid_or_unknown,us,False
 5477416008,"Research Engineer, AI Monitoring",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5477416008,data_ai,mid_or_unknown,uk,True
 5485188008,"Research Engineer, Beneficial Deployments",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5485188008,software_engineering,mid_or_unknown,us,False
@@ -475,7 +487,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5461863008,"Research Scientist, Life Sciences (Computational Chemistry)",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5461863008,data_ai,mid_or_unknown,us,False
 5467092008,"Research Scientist, Life Sciences (Large Molecules, Antibody Design) ",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5467092008,data_ai,mid_or_unknown,us,False
 5467099008,"Research Scientist, Life Sciences (Large Molecules, Process Development) ",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5467099008,data_ai,mid_or_unknown,us,False
-5391199008,"Reseller Operations Manager, Japan & Korea",,"Tokyo, Japan",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5391199008,other,senior,other,False
 5475156008,"Revenue Strategy and Operations , ANZ",,"Sydney, Australia",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5475156008,other,mid_or_unknown,other,False
 5432425008,Risk & Insurance Specialist,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5432425008,other,mid_or_unknown,us,False
 5319626008,"Safeguards Enforcement Analyst, Access Controls & Identity",,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5319626008,other,mid_or_unknown,us,False
@@ -531,21 +542,19 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5412272008,"Software Engineer, Observability & Profiling",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5412272008,software_engineering,mid_or_unknown,uk,False
 5283063008,"Software Engineer, Research Productivity",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5283063008,software_engineering,mid_or_unknown,us,False
 4981828008,"Software Engineer, Research Tools",,"San Francisco, CA | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4981828008,software_engineering,mid_or_unknown,us,False
-5440427008,"Software Engineer, Sandboxing",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5440427008,software_engineering,mid_or_unknown,us,False
 5421263008,"Software Engineer, Tokens and Prompt Structures",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5421263008,software_engineering,mid_or_unknown,us,False
 5463888008,"Solutions Marketing Manager, Emerging Industries",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5463888008,marketing_content,senior,us,False
 4502508008,Staff+ Application Security Engineer,,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4502508008,software_engineering,senior,us,False
 5449229008,Staff Forward Deployed Engineer,,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5449229008,software_engineering,senior,us,False
-5495262008,"Staff Forward Deployed Engineer, Life Sciences",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5495262008,software_engineering,senior,us,False
+5495262008,"Staff Forward Deployed Engineer, Life Sciences",,"San Francisco, CA | New York City, NY",2026-12-11T16:45:53-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5495262008,software_engineering,senior,us,False
 5369710008,"Staff+ Fullstack Software Engineer, Safeguards Engineering",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5369710008,software_engineering,senior,us,False
-5211297008,"Staff Infrastructure Engineer, Cluster Infrastructure",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5211297008,software_engineering,senior,uk,False
 4593216008,"Staff Research Engineer, Discovery Team",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4593216008,software_engineering,senior,us,False
 5442680008,"Staff Research Engineer, Multi-Agent Scaling",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5442680008,software_engineering,senior,us,False
 5404725008,"Staff+ Research Engineer, RL Data Platform",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5404725008,software_engineering,senior,us,False
 4017544008,"Staff+ Research Scientist, Multi-Agent",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4017544008,data_ai,senior,us,False
 5250052008,"Staff Security Engineer, Risk Engineering",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5250052008,software_engineering,senior,us,False
 5419154008,Staff / Senior Data Center Security Engineer,,"Remote-Friendly (Travel Required) | San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5419154008,software_engineering,senior,us,False
-5434691008,Staff / Senior Physical Security Systems Engineer,,"Remote-Friendly (Travel Required) | San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5434691008,software_engineering,senior,us,False
+5434691008,Staff / Senior Physical Security Systems Engineer,,"Remote-Friendly (Travel Required) | San Francisco, CA",2026-12-10T18:23:03-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5434691008,software_engineering,senior,us,False
 5385998008,"Staff + Senior Software Engineer, Inference",,"Ontario, CAN",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5385998008,software_engineering,senior,other,False
 5245851008,"Staff + Senior Software Engineer, Inference Infrastructure",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5245851008,software_engineering,senior,us,False
 5434559008,"Staff / Senior Software Engineer, Security Fusion Platform",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5434559008,software_engineering,senior,us,False
@@ -569,7 +578,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5063007008,"Staff+ Software Engineer, Cybersecurity Products",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5063007008,software_engineering,senior,us,False
 5301750008,"Staff+ Software Engineer, Databases",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5301750008,software_engineering,senior,us,False
 5114768008,"Staff+ Software Engineer, Data Infrastructure",,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5114768008,software_engineering,senior,us,False
-5484144008,"Staff+ Software Engineer, Deployment",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5484144008,software_engineering,senior,uk,False
 5466480008,"Staff+ Software Engineer, Deployment",,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5466480008,software_engineering,senior,us,False
 5290360008,"Staff+ Software Engineer, Developer Acceleration",,"San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5290360008,software_engineering,senior,us,False
 5110511008,"Staff+ Software Engineer, Developer Productivity",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5110511008,software_engineering,senior,us,False
@@ -587,7 +595,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5363469008,"Staff Software Engineer, Growth ",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5363469008,software_engineering,senior,us,False
 5390966008,"Staff Software Engineer, GTM AI Engineering ",,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390966008,data_ai,senior,us,True
 5257650008,"Staff+ Software Engineer, Inference Velocity",,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5257650008,software_engineering,senior,us,False
-5387083008,"Staff Software Engineer, Infrastructure (Distributed Systems)",,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5387083008,software_engineering,senior,uk,False
 4970314008,"Staff+ Software Engineer, Infrastructure (Distributed Systems)",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/4970314008,software_engineering,senior,us,False
 5481096008,"Staff Software Engineer, Internal Products",,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5481096008,software_engineering,senior,us,False
 5499334008,"Staff+ Software Engineer, Internal Tooling Platform",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5499334008,software_engineering,senior,us,False
@@ -595,6 +602,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5456453008,"Staff+ Software Engineer, Memory & Search",,"New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5456453008,software_engineering,senior,us,False
 5419869008,"Staff+ Software Engineer, ML Inference Path",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5419869008,data_ai,senior,us,True
 5419868008,"Staff+ Software Engineer, ML Sampling Path",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5419868008,data_ai,senior,us,True
+5508560008,"Staff+ Software Engineer, Multi-Agent Systems",,"London, UK",2026-12-11T04:21:49-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5508560008,software_engineering,senior,uk,False
 5505465008,"Staff+ Software Engineer, Multi-Agent Systems",,"New York City, NY; San Francisco, CA; Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505465008,software_engineering,senior,us,False
 5139910008,"Staff+ Software Engineer, Observability",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5139910008,software_engineering,senior,us,False
 5325909008,"Staff+ Software Engineer, Payment Fraud ",,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5325909008,software_engineering,senior,us,False
@@ -658,6 +666,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5446607008,"Success Programs Manager, Scaled Digital Success",,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446607008,other,senior,us,False
 5504201008,Supplier Industrialization Engineer,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5504201008,software_engineering,mid_or_unknown,us,False
 5427893008,"Supplier Security & Assurance, Security GRC",,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5427893008,other,mid_or_unknown,us,False
+5399225008,"Supply Chain Manager, Data Center Infrastructure Equipment",,"Austin, TX; San Francisco, CA",2026-12-11T15:08:41-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5399225008,other,senior,us,False
 5228463008,Support Engineer,,"San Francisco, CA | New York City, NY | Seattle, WA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5228463008,software_engineering,mid_or_unknown,us,False
 5456016008,"Tabletop Exercise Lead, The Anthropic Institute",,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5456016008,other,senior,us,False
 5066997008,Technical CBRN-E  Threat Investigator ,,"San Francisco, CA | New York City, NY | Washington, DC",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5066997008,other,mid_or_unknown,us,False
@@ -698,6 +707,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 5506389008,UK & Nordics Communications Lead,,"London, UK",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5506389008,marketing_content,senior,uk,False
 5235692008,VC Partnerships Lead,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5235692008,other,senior,us,False
 5446069008,Vendor Admin Lead,,"San Francisco, CA",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446069008,other,senior,us,False
+5505998008,Vendor Operations Specialist,,"San Francisco, CA | New York City, NY",2026-12-11T13:25:31-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5505998008,other,mid_or_unknown,us,False
 5503196008,Web Designer,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5503196008,other,mid_or_unknown,us,False
 5503193008,"Web Designer, Editorial",,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5503193008,other,mid_or_unknown,us,False
 5472952008,Web Design Manager,,"San Francisco, CA | New York City, NY",2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5472952008,other,senior,us,False
