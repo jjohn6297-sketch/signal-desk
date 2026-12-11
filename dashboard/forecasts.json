@@ -2657,10 +2657,13 @@
 "event_date": "2026-12-10",
 "resolves_by": "2026-12-11",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.57,
+"evidence": {
+"summary": "BLS November 2026 CPI (released 10 Dec): all items less food and energy +0.2% s.a. m/m after +0.3% in each of the preceding three months; all items -0.1% m/m; 12-month core 2.9%, all items 3.7%; shelter +0.4% m/m",
+"url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+}
 },
 {
 "id": "EV-20261209-FED-3",
@@ -2954,6 +2957,28 @@
 "made_at": "2026-12-10",
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
+},
+{
+"id": "EV-20261218-BOJ-1",
+"kind": "event",
+"thesis": "long-duration-bonds",
+"thesis_title": "Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms",
+"statement": "Bank of Japan raises its short-term policy rate by 25bp to 1.50% at its 17-18 December 2026 meeting",
+"probability": 0.964,
+"probability_raw": 0.92,
+"override": null,
+"reasoning": "All 70 economists in a Reuters poll taken 1-9 December expect a hike to 1.50%; OIS priced about 86% on 30 November after Ueda signalled a December move. The BoJ rarely surprises against a unanimous poll once the governor has pre-signalled, so slightly above market pricing.",
+"expected": "Hike to 1.50%, with guidance that further gradual hikes follow if the outlook is realised",
+"if_yes": "Third BoJ hike in 2026; adds upward pressure on global long yields through Japanese investors' home bias, a further headwind for the bonds bet",
+"if_no": "A pause with the yen near 161 per dollar would be a surprise; likely yen weakness and some relief for global duration",
+"made_at": "2026-12-11",
+"event_date": "2026-12-18",
+"resolves_by": "2026-12-19",
 "method": "judged",
 "status": "open",
 "outcome": null,

@@ -12,6 +12,7 @@ consensus:
 variant_view: Inflation is energy-led (core CPI 2.6%, 5y5y 2.20%) while growth stalls (Sep payrolls +29k); if oil
   fades the hiking path breaks
 evidence_for:
+- {"date": "2026-12-11", "claim": "November core CPI rose 0.2% s.a. m/m (after +0.3% in each of the three previous months), headline -0.1%; 12-month core 2.9%. EV-20261210-US-1 (75.5% on +0.3% or more) missed. Does not undo the hit kill criterion (December dots)", "source": "https://www.bls.gov/news.release/cpi.nr0.htm", "engine": "daily-run"}
 - {"date": "2026-12-10", "claim": "10-year about 4.98% after the decision on 9 Dec (2-year 4.83%), below the 5.40% kill line; SEP 2027 unemployment 4.2%", "source": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/", "engine": "daily-run"}
 - {"date": "2026-12-04", "claim": "November payrolls -6,000; September and October revised down a combined 78,000; average hourly earnings +0.2% m/m, 3.0% y/y. Unemployment fell to 4.0%, and a 9 Dec hike is still priced at about 88%", "source": "https://www.bls.gov/news.Release/empsit.htm", "engine": "daily-run"}
 - {"date": "2026-12-02", "claim": "ADP private employment +76,000 in November, October cut to 67,000 from 86,000; large firms added only 13,000", "source": "https://stockanalysis.com/news/adp-private-payrolls-november-2026/", "engine": "daily-run"}

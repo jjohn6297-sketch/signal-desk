@@ -936,10 +936,16 @@
 "value": 3.55
 },
 {
-"key": "hy_spread|2026-12-08|last",
+"key": "hy_spread|2026-12-11",
 "id": "hy_spread",
-"date": "2026-12-08",
-"value": 3.6
+"date": "2026-12-11",
+"value": 3.65
+},
+{
+"key": "hy_spread|2026-12-09|last",
+"id": "hy_spread",
+"date": "2026-12-09",
+"value": 3.65
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -2172,10 +2178,16 @@
 "value": 0.22
 },
 {
-"key": "curve_10y2y|2026-12-08|last",
+"key": "curve_10y2y|2026-12-11",
 "id": "curve_10y2y",
-"date": "2026-12-08",
-"value": 0.18
+"date": "2026-12-11",
+"value": 0.15
+},
+{
+"key": "curve_10y2y|2026-12-10|last",
+"id": "curve_10y2y",
+"date": "2026-12-10",
+"value": 0.15
 },
 {
 "key": "ust10y|2023-01-06",
@@ -3408,10 +3420,16 @@
 "value": 5.01
 },
 {
-"key": "ust10y|2026-12-07|last",
+"key": "ust10y|2026-12-11",
 "id": "ust10y",
-"date": "2026-12-07",
-"value": 5.01
+"date": "2026-12-11",
+"value": 4.92
+},
+{
+"key": "ust10y|2026-12-09|last",
+"id": "ust10y",
+"date": "2026-12-09",
+"value": 4.92
 },
 {
 "key": "inflation_5y5y|2023-01-06",
@@ -4644,10 +4662,16 @@
 "value": 2.1
 },
 {
-"key": "inflation_5y5y|2026-12-08|last",
+"key": "inflation_5y5y|2026-12-11",
 "id": "inflation_5y5y",
-"date": "2026-12-08",
-"value": 2.13
+"date": "2026-12-11",
+"value": 2.12
+},
+{
+"key": "inflation_5y5y|2026-12-10|last",
+"id": "inflation_5y5y",
+"date": "2026-12-10",
+"value": 2.12
 },
 {
 "key": "brent|2023-01-06",
@@ -5878,6 +5902,12 @@
 "id": "brent",
 "date": "2026-12-04",
 "value": 96.89
+},
+{
+"key": "brent|2026-12-11",
+"id": "brent",
+"date": "2026-12-11",
+"value": 101.36
 },
 {
 "key": "brent|2026-12-08|last",
@@ -7113,6 +7143,12 @@
 "key": "sahm|2026-12-04",
 "id": "sahm",
 "date": "2026-12-04",
+"value": -0.03
+},
+{
+"key": "sahm|2026-12-11",
+"id": "sahm",
+"date": "2026-12-11",
 "value": -0.03
 },
 {
@@ -8352,6 +8388,12 @@
 "value": -0.422
 },
 {
+"key": "nfci|2026-12-11",
+"id": "nfci",
+"date": "2026-12-11",
+"value": -0.422
+},
+{
 "key": "nfci|2026-12-04|last",
 "id": "nfci",
 "date": "2026-12-04",
@@ -9588,10 +9630,16 @@
 "value": 21.67
 },
 {
-"key": "vix|2026-12-08|last",
+"key": "vix|2026-12-11",
 "id": "vix",
-"date": "2026-12-08",
-"value": 21.83
+"date": "2026-12-11",
+"value": 20.73
+},
+{
+"key": "vix|2026-12-09|last",
+"id": "vix",
+"date": "2026-12-09",
+"value": 20.73
 },
 {
 "key": "margin_debt_yoy|2026-10-02",
@@ -9654,6 +9702,12 @@
 "value": 22.36
 },
 {
+"key": "margin_debt_yoy|2026-12-11",
+"id": "margin_debt_yoy",
+"date": "2026-12-11",
+"value": 22.36
+},
+{
 "key": "margin_debt_yoy|2026-10-31|last",
 "id": "margin_debt_yoy",
 "date": "2026-10-31",
@@ -9699,6 +9753,12 @@
 "key": "ai_financing|2026-12-04",
 "id": "ai_financing",
 "date": "2026-12-04",
+"value": 17.45
+},
+{
+"key": "ai_financing|2026-12-11",
+"id": "ai_financing",
+"date": "2026-12-11",
 "value": 17.45
 },
 {

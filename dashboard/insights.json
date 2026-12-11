@@ -1,5 +1,45 @@
 [
 {
+"key": "2026-12-11-1",
+"date": "2026-12-11",
+"kind": "daily",
+"title": "11 December 2026",
+"rank": 1,
+"text": "Miss: November core CPI rose 0.2% (s.a. m/m) after three months at 0.3%; we had 75.5% on 0.3% or more, a Brier contribution of 0.57. Headline CPI fell 0.1% on the month; 12-month core 2.9%, headline 3.7%; shelter still +0.4% ([BLS](https://www.bls.gov/news.release/cpi.nr0.htm)). Overall Brier 0.166 -> 0.171 on 94 resolved; recalibration refitted to k 1.05, b 0.55 (from 1.10, 0.60)."
+},
+{
+"key": "2026-12-11-2",
+"date": "2026-12-11",
+"kind": "daily",
+"title": "11 December 2026",
+"rank": 2,
+"text": "Bonds bet: the softer core print is evidence for it, but it does not undo Wednesday's kill criterion (December dots show two more hikes in 2027). Conviction stays at 12; closure is still proposed for Sunday's review unless you override."
+},
+{
+"key": "2026-12-11-3",
+"date": "2026-12-11",
+"kind": "daily",
+"title": "11 December 2026",
+"rank": 3,
+"text": "Pre-registered 1 for 18 Dec (calibrated with k 1.10, b 0.60): the Bank of Japan raises to 1.50% from 1.25%, raw 92%, 96.4%. All 70 economists in a Reuters poll taken 1-9 Dec expect the hike; OIS priced about 86% on 30 Nov ([FXStreet/Reuters](https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334), [Admirals](https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview))."
+},
+{
+"key": "2026-12-11-4",
+"date": "2026-12-11",
+"kind": "daily",
+"title": "11 December 2026",
+"rank": 4,
+"text": "Coming up: Oracle on 14 Dec (71.8%, 76.7%, 61.1%); UK CPI on 16 Dec (71.8% on 3.6% or more); Micron, Accenture and the BoE on 17 Dec; ECB (70% hike) and BoJ on 18 Dec."
+},
+{
+"key": "2026-12-11-5",
+"date": "2026-12-11",
+"kind": "daily",
+"title": "11 December 2026",
+"rank": 5,
+"text": "Housekeeping: no action cards; no comments or edits from you on the Signal Desk docs; CoreWeave 2031 yield still not updated this week (no dated quote found)."
+},
+{
 "key": "2026-12-10-1",
 "date": "2026-12-10",
 "kind": "daily",
@@ -238,70 +278,6 @@
 "title": "7 December 2026",
 "rank": 8,
 "text": "No kill criteria newly hit. No comments or edits from you on the Signal Desk docs."
-},
-{
-"key": "2026-12-04-1",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 1,
-"text": "Resolved 2 (both hits). ISM services PMI 55.8 for November against our 54.0 line (64.6%, hit, Brier 0.125); new orders 61.9, the highest since December 2021, but services employment fell to 48.9 and prices to 68.5 from 73.0 ([ISM via AOL](https://www.aol.com/articles/services-pmi-55-8-november-150000000.html)). Initial claims 181,000 against our 200,000 line (79.3%, hit, Brier 0.043), the lowest since May 1969; consensus was 195,000 ([Reuters via GV Wire](https://gvwire.com/2026/12/03/us-weekly-jobless-claims-drop-to-57-1-2-year-low/))."
-},
-{
-"key": "2026-12-04-2",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 2,
-"text": "Brier is 0.158 on 83 resolved (0.160 on 81). The recalibration refit to k 1.40, b 0.55 (was k 1.35); today's forecasts used k 1.35."
-},
-{
-"key": "2026-12-04-3",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 3,
-"text": "Bonds bet unchanged at 27. Strong activity and record-low claims point to more hikes (against the bet), while services prices fell below 70 for the first time in five months and services hiring contracted (for it). The 10-year closed at 5.06% on 1 Dec (FRED). Kill line 5.40% for three sessions, not hit."
-},
-{
-"key": "2026-12-04-4",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 4,
-"text": "Pre-registered 2 for Adobe on 9 Dec, a test of the usage-pricing bet with a large per-seat vendor (calibrated k 1.35, b 0.55): Q4 revenue $6.85B or more, the top of its $6.80-6.85B target (raw 65%, calibrated 80.0%); initial fiscal 2027 revenue target midpoint below $29.25B, under about 10% growth (raw 65%, calibrated 80.0%) ([Q3 release](https://www.financialcontent.com/article/bizwire-2026-9-10-adobe-reports-record-q3-results))."
-},
-{
-"key": "2026-12-04-5",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 5,
-"text": "Today at 13:30 Dublin: payrolls 100K+ (58.9%; Reuters consensus about 90,000) and unemployment 4.2%+ (58.9%; consensus 4.1%). Both resolve on Monday's run."
-},
-{
-"key": "2026-12-04-6",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 6,
-"text": "The Nvidia 10-Q forecast (85.0%, due 4 Dec) is still open: this run could not query EDGAR directly and found no search result for the filing. It will be checked on Monday."
-},
-{
-"key": "2026-12-04-7",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 7,
-"text": "Coming up: Fed hike (70%), dot plot 4.6%+ (37.7%), Broadcom (74.8%, 64.6%) and Adobe (80.0%, 80.0%) on 9 Dec; core CPI 0.3%+ (75.5%) on 10 Dec. Oracle has not confirmed its date; the most specific report says 14 Dec."
-},
-{
-"key": "2026-12-04-8",
-"date": "2026-12-04",
-"kind": "daily",
-"title": "4 December 2026",
-"rank": 8,
-"text": "No kill criteria newly hit, no action cards, no comments or edits from you on the Signal Desk docs."
 },
 {
 "key": "2026-49-1",

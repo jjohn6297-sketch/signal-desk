@@ -2775,8 +2775,12 @@ forecasts:
     method: judged
     guidance: BLS CPI news release for November 2026 (10 Dec, 08:30 ET), all items less food and energy, seasonally
       adjusted 1-month change. Prior and date https://www.bls.gov/news.release/cpi.htm
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 0
+  resolved_at: '2026-12-11'
+  evidence:
+    summary: "BLS November 2026 CPI (released 10 Dec): all items less food and energy +0.2% s.a. m/m after +0.3% in each of the preceding three months; all items -0.1% m/m; 12-month core 2.9%, all items 3.7%; shelter +0.4% m/m"
+    url: https://www.bls.gov/news.release/cpi.nr0.htm
 - id: EV-20261209-FED-3
   kind: event
   thesis: long-duration-bonds
@@ -3095,5 +3099,30 @@ forecasts:
   resolution:
     method: judged
     guidance: Bank of England Monetary Policy Summary, 17 Dec 2026. Date per https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026 ; expectations per https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402
+  status: open
+  outcome: null
+- id: EV-20261218-BOJ-1
+  kind: event
+  thesis: long-duration-bonds
+  event_date: '2026-12-18'
+  statement: Bank of Japan raises its short-term policy rate by 25bp to 1.50% at its 17-18 December 2026 meeting
+  probability_raw: 0.92
+  probability: 0.964
+  reasoning: All 70 economists in a Reuters poll taken 1-9 December expect a hike to 1.50%; OIS priced about 86% on
+    30 November after Ueda signalled a December move. The BoJ rarely surprises against a unanimous poll once the governor
+    has pre-signalled, so slightly above market pricing.
+  expected: Hike to 1.50%, with guidance that further gradual hikes follow if the outlook is realised
+  implications:
+    if_yes: Third BoJ hike in 2026; adds upward pressure on global long yields through Japanese investors' home bias, a
+      further headwind for the bonds bet
+    if_no: A pause with the yen near 161 per dollar would be a surprise; likely yen weakness and some relief for global
+      duration
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-11'
+  resolves_by: '2026-12-19'
+  resolution:
+    method: judged
+    guidance: BoJ Statement on Monetary Policy, 18 Dec 2026. Poll https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334
+      ; meeting date, current rate 1.25% and OIS odds https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview
   status: open
   outcome: null
