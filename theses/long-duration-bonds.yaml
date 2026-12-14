@@ -2,7 +2,9 @@ id: long-duration-bonds
 title: Long-dated bond yields peak in Q4 2026 as the oil shock slows growth; long duration outperforms
 type: contrarian
 theme: other
-status: draft
+status: closed
+closed_at: '2026-12-13'
+closed_note: Weekly review 2026-50 closed the thesis after kill criterion 4 (December FOMC signals two or more further hikes) was hit on 9 Dec; no override from John. BOND-1 to BOND-3 stay open and scored. A rewrite is left to John.
 opened: '2026-10-26'
 horizon: 6 months
 owner_conviction: null
@@ -95,6 +97,7 @@ conviction_history:
 - {"date": "2026-11-20", "value": 25, "reason": "Philly Fed fell to 6.3 and stocks dropped 2%, the first clear growth wobble, but prices paid jumped and claims stay low; kill criteria not hit (10-year about 5.05%)"}
 - {"date": "2026-11-22", "value": 30, "reason": "Weekly review 2026-47 (22 Nov): 10-year fell from 5.15% to 4.92% in the week on haven buying; December hike no longer priced above 25bp; recovered from the Insights log because that run's push failed", "source": "https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3"}
 - {"date": "2026-11-26", "value": 27, "reason": "Core PCE 3.3% y/y sits exactly on the kill line, Q3 GDP revised up to 4.3% and claims at the year low; only the 10-year easing to about 4.9% helps; kill criteria not hit"}
+- {"date": "2026-12-13", "value": 12, "reason": "Weekly review 2026-50 (13 Dec): Closed: kill criterion 4 hit on 9 Dec (December dots show two more hikes in 2027); no override; recovered from the Insights log because that run's push failed", "source": "https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3"}
 predictions:
 - id: p1
   statement: 10-year Treasury does not close above 5.31% before 2027-01-31

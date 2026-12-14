@@ -3126,3 +3126,64 @@ forecasts:
       ; meeting date, current rate 1.25% and OIS odds https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview
   status: open
   outcome: null
+- id: EV-20261217-BOE-2
+  kind: event
+  thesis: uk-large-caps-tech-hedge
+  event_date: '2026-12-17'
+  revises: EV-20261217-BOE-1
+  statement: Bank of England raises Bank Rate by 25bp to 4.25% at its 17 December 2026 decision
+  probability_raw: 0.72
+  probability: 0.824
+  reasoning: BOE-1 (hold, 85.4%) rested on a mid-November poll that is now out of date. In the Reuters poll published 11 Dec, 34 of 60 economists expect a hike, up from 26 of 56 a day earlier; markets price a hike at about 75% (Goldman, 14 Dec) to near 90% (Reuters, 10 Dec). Raw set slightly below market because the poll is split and UK CPI on 16 Dec could still move it.
+  expected: Hike to 4.25% on a split vote (5-4 expected by Goldman and Deutsche)
+  implications:
+    if_yes: Second consecutive hike; gilt yields rise and the 10-year gilt kill line (6.0%) for the UK large-caps thesis gets closer
+    if_no: A hold against market pricing would pull gilt yields down and weaken sterling; mildly positive for FTSE 100 earners abroad
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-14'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: Bank of England Monetary Policy Summary, 17 Dec 2026. Poll https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891 ; earlier poll and pricing https://kelo.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/ ; bank previews https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html
+  status: open
+  outcome: null
+- id: EV-20261217-GIS-1
+  kind: event
+  thesis: european-staples-gap
+  event_date: '2026-12-17'
+  statement: General Mills reports fiscal Q2 2027 adjusted diluted EPS of $0.96 or more (consensus $0.96; year ago $1.10; results 17 Dec before the US open)
+  probability_raw: 0.65
+  probability: 0.769
+  reasoning: Large US packaged-food companies meet or beat EPS consensus about two thirds of the time; General Mills beat in Q1 ($0.75 against $0.72). The whisper number is $0.94, below consensus, and input-cost inflation is guided to the high end of 4-5%, so no premium over the base rate.
+  expected: Adjusted EPS around $0.96-0.98 with organic sales near flat
+  implications:
+    if_yes: US staples earnings holding up; mildly against STAP-2 (XLP underperforms the S&P 500)
+    if_no: A miss with falling volumes supports the view that US staples are expensive for their growth, and supports STAP-1 and STAP-2
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-14'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: General Mills fiscal Q2 2027 press release / 8-K, 17 Dec 2026, adjusted diluted EPS. Consensus https://finviz.com/news/432733/general-mills-must-prove-its-promised-price-mix-turn-can-outrun-rising-input-costs ; date https://finviz.com/news/425184/general-mills-to-webcast-fiscal-2027-second-quarter-earnings-results-on-december-17-2026
+  status: open
+  outcome: null
+- id: EV-20261217-GIS-2
+  kind: event
+  thesis: european-staples-gap
+  event_date: '2026-12-17'
+  statement: General Mills keeps the bottom of its fiscal 2027 adjusted diluted EPS range at $3.00 or higher in its Q2 release (current range $3.00-3.20)
+  probability_raw: 0.8
+  probability: 0.881
+  reasoning: The range was reaffirmed in September with organic sales flat in Q1, and consensus ($3.07) sits inside it. Mid-year cuts at large packaged-food firms happen perhaps one time in five when volumes are weak; input costs at the high end of guidance are the main risk.
+  expected: Range reaffirmed, possibly narrowed towards the lower half
+  implications:
+    if_yes: No guidance stress at a large US staple; neutral for the staples thesis
+    if_no: A guidance cut at a large US staple would support STAP-2 and the view that US staples valuations are too high
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-14'
+  resolves_by: '2026-12-18'
+  resolution:
+    method: judged
+    guidance: General Mills fiscal Q2 2027 release, 17 Dec 2026, fiscal 2027 outlook. Current outlook https://www.sec.gov/Archives/edgar/data/0000040704/000162828026063141/a20260923ex99.htm
+  status: open
+  outcome: null

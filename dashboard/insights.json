@@ -1,5 +1,53 @@
 [
 {
+"key": "2026-12-14-1",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 1,
+"text": "Bank of England, 17 Dec: the Reuters poll published 11 Dec flipped to a hike (34 of 60 economists see 4.25%, from 26 of 56 a day earlier) and markets price a hike at about 75-90% ([Reuters via Investing.com](https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891), [Reuters via KELO](https://kelo.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/), [Investing.com via Yahoo](https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html)). Our 10 Dec forecast of a hold (85.4%) rested on an out-of-date poll and stays as written; a hike would cost it about 0.73 in Brier. Pre-registered BOE-2 revising it: hike to 4.25%, raw 72%, calibrated 82.4%."
+},
+{
+"key": "2026-12-14-2",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 2,
+"text": "ECB: the decision is on Thursday 17 Dec, not 18 Dec as recorded in EV-202612-ECB-2; the statement (a hike at the December meeting) is unaffected. Derivatives imply about 93% for a hike to 2.75% against our 70% ([Morningstar](https://global.morningstar.com/en-gb/economy/will-ecb-raise-interest-rates-again-2027))."
+},
+{
+"key": "2026-12-14-3",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 3,
+"text": "Pre-registered 2 for General Mills on 17 Dec (staples thesis): adjusted EPS $0.96 or more (consensus $0.96, year ago $1.10): raw 65%, 76.9%; fiscal 2027 EPS range floor kept at $3.00: raw 80%, 88.1% ([Earnings Whispers via Finviz](https://finviz.com/news/432733/general-mills-must-prove-its-promised-price-mix-turn-can-outrun-rising-input-costs), [Q1 release](https://www.sec.gov/Archives/edgar/data/0000040704/000162828026063141/a20260923ex99.htm))."
+},
+{
+"key": "2026-12-14-4",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 4,
+"text": "Coming up: Oracle tonight after the US close (71.8%, 76.7%, 61.1%); UK CPI on 16 Dec (71.8% on 3.6% or more; Reuters poll 3.7%); Micron, Accenture, General Mills, BoE and ECB on 17 Dec; BoJ on 18 Dec (96.4%)."
+},
+{
+"key": "2026-12-14-5",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 5,
+"text": "Repository repair: the weekly review of 13 Dec never reached GitHub (push refused). Re-applied from the Insights log: bonds thesis closed (conviction 12), hyperscaler capex 62, grid 60, build-out delay 56, airlines 30, the CoreWeave 2031 yield of 16% on 2 Dec, and insights/weekly/2026-50.md."
+},
+{
+"key": "2026-12-14-6",
+"date": "2026-12-14",
+"kind": "daily",
+"title": "14 December 2026",
+"rank": 6,
+"text": "No forecasts resolved today, no action cards, no kill criteria newly hit, no comments or edits from you on the Signal Desk docs. CoreWeave 2031 yield not updated this week: no dated quote found for the 2031 notes (the 2032 notes needed 15.2% on 3 Dec, per Bloomberg via [Stocktwits](https://stocktwits.com/news-articles/markets/equity/core-weave-s-4-3-b-loan-offering-is-getting-enough-takers-helping-reduce-its-financing-cost/cN5dcVGR9A8)). November margin debt not yet published by FINRA."
+},
+{
 "key": "2026-12-11-1",
 "date": "2026-12-11",
 "kind": "daily",
@@ -216,68 +264,60 @@
 "text": "Housekeeping: the GitHub snapshot job has not run since 6 Dec (no 7 or 8 Dec snapshot in the repository). No comments or edits from you on the Signal Desk docs."
 },
 {
-"key": "2026-12-07-1",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-1",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 1,
-"text": "Action card (hyperscaler capex, catalyst against expectation): Nvidia missed its 4 Dec 10-Q deadline and filed an NT 10-Q citing a board investigation (Huang's undisclosed relationships, a former EVP's Super Micro tie, possible export-control breaches) and material weaknesses; earlier internal-control conclusions should no longer be relied upon, though it says no published numbers are wrong ([NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm), [Investing.com](https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157)). Shares fell 7.8% on 4 Dec. Nvidia is held; whether to review it before 9 Dec is your call."
+"text": "Brier 0.171 on 94 resolved, 27 open (events 0.164, n 84; thesis forecasts 0.227, n 10). Always forecasting the observed 77% yes rate would score 0.179, so the edge over a naive baseline is 0.008, down from 0.016 last week. This week 8 resolved, Brier 0.190, 6 of 8 on the right side of 50%. The raw probabilities would have scored 0.237 on the same 8."
 },
 {
-"key": "2026-12-07-2",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-2",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 2,
-"text": "Resolved 3, all misses: Nvidia 10-Q on time (85.0%, Brier 0.723); payrolls 100K+ (58.9%, Brier 0.347): November was -6,000, with September and October revised down 78,000 combined; unemployment 4.2%+ (58.9%, Brier 0.347): it fell to 4.0% ([BLS](https://www.bls.gov/news.Release/empsit.htm)). Brier 0.169 on 86 resolved (0.158 on 83)."
+"text": "Misses: November core CPI +0.2% against our 75.5% on +0.3% or more (Brier 0.57; [BLS](https://www.bls.gov/news.release/cpi.nr0.htm)); end-2027 median dot 4.6% against our 37.7% (Brier 0.39). The proposed 65% cap for macro prints near consensus would have cut the CPI miss to 0.42."
 },
 {
-"key": "2026-12-07-3",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-3",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 3,
-"text": "Repository caught up with Sunday's weekly review, whose push failed again: hyperscaler capex 64 to 61, UK large caps 55 to 57, recalibration refit to k 1.20, b 0.45, and the week 49 file recovered from the Insights log. The week 48 file is still missing from the repository."
+"text": "Calibration: 40-60% happened 67% of the time (n 30), 60-80% 85% (n 33), 80-100% 88% (n 24); 0-40% holds 7. Recalibration k 1.05, b 0.55 on 94."
 },
 {
-"key": "2026-12-07-4",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-4",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 4,
-"text": "Pre-registered 1: Nvidia files the 10-Q by 9 Dec, the end of the extension: raw 45%, calibrated 55.2%. It says it intends to, but its CFO said on 1 Dec it would file on time and the investigation is not reported as finished."
+"text": "Thesis Brier (most n 9 or fewer): best usage pricing 0.088 (n 9), UK large caps 0.108 (n 8), gene editing 0.132 (n 5); worst airlines 0.322 (n 4), staples 0.216 (n 3), build-out delay 0.211 (n 5). Long bonds 0.194 (n 27), hyperscaler capex 0.186 (n 19)."
 },
 {
-"key": "2026-12-07-5",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-5",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 5,
-"text": "Bonds bet unchanged at 27. The 10-year fell about 9bp to about 5.00% after payrolls on 4 Dec, and pricing of a 9 Dec hike fell to about 88% from 94% early in the week ([Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/510379), secondary). Kill line 5.40% for three sessions, not hit; the dot plot on 9 Dec can hit criterion 4 (two or more further hikes; our forecast 37.7%)."
+"text": "Bonds thesis closed (conviction 12): kill criterion 4 hit on 9 Dec, no override. Core CPI was +0.2% and the 10-year fell from 5.01% to 4.88% in the week ([Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)). A rewrite is left to John. BOND-1 to BOND-3 stay open and scored."
 },
 {
-"key": "2026-12-07-6",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-6",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 6,
-"text": "CoreWeave priced a $4.3bn chip-backed investment-grade loan on 3 Dec with over $10bn of demand, while its 2032 bonds yield about 15.2% ([Stocktwits, citing Bloomberg](https://stocktwits.com/news-articles/markets/equity/core-weave-s-4-3-b-loan-offering-is-getting-enough-takers-helping-reduce-its-financing-cost/cN5dcVGR9A8)). No 2031-note yield found this week, so no new row for that series. Cannon-Brookes bought another 26,800 Atlassian shares ($3.87M) on 2-3 Dec."
+"text": "Conviction: service agents 65, usage pricing 64, hyperscaler capex 62 (Nscale financing pause; high-yield spreads 3.48% to 3.76%, [FRED](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)), gene editing 60, grid 60 (Rowan grid delay, [Bloomberg Government](https://news.bgov.com/environment-and-energy/rowan-pauses-texas-data-center-adding-to-ai-build-out-concerns)), UK large caps 57, build-out delay 56 ([Construction Dive](https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/)), staples 55, airlines 30 (WTI -8% to $81.58), bonds 12 (closed). CoreWeave 2031 yield 16% on 2 Dec ([MarketWatch/Longbridge](https://longbridge.com/news/307649613))."
 },
 {
-"key": "2026-12-07-7",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
+"key": "2026-50-7",
+"date": "2026-50",
+"kind": "weekly",
+"title": "Week 2026-50 review (13 December 2026)",
 "rank": 7,
-"text": "Coming up: Fed hike (70%) and dot plot 4.6%+ (37.7%), Broadcom (74.8%, 64.6%), Adobe (80.0%, 80.0%) and the Nvidia 10-Q (55.2%) on 9 Dec; core CPI 0.3%+ (75.5%) on 10 Dec. Oracle has still not confirmed its date (most reports say 14 Dec), so nothing is registered for it yet."
-},
-{
-"key": "2026-12-07-8",
-"date": "2026-12-07",
-"kind": "daily",
-"title": "7 December 2026",
-"rank": 8,
-"text": "No kill criteria newly hit. No comments or edits from you on the Signal Desk docs."
+"text": "Decisions for John: (1) bonds thesis: leave closed or approve a rewrite; (2) airlines: close or set watch-only; (3) approve the 65% cap for macro prints near consensus; (4) give the weekly review push access to the repository; (5) set an override on Oracle (14 Dec) or the ECB so the override comparison can start."
 },
 {
 "key": "2026-49-1",
@@ -358,77 +398,5 @@
 "title": "Week 2026-49 review (6 December 2026)",
 "rank": 10,
 "text": "Decisions for John: (1) airlines, close or set watch-only (kill criterion hit five weeks, Brier 0.322; fourth time raised); (2) approve the 65% cap from the post-mortem; (3) Nvidia is held: decide whether to review the position before the 10-Q, expected by about 9 Dec; (4) set an override on the 9 Dec Fed hike (70%) or the 18 Dec ECB hike, so the override comparison can start; (5) confirm Pershing Square's new 13F filer so its CIK can be fixed."
-},
-{
-"key": "2026-47-1",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 1,
-"text": "Brier 0.168 on 63 resolved, 23 open (events 0.157, n 53; thesis forecasts 0.227, n 10). Always forecasting the observed 76% yes rate would score 0.181, so the edge over a naive baseline is 0.013, down from about 0.02 last week. This week 12 resolved, Brier 0.149, 11 of 12 on the right side of 50%. The one large miss was the Philadelphia Fed index at 6.3 against a 15-or-higher line (80.3%, Brier 0.645)."
-},
-{
-"key": "2026-47-2",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 2,
-"text": "Calibration still leans underconfident in the middle: forecasts at 40-60% happened 73% of the time (n 22), 60-80% 82% (n 17), 80-100% 89% (n 18). The 0-40% bins hold only 6 forecasts, too few to judge. Recalibration is active at k 1.10, b 0.60, down from 1.35 on 19 Nov."
-},
-{
-"key": "2026-47-3",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 3,
-"text": "Thesis rankings are still not reliable (most have 8 or fewer resolved). Lowest Brier: UK large caps 0.108 (n 8), gene editing 0.132 (n 5), service agents 0.137 (n 5). Highest: airlines 0.424 (n 3), build-out delay 0.211 (n 5). Long bonds improved to 0.151 on 13."
-},
-{
-"key": "2026-47-4",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 4,
-"text": "Bonds: the 10-year fell from 5.15% (13 Nov) to 4.92% (20 Nov) and the 2-year from 4.88% to 4.63% ([US Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611)), on haven buying as stocks fell; futures no longer price more than 25bp on 9 Dec ([Bloomberg via Advisor Perspectives](https://www.advisorperspectives.com/articles/2026/11/20/treasuries-add-steep-weekly-gain-investors-flee-stocks)). Conviction 25 to 30."
-},
-{
-"key": "2026-47-5",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 5,
-"text": "AI sell-off: by 20 Nov the S&P 500 had fallen six sessions, about 8% below its high, with semiconductors almost 30% off their peak ([Schwab](https://www.schwab.com/learn/story/stock-market-update-open)). The BofA November survey cut the tech net overweight to 12% from 37%, the largest cut since 2006; 52% expect a hyperscaler capex cut within six months ([secondary report](https://hedgeco.net/news/11/2026/fund-managers-cut-their-tech-overweight-by-the-most-since-2006-in-bofas-november-survey-as-cash-fell-to-3-6.html)). No hyperscaler has cut capex. Hyperscaler capex 64 to 61; build-out delay 53 to 55."
-},
-{
-"key": "2026-47-6",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 6,
-"text": "Conviction (change from Week 2026-46): service agents 65 (0), hyperscaler capex 61 (+1), gene editing 60 (0), grid 58 (0), usage pricing 58 (-2, Atlassian CEO bought about $8m of shares), build-out delay 55 (-1), staples 55 (0), UK large caps 55 (0), long bonds 30 (+5), airlines 30 (0). No action card. Airlines' kill criterion 2 has been hit since 5 Nov; Brent was $92.57 on 20 Nov, a third weekly fall ([Trading Economics](https://tradingeconomics.com/commodity/brent-crude-oil))."
-},
-{
-"key": "2026-47-7",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 7,
-"text": "Smart money (Q3 13Fs): three or more funds bought Meta, Tesla, Beam, MercadoLibre, Bending Spoons, Freenome and Scribe; three or more sold Alphabet (6), AMD, TSMC and Lam Research. Pershing Square's EDGAR record under its tracked CIK stops at Q1 2026, so its dashboard moves are two quarters old. No manager statements added: only second-hand summaries were found."
-},
-{
-"key": "2026-47-8",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 8,
-"text": "No comments, edits or overrides. No new contrarian bet (the candidate duplicates the hyperscaler capex thesis). No post-mortem or reweighting this week. The review's GitHub push was refused; this entry is the record until it is recovered."
-},
-{
-"key": "2026-47-9",
-"date": "2026-47",
-"kind": "weekly",
-"title": "Week 2026-47 review (22 November 2026)",
-"rank": 9,
-"text": "Decisions for John: (1) airlines, close or watch-only; (2) add a dated forecast that Q4 calls show no 2027 capex cuts, against the 52% of fund managers expecting one; (3) freeze the recalibration until about 100 resolved; (4) confirm Pershing Square's new 13F filer so its CIK can be fixed; (5) set a few overrides, for example on the 9 Dec Fed and 18 Dec ECB hikes."
 }
 ]

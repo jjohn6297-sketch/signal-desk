@@ -60,7 +60,7 @@ evidence_against:
   source: https://fortune.com/2026/11/04/democrats-midterm-election-2026-anti-data-center-governors-texas-georgia-ohio-ai-infrastructure-big-tech-spending-moratorium-regulations/
 - {"date": "2026-11-20", "claim": "Reuters: SEC enforcement staff examining potential accounting issues at Nvidia; Nvidia closed $125.53 on 20 Nov, down about 14% on the day and 23% on the week, about 48% below its 6 Oct high; its Q3 10-Q is not yet filed (due 4 Dec). Financing risk for the AI build-out rises; no capex cut announced", "source": "https://ca.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4973044", "engine": "daily-run"}
 - {"date": "2026-11-24", "claim": "Chip stocks reversed Monday's rally: Philadelphia semiconductor index -7.9%, Nvidia -5.9% to $155.38, Micron -11%; Anthropic shares closed about $81.91, below the $83 IPO price", "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262321021-market-recap-nasdaq-slips-nvidia-anthropic-breaks-ipo-price-dell-tradingkey", "engine": "daily-run"}
-system_conviction: 64
+system_conviction: 62
 conviction_history:
 - {"date": "2026-12-10", "value": 64, "reason": "Broadcom AI revenue beat and a $26.0B AI guide; Nvidia filed its 10-Q within the extension with no restatement"}
 - date: '2026-11-08'
@@ -73,6 +73,7 @@ conviction_history:
 - {"date": "2026-11-24", "value": 63, "reason": "Equity markets reopened to AI names on Huang's return (Nvidia +31.5%, Micron +19%); no capex cuts; SEC inquiry still open", "source": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/"}
 - {"date": "2026-11-25", "value": 64, "reason": "Dell's record $132.3B AI backlog and raised FY27 guide show server demand still rising; equity funding for AI names remains volatile", "source": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"}
 - {"date": "2026-12-06", "value": 61, "reason": "Weekly review 2026-49 (6 Dec): Nvidia NT 10-Q and material weaknesses; recovered from the Insights log because that run's push failed", "source": "https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3"}
+- {"date": "2026-12-13", "value": 62, "reason": "Weekly review 2026-50 (13 Dec): Nscale paused its financing-dependent 1.38 GW campus; high-yield spreads 3.48% to 3.76%; recovered from the Insights log because that run's push failed", "source": "https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3"}
 predictions:
 - id: p1
   statement: Microsoft September-quarter capex >= $50bn

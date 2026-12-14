@@ -2,19 +2,19 @@
 {
 "level": "leadership",
 "order": 0,
-"open_roles": 17,
+"open_roles": 14,
 "ireland": 0
 },
 {
 "level": "senior",
 "order": 1,
-"open_roles": 170,
+"open_roles": 171,
 "ireland": 14
 },
 {
 "level": "mid_or_unknown",
 "order": 2,
-"open_roles": 83,
+"open_roles": 86,
 "ireland": 3
 },
 {
@@ -26,7 +26,7 @@
 {
 "level": "intern",
 "order": 4,
-"open_roles": 5,
+"open_roles": 6,
 "ireland": 0
 }
 ]
