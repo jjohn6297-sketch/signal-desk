@@ -1,15 +1,5 @@
 [
 {
-"key": "intercom|8327865",
-"company": "Intercom",
-"title": "Senior Forward Deployed Product Manager (Dublin)",
-"level": "senior",
-"location": "Dublin, Ireland",
-"ai_related": false,
-"updated": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/8327865"
-},
-{
 "key": "intercom|8350909",
 "company": "Intercom",
 "title": "Senior Product Manager (Growth)",
@@ -30,6 +20,16 @@
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200"
 },
 {
+"key": "intercom|8327865",
+"company": "Intercom",
+"title": "Staff Forward Deployed Product Manager (Dublin)",
+"level": "senior",
+"location": "Dublin, Ireland",
+"ai_related": false,
+"updated": "2026-12-14",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/8327865"
+},
+{
 "key": "intercom|8417107",
 "company": "Intercom",
 "title": "Staff Product Manager (Customer Agent Team)",
@@ -40,16 +40,6 @@
 "url": "https://job-boards.greenhouse.io/intercom/jobs/8417107"
 },
 {
-"key": "mongodb|7113803",
-"company": "MongoDB",
-"title": "Senior Product Manager",
-"level": "senior",
-"location": "Dublin; Ireland",
-"ai_related": false,
-"updated": "2026-12-08",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
-},
-{
 "key": "mongodb|8233734",
 "company": "MongoDB",
 "title": "Senior Product Manager",
@@ -58,6 +48,16 @@
 "ai_related": false,
 "updated": "2026-12-08",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
+},
+{
+"key": "mongodb|7113803",
+"company": "MongoDB",
+"title": "Senior Product Manager",
+"level": "senior",
+"location": "Dublin; Ireland",
+"ai_related": false,
+"updated": "2026-12-08",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
 },
 {
 "key": "mongodb|8328176",

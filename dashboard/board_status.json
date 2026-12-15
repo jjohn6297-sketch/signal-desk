@@ -1,254 +1,254 @@
 [
 {
 "board": "datadog",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 405,
+"open_roles": 400,
 "error": null
 },
 {
 "board": "mongodb",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 450,
 "error": null
 },
 {
 "board": "samsara",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 318,
 "error": null
 },
 {
 "board": "coreweave",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 330,
+"open_roles": 328,
 "error": null
 },
 {
 "board": "rocketlab",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 570,
+"open_roles": 571,
 "error": null
 },
 {
 "board": "tempus",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": false,
 "open_roles": null,
 "error": "'jobs'"
 },
 {
 "board": "natera",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 209,
+"open_roles": 207,
 "error": null
 },
 {
 "board": "twist",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 68,
 "error": null
 },
 {
 "board": "intellia",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": false,
 "open_roles": null,
 "error": "'jobs'"
 },
 {
 "board": "beam",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 37,
 "error": null
 },
 {
 "board": "crispr",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": false,
 "open_roles": null,
 "error": "'jobs'"
 },
 {
 "board": "gitlab",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 229,
+"open_roles": 228,
 "error": null
 },
 {
 "board": "zeta",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 98,
+"open_roles": 97,
 "error": null
 },
 {
 "board": "planet",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 120,
 "error": null
 },
 {
 "board": "c3ai",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 89,
+"open_roles": 88,
 "error": null
 },
 {
 "board": "stripe",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 730,
+"open_roles": 734,
 "error": null
 },
 {
 "board": "intercom",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 142,
+"open_roles": 148,
 "error": null
 },
 {
 "board": "airbnb",
-"date": "2026-12-13",
+"date": "2026-12-15",
+"ok": true,
+"open_roles": 178,
+"error": null
+},
+{
+"board": "dropbox",
+"date": "2026-12-15",
+"ok": true,
+"open_roles": 80,
+"error": null
+},
+{
+"board": "pinterest",
+"date": "2026-12-15",
+"ok": true,
+"open_roles": 137,
+"error": null
+},
+{
+"board": "reddit",
+"date": "2026-12-15",
 "ok": true,
 "open_roles": 179,
 "error": null
 },
 {
-"board": "dropbox",
-"date": "2026-12-13",
-"ok": true,
-"open_roles": 89,
-"error": null
-},
-{
-"board": "pinterest",
-"date": "2026-12-13",
-"ok": true,
-"open_roles": 130,
-"error": null
-},
-{
-"board": "reddit",
-"date": "2026-12-13",
-"ok": true,
-"open_roles": 183,
-"error": null
-},
-{
 "board": "squarespace",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 22,
+"open_roles": 24,
 "error": null
 },
 {
 "board": "etsy",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": false,
 "open_roles": null,
 "error": "'jobs'"
 },
 {
 "board": "toast",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 268,
+"open_roles": 257,
 "error": null
 },
 {
 "board": "twilio",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 111,
+"open_roles": 103,
 "error": null
 },
 {
 "board": "okta",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 342,
+"open_roles": 339,
 "error": null
 },
 {
 "board": "coinbase",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 245,
+"open_roles": 229,
 "error": null
 },
 {
 "board": "anthropic",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 718,
+"open_roles": 717,
 "error": null
 },
 {
 "board": "openai",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 904,
+"open_roles": 902,
 "error": null
 },
 {
 "board": "udemy",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": false,
 "open_roles": null,
 "error": "'jobs'"
 },
 {
 "board": "wayflyer",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 11,
+"open_roles": 12,
 "error": null
 },
 {
 "board": "figma",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 147,
+"open_roles": 152,
 "error": null
 },
 {
 "board": "cloudflare",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 553,
+"open_roles": 556,
 "error": null
 },
 {
 "board": "duolingo",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 62,
+"open_roles": 61,
 "error": null
 },
 {
 "board": "robinhood",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 187,
+"open_roles": 186,
 "error": null
 },
 {
 "board": "notion",
-"date": "2026-12-13",
+"date": "2026-12-15",
 "ok": true,
-"open_roles": 172,
+"open_roles": 171,
 "error": null
 }
 ]
