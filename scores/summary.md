@@ -1,12 +1,12 @@
 # Forecast scores, 2026-12-16
 
-97 resolved, 27 open, 126 in total.
+98 resolved, 26 open, 126 in total.
 
-Brier score, system forecasts: **0.171** (0.25 = always 50%; lower is better).
+Brier score, system forecasts: **0.170** (0.25 = always 50%; lower is better).
 
 | Group | n | Brier |
 | --- | --- | --- |
-| kind: event | 87 | 0.164 |
+| kind: event | 88 | 0.163 |
 | kind: thesis | 10 | 0.227 |
 | thesis: ai-buildout-delay | 5 | 0.211 |
 | thesis: ai-service-agents-bpo | 5 | 0.137 |
@@ -18,7 +18,7 @@ Brier score, system forecasts: **0.171** (0.25 = always 50%; lower is better).
 | thesis: long-duration-bonds | 27 | 0.194 |
 | thesis: other | 1 | 0.160 |
 | thesis: power-grid-constraint | 8 | 0.142 |
-| thesis: uk-large-caps-tech-hedge | 8 | 0.108 |
+| thesis: uk-large-caps-tech-hedge | 9 | 0.105 |
 
 ## Calibration
 
@@ -27,9 +27,9 @@ Brier score, system forecasts: **0.171** (0.25 = always 50%; lower is better).
 | 0%–20% | 2 | 7% | 50% |
 | 20%–40% | 5 | 30% | 40% |
 | 40%–60% | 30 | 53% | 67% |
-| 60%–80% | 36 | 70% | 83% |
+| 60%–80% | 37 | 70% | 84% |
 | 80%–100% | 24 | 86% | 88% |
 
 ## Recalibration
 
-Active: k = 1.00, b = 0.55, fitted on 97 forecasts.
+Active: k = 1.05, b = 0.55, fitted on 98 forecasts.

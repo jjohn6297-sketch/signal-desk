@@ -40,16 +40,6 @@
 "url": "https://job-boards.greenhouse.io/intercom/jobs/8417107"
 },
 {
-"key": "mongodb|8233734",
-"company": "MongoDB",
-"title": "Senior Product Manager",
-"level": "senior",
-"location": "Dublin, Ireland",
-"ai_related": false,
-"updated": "2026-12-08",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
-},
-{
 "key": "mongodb|7113803",
 "company": "MongoDB",
 "title": "Senior Product Manager",
@@ -58,6 +48,16 @@
 "ai_related": false,
 "updated": "2026-12-08",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
+},
+{
+"key": "mongodb|8233734",
+"company": "MongoDB",
+"title": "Senior Product Manager",
+"level": "senior",
+"location": "Dublin, Ireland",
+"ai_related": false,
+"updated": "2026-12-08",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
 },
 {
 "key": "mongodb|8328176",
@@ -116,7 +116,7 @@
 "level": "mid_or_unknown",
 "location": "Dublin, Ireland",
 "ai_related": false,
-"updated": "2026-11-19",
+"updated": "2026-12-15",
 "url": "https://stripe.com/jobs/search?gh_jid=8041655"
 },
 {
@@ -126,7 +126,7 @@
 "level": "mid_or_unknown",
 "location": "Dublin",
 "ai_related": false,
-"updated": "2026-12-08",
+"updated": "2026-12-15",
 "url": "https://stripe.com/jobs/search?gh_jid=8406995"
 },
 {
@@ -136,7 +136,7 @@
 "level": "mid_or_unknown",
 "location": "Dublin, Ireland ",
 "ai_related": false,
-"updated": "2026-11-19",
+"updated": "2026-12-15",
 "url": "https://stripe.com/jobs/search?gh_jid=8143563"
 },
 {
@@ -146,7 +146,7 @@
 "level": "senior",
 "location": "Dublin",
 "ai_related": false,
-"updated": "2026-11-19",
+"updated": "2026-12-15",
 "url": "https://stripe.com/jobs/search?gh_jid=8264005"
 },
 {
@@ -156,8 +156,18 @@
 "level": "senior",
 "location": "Dublin, Ireland",
 "ai_related": false,
-"updated": "2026-11-19",
+"updated": "2026-12-15",
 "url": "https://stripe.com/jobs/search?gh_jid=8124304"
+},
+{
+"key": "toast|8485126",
+"company": "Toast",
+"title": "Senior Product Manager - Card Readers",
+"level": "senior",
+"location": "Dublin, Ireland",
+"ai_related": false,
+"updated": "2026-12-15",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8485126"
 },
 {
 "key": "toast|8258222",
@@ -166,7 +176,7 @@
 "level": "senior",
 "location": "Dublin",
 "ai_related": false,
-"updated": "2026-11-25",
+"updated": "2026-12-15",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8258222"
 }
 ]

@@ -3,8 +3,8 @@
 "key": "Kind: event",
 "group_type": "Kind",
 "group": "event",
-"n": 87,
-"brier": 0.1641
+"n": 88,
+"brier": 0.1632
 },
 {
 "key": "Kind: thesis",
@@ -87,7 +87,7 @@
 "key": "Thesis: UK large caps outperform global equities in euros as a cheap, low-tech hedge against an AI correction",
 "group_type": "Thesis",
 "group": "UK large caps outperform global equities in euros as a cheap, low-tech hedge against an AI correction",
-"n": 8,
-"brier": 0.1078
+"n": 9,
+"brier": 0.1047
 }
 ]

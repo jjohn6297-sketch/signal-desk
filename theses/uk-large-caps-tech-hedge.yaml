@@ -27,6 +27,7 @@ evidence_for:
   claim: 'Nvidia CEO Jensen Huang resigned with immediate effect, no reason given; CFO Colette Kress interim CEO. Shares fell about 11% intraday to $148.80 on 12 Nov after about 10% over the two prior sessions (Barchart via Yahoo). A governance shock at the largest index weight is the kind of tech-specific risk the FTSE 100 avoids'
   source: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm
   engine: daily-run
+- {"date": "2026-12-16", "claim": "UK CPI unchanged at 3.6% in November against a 3.7% consensus; core 2.8% (consensus 2.9%). Softer than expected, which eases pressure for further BoE hikes after 17 Dec; EV-20261216-UK-1 (71.8% for 3.6%+) hit", "source": "https://forexfundamentals.com/economic-calendar/uk-cpi/2026-12-16", "engine": "daily-run"}
 evidence_against:
 - {"date": "2026-12-14", "claim": "Reuters poll published 11 Dec: 34 of 60 economists now expect the BoE to hike to 4.25% on 17 Dec (26 of 56 a day earlier); markets price a hike at 75-90%. A second hike adds pressure on gilts", "source": "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891", "engine": "daily-run"}
 - date: '2026-10-28'

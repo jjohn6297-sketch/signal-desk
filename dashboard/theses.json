@@ -200,13 +200,13 @@
 "conviction_prev": 55,
 "conviction_reason": null,
 "owner_conviction": null,
-"evidence_for": 5,
+"evidence_for": 6,
 "evidence_against": 4,
 "kill_criteria": "10-year gilt above 6.0% · FTSE 100 trails MSCI World in EUR by more than 5 points by 2027-01-31 · Budget raises stamp duty on shares",
 "kill_hit": "",
 "variant_view": "MSCI UK 12.2x forward vs MSCI World 17.9x; 5.1% total cash yield; FTSE 100 has almost no tech",
-"open_forecasts": 5,
-"resolved_forecasts": 8,
-"next_resolves": "2026-12-16"
+"open_forecasts": 4,
+"resolved_forecasts": 9,
+"next_resolves": "2026-12-17"
 }
 ]

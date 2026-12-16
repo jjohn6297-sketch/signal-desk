@@ -3011,8 +3011,12 @@ forecasts:
     method: judged
     guidance: ONS Consumer price inflation, UK, November 2026 bulletin. Yes if the CPI 12-month rate is 3.6% or higher. Release
       https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries ; base month https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2025/pdf
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-16'
+  evidence:
+    summary: "UK CPI 12-month rate 3.6% in November 2026, unchanged from October (consensus 3.7%); core 2.8% (consensus 2.9%); m/m -0.3% per Trading Economics stream. Figures via ForexFundamentals citing ONS (https://forexfundamentals.com/economic-calendar/uk-cpi/2026-12-16); ONS bulletin page not readable in this run; threshold 3.6%"
+    url: https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries
 - id: EV-20261217-MU-1
   kind: event
   thesis: hyperscaler-capex-debt

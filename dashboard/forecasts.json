@@ -2857,10 +2857,13 @@
 "event_date": "2026-12-16",
 "resolves_by": "2026-12-17",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0795,
+"evidence": {
+"summary": "UK CPI 12-month rate 3.6% in November 2026, unchanged from October (consensus 3.7%); core 2.8% (consensus 2.9%); m/m -0.3% per Trading Economics stream. Figures via ForexFundamentals citing ONS (https://forexfundamentals.com/economic-calendar/uk-cpi/2026-12-16); ONS bulletin page not readable in this run; threshold 3.6%",
+"url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries"
+}
 },
 {
 "id": "EV-20261217-MU-1",
