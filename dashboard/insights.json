@@ -1,5 +1,53 @@
 [
 {
+"key": "2026-12-16-1",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 1,
+"text": "Hit: UK CPI was 3.6% in November, unchanged from October and below the 3.7% consensus; core 2.8% (consensus 2.9%). Our 71.8% on 3.6% or more resolved yes, Brier 0.08. Figures from ForexFundamentals citing the ONS; the ONS bulletin itself was not readable in this run ([ForexFundamentals](https://forexfundamentals.com/economic-calendar/uk-cpi/2026-12-16), [ONS release](https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries))."
+},
+{
+"key": "2026-12-16-2",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 2,
+"text": "Bank of England tomorrow: the softer CPI print weakens the case for a hike, which our BOE-2 (hike, 82.4%) assumes; BOE-1 (hold, 85.4%) stays as written. One of the two will miss. Added as evidence for the UK large caps thesis; conviction unchanged at 57, no kill criterion close."
+},
+{
+"key": "2026-12-16-3",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 3,
+"text": "Overall Brier 0.170 on 98 resolved; recalibration refitted to k 1.05, b 0.55."
+},
+{
+"key": "2026-12-16-4",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 4,
+"text": "Insider buying: Atlassian CEO Mike Cannon-Brookes bought another 13,400 shares on 14 Dec at about $123.6-127.5, about $1.69M, his second purchase in a week ([Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml)). GE Vernova director Stephen Angel bought 1,500 shares on 11 Dec at about $691-696, about $1.04M (grid thesis) ([Form 4](https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/wk-form4_1797371438.xml))."
+},
+{
+"key": "2026-12-16-5",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 5,
+"text": "Coming up, all pre-registered: Micron, Accenture, General Mills, BoE and ECB on 17 Dec; BoJ on 18 Dec (96.4%). No new forecasts: no other watch-list or thesis event found for 17-23 Dec (Conagra reports on 6 Jan, [Finviz](https://finviz.com/news/430158/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027))."
+},
+{
+"key": "2026-12-16-6",
+"date": "2026-12-16",
+"kind": "daily",
+"title": "16 December 2026",
+"rank": 6,
+"text": "No action cards, no macro indicator or regime change (late cycle, 4 on watch), no director purchases found at the non-US watch-list companies, and no comments or edits from you on the Signal Desk docs."
+},
+{
 "key": "2026-12-15-1",
 "date": "2026-12-15",
 "kind": "daily",
@@ -198,62 +246,6 @@
 "title": "10 December 2026",
 "rank": 7,
 "text": "Housekeeping: the CoreWeave 2031 bond yield was not updated this week (last value 17.45% on 27 Nov; no dated quote found). No comments or edits from you on the Signal Desk docs."
-},
-{
-"key": "2026-12-09-1",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 1,
-"text": "No forecasts resolved: today's events (Fed decision and dot plot, Broadcom, Adobe, the Nvidia 10-Q deadline) all land after this run, so they resolve tomorrow. Brier unchanged at 0.169 on 86 resolved; recalibration unchanged at k 1.20, b 0.45."
-},
-{
-"key": "2026-12-09-2",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 2,
-"text": "Nvidia had still not filed its 10-Q as of the latest reports read; the extension ends today (our forecast 55.2%). No new reporting on the board investigation since 5 Dec ([CASRAI](https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026), [Filing Insights](https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form))."
-},
-{
-"key": "2026-12-09-3",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 3,
-"text": "Pre-registered 1: UK CPI for November (ONS, 16 Dec) at 3.6% or higher: raw 60%, calibrated 71.8%. November 2025 fell 0.2% m/m, so that month dropping out pushes the annual rate up unless prices fall as much again; no consensus found ([ONS Nov 2025](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2025/pdf), [ONS release calendar](https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries)). A yes adds pressure on gilts and the UK large-caps thesis."
-},
-{
-"key": "2026-12-09-4",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 4,
-"text": "Markets on 8 Dec: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%; 10-year 5.01% unchanged, 2-year 4.83% (+4bp) ([CEO Economy close](https://ceoeconomy.com/article/nyse-market-close-2026-12-08)). Bonds bet kill line (5.40% for three sessions) not hit. No kill criteria hit; no action cards."
-},
-{
-"key": "2026-12-09-5",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 5,
-"text": "Coming up today: Fed hike (70%), dot plot 4.6%+ (37.7%), Broadcom (74.8%, 64.6%), Adobe (80.0%, 80.0%), Nvidia 10-Q (55.2%). Then core CPI (75.5%) on 10 Dec, Oracle (71.8%, 76.7%, 61.1%) on 14 Dec, UK CPI (71.8%) on 16 Dec."
-},
-{
-"key": "2026-12-09-6",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 6,
-"text": "Micron (17 Dec) and Accenture (17 Dec, before the 8:00 ET call) report next week; forecasts for both go in tomorrow's run ([Micron](https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026), [Accenture](https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results))."
-},
-{
-"key": "2026-12-09-7",
-"date": "2026-12-09",
-"kind": "daily",
-"title": "9 December 2026",
-"rank": 7,
-"text": "Housekeeping: the GitHub snapshot job ran for 8 Dec (at 18:27 UTC, late); today's snapshot had not run when this run started. No comments or edits from you on the Signal Desk docs."
 },
 {
 "key": "2026-50-1",
