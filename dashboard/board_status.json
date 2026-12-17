@@ -3,14 +3,14 @@
 "board": "datadog",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 403,
+"open_roles": 404,
 "error": null
 },
 {
 "board": "mongodb",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 450,
+"open_roles": 449,
 "error": null
 },
 {
@@ -24,14 +24,14 @@
 "board": "coreweave",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 331,
+"open_roles": 329,
 "error": null
 },
 {
 "board": "rocketlab",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 556,
+"open_roles": 559,
 "error": null
 },
 {
@@ -45,14 +45,14 @@
 "board": "natera",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 200,
+"open_roles": 201,
 "error": null
 },
 {
 "board": "twist",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 66,
+"open_roles": 67,
 "error": null
 },
 {
@@ -80,21 +80,21 @@
 "board": "gitlab",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 236,
+"open_roles": 237,
 "error": null
 },
 {
 "board": "zeta",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 97,
+"open_roles": 95,
 "error": null
 },
 {
 "board": "planet",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 119,
+"open_roles": 117,
 "error": null
 },
 {
@@ -108,7 +108,7 @@
 "board": "stripe",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 735,
+"open_roles": 739,
 "error": null
 },
 {
@@ -122,7 +122,7 @@
 "board": "airbnb",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 172,
+"open_roles": 174,
 "error": null
 },
 {
@@ -136,14 +136,14 @@
 "board": "pinterest",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 138,
+"open_roles": 135,
 "error": null
 },
 {
 "board": "reddit",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 183,
+"open_roles": 181,
 "error": null
 },
 {
@@ -164,42 +164,42 @@
 "board": "toast",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 306,
+"open_roles": 310,
 "error": null
 },
 {
 "board": "twilio",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 102,
+"open_roles": 103,
 "error": null
 },
 {
 "board": "okta",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 340,
+"open_roles": 344,
 "error": null
 },
 {
 "board": "coinbase",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 226,
+"open_roles": 225,
 "error": null
 },
 {
 "board": "anthropic",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 721,
+"open_roles": 714,
 "error": null
 },
 {
 "board": "openai",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 902,
+"open_roles": 909,
 "error": null
 },
 {
@@ -213,7 +213,7 @@
 "board": "wayflyer",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 12,
+"open_roles": 14,
 "error": null
 },
 {
@@ -241,7 +241,7 @@
 "board": "robinhood",
 "date": "2026-12-16",
 "ok": true,
-"open_roles": 186,
+"open_roles": 184,
 "error": null
 },
 {
