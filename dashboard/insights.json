@@ -1,5 +1,69 @@
 [
 {
+"key": "2026-12-18-1",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 1,
+"text": "Action card (UK large caps): the Bank of England held at 4% on 17 Dec by 5-4 (Greene, Lombardelli, Mann, Pill for 4.25%), against market pricing of 75-90% for a hike; it said a rise \"as soon as February is possible\". BOE-2 (hike, 82.4%) missed, Brier 0.68; BOE-1 (hold, 85.4%) hit, Brier 0.02. Less near-term pressure on gilts; thesis conviction unchanged at 57 ([BoE](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026))."
+},
+{
+"key": "2026-12-18-2",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 2,
+"text": "Micron beat the top of its guide: fiscal Q1 revenue $63.61B (threshold $63.0B), non-GAAP gross margin 87.0%, and a fiscal Q2 guide of $68.0B +/- $1.5B. MU-1 hit (Brier 0.11). MU-2 (87.0% or higher) resolved yes on the reported 87.0%, but the unrounded figure is 86.98%, so it passed only on rounding (Brier 0.20) ([8-K](https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm)). AI build-out delay conviction 53 to 51."
+},
+{
+"key": "2026-12-18-3",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 3,
+"text": "Accenture: Q1 revenue $19.44B (+5% local currency), above $19.36B; bookings $21.45B; full-year range kept at 3-6%. Both forecasts hit (Brier 0.11 and 0.01). Evidence against the AI service-agents thesis; conviction 65 to 63 ([8-K](https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm))."
+},
+{
+"key": "2026-12-18-4",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 4,
+"text": "General Mills: adjusted EPS $1.06 against $0.96 consensus; full-year $3.00-3.20 reaffirmed but \"toward the lower end\"; organic sales down 2%, volume down 3 points. Both forecasts hit (Brier 0.05 and 0.01) ([8-K](https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm))."
+},
+{
+"key": "2026-12-18-5",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 5,
+"text": "ECB raised its deposit rate 25bp to 2.75% on 17 Dec (70%, hit, Brier 0.09) ([ECB](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)). BoJ raised to 1.5% today by 7-2 (96.4%, hit, Brier 0.001); source is press reporting, the BoJ statement was not read ([investingLive](https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/))."
+},
+{
+"key": "2026-12-18-6",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 6,
+"text": "Scores: 10 resolved today, 9 hits; today's mean Brier 0.13. Overall Brier 0.166 on 108 resolved (was 0.170 on 98); recalibration refitted to k 1.00, b 0.60."
+},
+{
+"key": "2026-12-18-7",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 7,
+"text": "Brent moved from watch to normal: $83.33 on 15 Dec, down from $101.36 on 8 Dec ([FRED](https://fred.stlouisfed.org/series/DCOILBRENTEU)). Regime still late cycle, now 3 indicators on watch (was 4). CoreWeave closed a $4.3B investment-grade loan at SOFR + 300bp (implied 7.4%) on 14 Dec ([release](https://finviz.com/news/433169/coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand)); no new quote found for the 2031 notes, so the weekly series is still at 16.0% from 2 Dec."
+},
+{
+"key": "2026-12-18-8",
+"date": "2026-12-18",
+"kind": "daily",
+"title": "18 December 2026",
+"rank": 8,
+"text": "Atlassian CEO Mike Cannon-Brookes bought another 13,400 shares on 15 Dec at about $122-125, about $1.66M, his third purchase in two weeks ([Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml)). No new forecasts: no watch-list or thesis event found for 19-25 Dec. No comments or edits from you on the docs. Today's GitHub snapshot had not reached the repository by 09:41 Dublin."
+},
+{
 "key": "2026-12-17-1",
 "date": "2026-12-17",
 "kind": "daily",
@@ -182,46 +246,6 @@
 "title": "14 December 2026",
 "rank": 6,
 "text": "No forecasts resolved today, no action cards, no kill criteria newly hit, no comments or edits from you on the Signal Desk docs. CoreWeave 2031 yield not updated this week: no dated quote found for the 2031 notes (the 2032 notes needed 15.2% on 3 Dec, per Bloomberg via [Stocktwits](https://stocktwits.com/news-articles/markets/equity/core-weave-s-4-3-b-loan-offering-is-getting-enough-takers-helping-reduce-its-financing-cost/cN5dcVGR9A8)). November margin debt not yet published by FINRA."
-},
-{
-"key": "2026-12-11-1",
-"date": "2026-12-11",
-"kind": "daily",
-"title": "11 December 2026",
-"rank": 1,
-"text": "Miss: November core CPI rose 0.2% (s.a. m/m) after three months at 0.3%; we had 75.5% on 0.3% or more, a Brier contribution of 0.57. Headline CPI fell 0.1% on the month; 12-month core 2.9%, headline 3.7%; shelter still +0.4% ([BLS](https://www.bls.gov/news.release/cpi.nr0.htm)). Overall Brier 0.166 -> 0.171 on 94 resolved; recalibration refitted to k 1.05, b 0.55 (from 1.10, 0.60)."
-},
-{
-"key": "2026-12-11-2",
-"date": "2026-12-11",
-"kind": "daily",
-"title": "11 December 2026",
-"rank": 2,
-"text": "Bonds bet: the softer core print is evidence for it, but it does not undo Wednesday's kill criterion (December dots show two more hikes in 2027). Conviction stays at 12; closure is still proposed for Sunday's review unless you override."
-},
-{
-"key": "2026-12-11-3",
-"date": "2026-12-11",
-"kind": "daily",
-"title": "11 December 2026",
-"rank": 3,
-"text": "Pre-registered 1 for 18 Dec (calibrated with k 1.10, b 0.60): the Bank of Japan raises to 1.50% from 1.25%, raw 92%, 96.4%. All 70 economists in a Reuters poll taken 1-9 Dec expect the hike; OIS priced about 86% on 30 Nov ([FXStreet/Reuters](https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334), [Admirals](https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview))."
-},
-{
-"key": "2026-12-11-4",
-"date": "2026-12-11",
-"kind": "daily",
-"title": "11 December 2026",
-"rank": 4,
-"text": "Coming up: Oracle on 14 Dec (71.8%, 76.7%, 61.1%); UK CPI on 16 Dec (71.8% on 3.6% or more); Micron, Accenture and the BoE on 17 Dec; ECB (70% hike) and BoJ on 18 Dec."
-},
-{
-"key": "2026-12-11-5",
-"date": "2026-12-11",
-"kind": "daily",
-"title": "11 December 2026",
-"rank": 5,
-"text": "Housekeeping: no action cards; no comments or edits from you on the Signal Desk docs; CoreWeave 2031 yield still not updated this week (no dated quote found)."
 },
 {
 "key": "2026-50-1",

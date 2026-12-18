@@ -1438,7 +1438,14 @@
 "date": "2026-12-11",
 "regime": "Late cycle",
 "stress": 0,
-"watch": 4,
+"watch": 3,
+"known": 9
+},
+{
+"date": "2026-12-18",
+"regime": "Late cycle",
+"stress": 0,
+"watch": 3,
 "known": 9
 }
 ]

@@ -585,8 +585,12 @@ forecasts:
   resolution:
     method: judged
     guidance: ECB decision at its December 2026 meeting.
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "ECB raised the three key rates by 25bp on 17 Dec 2026; deposit facility rate 2.75% (rate level from the ECB release as summarised; hike confirmed by multiple reports, e.g. https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/)"
+    url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - id: EV-20261030-BOJ-1
   kind: event
   thesis: long-duration-bonds
@@ -3035,8 +3039,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Micron fiscal Q1 2027 earnings release, total revenue. Guide per https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/ and https://finviz.com/news/397483/micron-forecasts-first-quarter-revenue-above-expectations-on-ai-demand ; context https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Micron fiscal Q1 2027 (ended 3 Dec 2026) revenue $63,613M ($63.61B), above the $63.0B threshold; fiscal Q2 guide $68.0B +/- $1.5B"
+    url: https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm
 - id: EV-20261217-MU-2
   kind: event
   thesis: hyperscaler-capex-debt
@@ -3055,8 +3063,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Micron fiscal Q1 2027 release, non-GAAP gross margin. Guide per https://finviz.com/news/397483/micron-forecasts-first-quarter-revenue-above-expectations-on-ai-demand
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Micron reported non-GAAP gross margin 87.0% (non-GAAP gross margin $55,332M on revenue $63,613M, i.e. 86.98% unrounded); resolved on the reported 87.0%; GAAP 86.7%; fiscal Q2 guide approx. 87%"
+    url: https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm
 - id: EV-20261217-ACN-1
   kind: event
   thesis: ai-service-agents-bpo
@@ -3075,8 +3087,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Accenture Q1 FY2027 earnings release, revenues. Guide and expectation per https://news.ifyouspent.com/en/news/accenture-earnings-what-to-watch-december-2026 ; Q4 FY2026 per https://finviz.com/news/397737/accenture-shares-rise-after-fourth-quarter-earnings-and-revenue-beat-estimates
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Accenture Q1 FY2027 revenues $19,436.4M ($19.44B), up 4% USD and 5% local currency; above $19.36B threshold"
+    url: https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm
 - id: EV-20261217-ACN-2
   kind: event
   thesis: ai-service-agents-bpo
@@ -3095,8 +3111,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Accenture Q1 FY2027 release, business outlook for fiscal 2027, local-currency revenue growth range. Current range per https://finviz.com/news/397737/accenture-shares-rise-after-fourth-quarter-earnings-and-revenue-beat-estimates
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Accenture kept fiscal 2027 local-currency revenue growth at 3% to 6%; FX now approx. -2%, EPS outlook $14.11-14.53 (unchanged ex FX)"
+    url: https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm
 - id: EV-20261217-BOE-1
   kind: event
   thesis: uk-large-caps-tech-hedge
@@ -3115,8 +3135,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Bank of England Monetary Policy Summary, 17 Dec 2026. Date per https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026 ; expectations per https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Bank Rate maintained at 4% by 5-4 (Greene, Lombardelli, Mann, Pill voted for 4.25%); next decision 4 Feb 2027"
+    url: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 - id: EV-20261218-BOJ-1
   kind: event
   thesis: long-duration-bonds
@@ -3140,8 +3164,12 @@ forecasts:
     method: judged
     guidance: BoJ Statement on Monetary Policy, 18 Dec 2026. Poll https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334
       ; meeting date, current rate 1.25% and OIS odds https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "BoJ raised the short-term policy rate by 25bp from 1.25% to 1.5% on 18 Dec 2026, vote 7-2 (Asada and Sato for hold); BoJ statement itself not read in this run"
+    url: https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/
 - id: EV-20261217-BOE-2
   kind: event
   thesis: uk-large-caps-tech-hedge
@@ -3161,8 +3189,12 @@ forecasts:
   resolution:
     method: judged
     guidance: Bank of England Monetary Policy Summary, 17 Dec 2026. Poll https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891 ; earlier poll and pricing https://kelo.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/ ; bank previews https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 0
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "Bank Rate maintained at 4% by 5-4; no hike to 4.25%"
+    url: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 - id: EV-20261217-GIS-1
   kind: event
   thesis: european-staples-gap
@@ -3181,8 +3213,12 @@ forecasts:
   resolution:
     method: judged
     guidance: General Mills fiscal Q2 2027 press release / 8-K, 17 Dec 2026, adjusted diluted EPS. Consensus https://finviz.com/news/432733/general-mills-must-prove-its-promised-price-mix-turn-can-outrun-rising-input-costs ; date https://finviz.com/news/425184/general-mills-to-webcast-fiscal-2027-second-quarter-earnings-results-on-december-17-2026
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "General Mills fiscal Q2 2027 adjusted diluted EPS $1.06 (down 4% constant currency), above $0.96; net sales $4,659.9M down 4%, organic down 2%"
+    url: https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm
 - id: EV-20261217-GIS-2
   kind: event
   thesis: european-staples-gap
@@ -3201,5 +3237,9 @@ forecasts:
   resolution:
     method: judged
     guidance: General Mills fiscal Q2 2027 release, 17 Dec 2026, fiscal 2027 outlook. Current outlook https://www.sec.gov/Archives/edgar/data/0000040704/000162828026063141/a20260923ex99.htm
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2026-12-18'
+  evidence:
+    summary: "General Mills reaffirmed fiscal 2027 adjusted diluted EPS $3.00-3.20, expected toward the lower end"
+    url: https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm

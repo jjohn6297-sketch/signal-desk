@@ -21,12 +21,17 @@ evidence_against:
 - date: '2026-07-30'
   claim: Teleperformance keeps FY like-for-like guide 0% to +2%; Americas +1.1% in Q2
   source: https://quartr.com/events/teleperformance-se-tep-q2-2026_oCh0FYeD
-system_conviction: 65
+- {"date": "2026-12-18", "claim": "Accenture Q1 FY2027 revenue $19.44B (+5% local currency), bookings $21.45B (book-to-bill 1.1), full-year 3-6% local-currency range kept; Q2 guide 2-6% local currency", "source": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm", "engine": "daily-run"}
+system_conviction: 63
 conviction_history:
 - date: '2026-11-08'
   value: 65
   reason: 'Weekly review 2026-45 (8 Nov); recovered from the Insights log because that run''s push failed'
   source: https://claude.ai/artifact/WwpbnTDszXxUHpCnbVKEu3
+- date: '2026-12-18'
+  value: 63
+  reason: 'Daily run 18 Dec: Accenture Q1 FY2027 beat ($19.44B, +5% local currency) and kept its 3-6% range; no sign yet of services spend falling'
+  source: https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm
 predictions:
 - id: p1
   statement: Teleperformance Q3 like-for-like growth below +1.0%

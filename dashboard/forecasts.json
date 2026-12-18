@@ -715,10 +715,13 @@
 "event_date": "2026-12-18",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.09,
+"evidence": {
+"summary": "ECB raised the three key rates by 25bp on 17 Dec 2026; deposit facility rate 2.75% (rate level from the ECB release as summarised; hike confirmed by multiple reports, e.g. https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/)",
+"url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+}
 },
 {
 "id": "EV-20261030-BOJ-1",
@@ -2882,10 +2885,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.1116,
+"evidence": {
+"summary": "Micron fiscal Q1 2027 (ended 3 Dec 2026) revenue $63,613M ($63.61B), above the $63.0B threshold; fiscal Q2 guide $68.0B +/- $1.5B",
+"url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+}
 },
 {
 "id": "EV-20261217-MU-2",
@@ -2904,10 +2910,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.2007,
+"evidence": {
+"summary": "Micron reported non-GAAP gross margin 87.0% (non-GAAP gross margin $55,332M on revenue $63,613M, i.e. 86.98% unrounded); resolved on the reported 87.0%; GAAP 86.7%; fiscal Q2 guide approx. 87%",
+"url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+}
 },
 {
 "id": "EV-20261217-ACN-1",
@@ -2926,10 +2935,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.1116,
+"evidence": {
+"summary": "Accenture Q1 FY2027 revenues $19,436.4M ($19.44B), up 4% USD and 5% local currency; above $19.36B threshold",
+"url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+}
 },
 {
 "id": "EV-20261217-ACN-2",
@@ -2948,10 +2960,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0117,
+"evidence": {
+"summary": "Accenture kept fiscal 2027 local-currency revenue growth at 3% to 6%; FX now approx. -2%, EPS outlook $14.11-14.53 (unchanged ex FX)",
+"url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+}
 },
 {
 "id": "EV-20261217-BOE-1",
@@ -2970,10 +2985,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0213,
+"evidence": {
+"summary": "Bank Rate maintained at 4% by 5-4 (Greene, Lombardelli, Mann, Pill voted for 4.25%); next decision 4 Feb 2027",
+"url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+}
 },
 {
 "id": "EV-20261218-BOJ-1",
@@ -2992,10 +3010,13 @@
 "event_date": "2026-12-18",
 "resolves_by": "2026-12-19",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0013,
+"evidence": {
+"summary": "BoJ raised the short-term policy rate by 25bp from 1.25% to 1.5% on 18 Dec 2026, vote 7-2 (Asada and Sato for hold); BoJ statement itself not read in this run",
+"url": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/"
+}
 },
 {
 "id": "EV-20261217-BOE-2",
@@ -3014,10 +3035,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 0,
+"brier": 0.679,
+"evidence": {
+"summary": "Bank Rate maintained at 4% by 5-4; no hike to 4.25%",
+"url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+}
 },
 {
 "id": "EV-20261217-GIS-1",
@@ -3036,10 +3060,13 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0534,
+"evidence": {
+"summary": "General Mills fiscal Q2 2027 adjusted diluted EPS $1.06 (down 4% constant currency), above $0.96; net sales $4,659.9M down 4%, organic down 2%",
+"url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+}
 },
 {
 "id": "EV-20261217-GIS-2",
@@ -3058,9 +3085,12 @@
 "event_date": "2026-12-17",
 "resolves_by": "2026-12-18",
 "method": "judged",
-"status": "open",
-"outcome": null,
-"brier": null,
-"evidence": null
+"status": "resolved",
+"outcome": 1,
+"brier": 0.0142,
+"evidence": {
+"summary": "General Mills reaffirmed fiscal 2027 adjusted diluted EPS $3.00-3.20, expected toward the lower end",
+"url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+}
 }
 ]
