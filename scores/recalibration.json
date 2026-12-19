@@ -4,6 +4,6 @@
   "n": 108,
   "min_n": 20,
   "active": true,
-  "fitted_at": "2026-12-18",
+  "fitted_at": "2026-12-19",
   "rule": "new system forecasts: p_final = sigmoid(k * logit(p_raw) + b); record both"
 }

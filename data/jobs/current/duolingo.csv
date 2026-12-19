@@ -21,6 +21,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8974212002,Motion Designer Thrive Intern,,"Detroit, MI",2026-12-17T14:09:48-05:00,https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002,other,intern,other,False
 8891322002,People Relations Business Partner,,"New York, NY; Pittsburgh, PA",2026-12-17T14:01:58-05:00,https://careers.duolingo.com/jobs/8891322002?gh_jid=8891322002,other,mid_or_unknown,us,False
 8962924002,Principal AI Research Engineer,,"New York, NY; Pittsburgh, PA",2026-12-11T14:00:46-05:00,https://careers.duolingo.com/jobs/8962924002?gh_jid=8962924002,data_ai,senior,us,True
+8992840002,"Senior AI Research Engineer, Chess",,"New York, NY",2026-12-18T13:21:12-05:00,https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002,data_ai,senior,us,True
 8933285002,"Senior Business Development Manager, China",,"Beijing, China",2026-12-17T15:21:37-05:00,https://careers.duolingo.com/jobs/8933285002?gh_jid=8933285002,sales,senior,other,False
 8810661002,"Senior Creative, Social",,"New York, NY; Pittsburgh, PA",2026-12-17T12:33:21-05:00,https://careers.duolingo.com/jobs/8810661002?gh_jid=8810661002,other,senior,us,False
 8960882002,"Senior Data Scientist, Forecasting",,"New York, NY; Pittsburgh, PA",2026-12-17T16:17:48-05:00,https://careers.duolingo.com/jobs/8960882002?gh_jid=8960882002,data_ai,senior,us,False
@@ -36,7 +37,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8489189002,Senior Product Designer,,"New York, NY; Pittsburgh, PA",2026-12-17T15:17:19-05:00,https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002,other,senior,us,False
 8675713002,Senior Product Designer,,"Beijing, China",2026-12-17T15:19:14-05:00,https://careers.duolingo.com/jobs/8675713002?gh_jid=8675713002,other,senior,other,False
 8675670002,Senior Product Manager,,"Beijing, China",2026-12-11T13:42:51-05:00,https://careers.duolingo.com/jobs/8675670002?gh_jid=8675670002,product_management,senior,other,False
-8747171002,"Senior Product Manager, Growth",,"New York, NY; Pittsburgh, PA",2026-12-11T13:42:51-05:00,https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002,product_management,senior,us,False
 8933266002,"Senior Recruiter, Technical Leadership",,"New York, NY",2026-12-17T14:02:37-05:00,https://careers.duolingo.com/jobs/8933266002?gh_jid=8933266002,people_admin,senior,us,False
 8628658002,"Senior Software Engineer, Android",,"New York, NY; Pittsburgh, PA",2026-12-17T16:21:17-05:00,https://careers.duolingo.com/jobs/8628658002?gh_jid=8628658002,software_engineering,senior,us,False
 8702391002,"Senior Software Engineer, Android, Monetization",,"Beijing, China",2026-12-17T16:20:33-05:00,https://careers.duolingo.com/jobs/8702391002?gh_jid=8702391002,software_engineering,senior,other,False
@@ -55,7 +55,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8935541002,Staff Security Engineer,,"New York, NY",2026-12-17T16:22:55-05:00,https://careers.duolingo.com/jobs/8935541002?gh_jid=8935541002,software_engineering,senior,us,False
 8875080002,"Staff Technical Program Manager, Growth ",,"New York, NY",2026-12-17T16:23:22-05:00,https://careers.duolingo.com/jobs/8875080002?gh_jid=8875080002,other,senior,us,False
 8939678002,Strategic Finance & FP&A Manager,,"New York, NY",2026-12-17T16:15:56-05:00,https://careers.duolingo.com/jobs/8939678002?gh_jid=8939678002,accounting_finance,senior,us,False
-8935389002,Talent Mobility Specialist,,"Pittsburgh, PA",2026-12-17T14:03:47-05:00,https://careers.duolingo.com/jobs/8935389002?gh_jid=8935389002,people_admin,mid_or_unknown,other,False
+8935389002,Talent Mobility Specialist,,"Pittsburgh, PA",2026-12-18T13:25:57-05:00,https://careers.duolingo.com/jobs/8935389002?gh_jid=8935389002,people_admin,mid_or_unknown,other,False
 8974266002,"Technical Animator, Thrive Intern",,"Pittsburgh, PA",2026-12-17T14:10:14-05:00,https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002,other,intern,other,False
 8929982002,VP of Learning Design,,"New York, NY; Pittsburgh, PA",2026-12-17T15:15:17-05:00,https://careers.duolingo.com/jobs/8929982002?gh_jid=8929982002,other,leadership,us,False
 8747077002,"VP of Product, Growth and Monetization",,"New York, NY; Pittsburgh, PA",2026-12-17T15:00:47-05:00,https://careers.duolingo.com/jobs/8747077002?gh_jid=8747077002,product_management,leadership,us,False
