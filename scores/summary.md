@@ -1,4 +1,4 @@
-# Forecast scores, 2026-12-19
+# Forecast scores, 2026-12-20
 
 108 resolved, 16 open, 126 in total.
 
