@@ -19,10 +19,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8201668,Industry Manager II,,"Toronto, ON, CA",2026-12-18T11:15:02-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8201668,other,senior,us,False
 8495523,IT Helpdesk Specialist II,,"San Francisco, CA, US; Remote, US",2026-12-18T16:29:06-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8495523,customer_support,mid_or_unknown,us,False
 8219728,"Lead Ads Product Marketing Manager, RMNs & CPG",,"San Francisco, CA, US; Remote, US",2026-12-18T11:18:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8219728,marketing_content,senior,us,False
-8268340,Lead Art Director,,"London, UK",2026-12-18T11:02:39-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8268340,other,leadership,uk,False
-8268344,Lead Copywriter,,"London, UK",2026-12-18T11:02:39-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8268344,marketing_content,senior,uk,False
-8239002,Lead Industry Manager,,"Singapore, SG",2026-12-18T10:57:29-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8239002,other,senior,other,False
 7678354,Lead Industry Manager,,"Dublin, Ireland",2026-12-18T11:02:39-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7678354,other,senior,dublin,False
+8239002,Lead Industry Manager,,"Singapore, SG",2026-12-18T10:57:29-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8239002,other,senior,other,False
 6121450,"Machine Learning Engineer, Core Engineering",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",2026-12-18T11:18:50-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121450,data_ai,mid_or_unknown,us,True
 6121543,"Machine Learning Engineer, EPD Ads",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-12-18T11:18:51-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121543,data_ai,mid_or_unknown,us,True
 7473497,"Machine Learning Engineer II, Core Engineering ",,"Toronto, ON, CA",2026-12-18T11:15:02-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7473497,data_ai,mid_or_unknown,us,True
@@ -59,13 +57,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8214745,Software Engineering Intern 2027 (Zurich),,"Zurich, CH",2026-12-18T11:02:39-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8214745,software_engineering,intern,other,False
 8443043,"Software Engineer Intern, AI Enablement (USA)",,"San Francisco, CA, US; Seattle, WA, US",2026-12-18T11:18:54-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8443043,data_ai,intern,us,True
 8450299,Sr  Client Account Manager (Entertainment App) - Greater China Region,,"Singapore, SG",2026-12-18T10:57:29-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8450299,other,senior,other,False
-7656243,"Sr. Client Account Manager, Financial Services",,"Chicago, IL, US",2026-12-18T11:18:51-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7656243,other,senior,us,False
 8331469,"Sr. Client Account Manager, Financial Services",,"New York, NY, US",2026-12-18T11:18:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8331469,other,senior,us,False
 8475845,"Sr. Client Account Manager, Financial Services",,"Toronto, ON, CA",2026-12-18T11:15:03-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8475845,other,senior,us,False
+7656243,"Sr. Client Account Manager, Financial Services",,"Chicago, IL, US",2026-12-18T11:18:51-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=7656243,other,senior,us,False
 8334144,"Sr. Client Account Manager, Home Retail - Nordics (English Speaking)",,"Dublin, IE",2026-12-18T11:02:39-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8334144,other,senior,dublin,False
 8233213,"Sr. Client Account Manager, Luxury Fashion",,"New York, NY, US",2026-12-18T11:18:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8233213,other,senior,us,False
 8347744,"Sr. Client Account Manager, Walmart",,"New York, NY, US",2026-12-18T11:18:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8347744,other,senior,us,False
-8381752,Sr. Client Partner,,"Tokyo, Japan",2026-12-18T10:57:29-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8381752,other,senior,other,False
+8381752,Sr. Client Partner,,"Tokyo, Japan",2026-12-21T03:01:36-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8381752,other,senior,other,False
 8410813,Sr. Client Partner,,"Singapore, SG",2026-12-18T10:57:29-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8410813,other,senior,other,False
 8438893,"Sr. Client Partner, Restaurant",,"Chicago, IL, US",2026-12-18T11:18:54-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8438893,other,senior,us,False
 8280215,"Sr. Communications Lead, Product & Consumer Communications",,"Los Angeles, CA, US; Remote, US",2026-12-18T11:18:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8280215,marketing_content,senior,us,False
@@ -74,8 +72,7 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8280111,"Sr. Data Scientist, Performance Marketing",,"San Francisco, CA, US; Remote, US",2026-12-18T11:18:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8280111,data_ai,senior,us,False
 8226882,"Sr. Industry Manager, Fashion",,"San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US",2026-12-18T11:18:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8226882,other,senior,us,False
 8442775,"Sr. Industry Manager, Food",,"New York, NY, US",2026-12-18T11:18:53-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8442775,other,senior,us,False
-8234110,"Sr. Lead Counsel, Labor & Employment  ",,"San Francisco, CA; Remote, US",2026-12-18T11:18:52-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8234110,legal,senior,us,False
-8454917,Sr. Lead Project & Program Manager,,"San Francisco, CA, US; New York, NY, US; Remote, US",2026-12-18T11:18:54-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8454917,other,senior,us,False
+8234110,"Sr. Lead Counsel, Labor & Employment  ",,"San Francisco, CA; Remote, US",2026-12-21T09:31:16-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=8234110,legal,senior,us,False
 6121464,"Sr. Machine Learning Engineer, Core Engineering ",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-12-18T11:18:50-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121464,data_ai,senior,us,True
 6121551,"Sr. Machine Learning Engineer, EPD Ads",,"San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",2026-12-18T11:18:51-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=6121551,data_ai,senior,us,True
 5691478,"Sr. Machine Learning Engineer, Growth Science ",,"Toronto, ON, CA",2026-12-18T11:15:02-05:00,https://www.pinterestcareers.com/jobs/?gh_jid=5691478,data_ai,senior,us,True

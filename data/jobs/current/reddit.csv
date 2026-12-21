@@ -1,124 +1,125 @@
 job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_related
-8404171,Agency Partner Manager,,"New York City, NY",2026-12-02T16:00:14-05:00,https://job-boards.greenhouse.io/reddit/jobs/8404171,other,senior,us,False
 8404176,Agency Partner Manager,,"London, United Kingdom",2026-12-15T17:28:14-05:00,https://job-boards.greenhouse.io/reddit/jobs/8404176,other,senior,uk,False
-8282760,Analytics Engineer,,Remote - United States,2026-12-13T19:20:55-05:00,https://job-boards.greenhouse.io/reddit/jobs/8282760,software_engineering,mid_or_unknown,us,False
-8473292,"Associate General Counsel, Tech Transactions",,Remote - United States,2026-12-13T19:20:53-05:00,https://job-boards.greenhouse.io/reddit/jobs/8473292,legal,junior,us,False
+8404171,Agency Partner Manager,,"New York City, NY",2026-12-02T16:00:14-05:00,https://job-boards.greenhouse.io/reddit/jobs/8404171,other,senior,us,False
+8282760,Analytics Engineer,,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8282760,software_engineering,mid_or_unknown,us,False
+8473292,"Associate General Counsel, Tech Transactions",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8473292,legal,junior,us,False
 8263445,"Backend Engineer III, User Safety",,Remote - United States,2026-12-16T09:40:15-05:00,https://job-boards.greenhouse.io/reddit/jobs/8263445,software_engineering,mid_or_unknown,us,False
-8444116,"Client Account Executive, Mid-Market (B2C Services)",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444116,sales,mid_or_unknown,us,False
-8337440,"Client Account Manager, Large Customer Sales (Big Box Retail)",,"Chicago, IL",2026-12-15T19:20:22-05:00,https://job-boards.greenhouse.io/reddit/jobs/8337440,sales,senior,us,False
-8443418,"Client Account Manager, Large Customer Sales (Media & Entertainment)",,"New York City, NY",2026-12-17T19:05:48-05:00,https://job-boards.greenhouse.io/reddit/jobs/8443418,sales,senior,us,False
-8465230,"Client Account Manager, Large Customer Sales (Pharma)",,"Chicago, IL; New York City, NY; San Francisco, CA",2026-12-13T19:21:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465230,sales,senior,us,False
-8049518,"Client Account Manager, Large Customer Sales (Tech)",,"Los Angeles, CA; San Francisco, CA",2026-12-16T16:25:20-05:00,https://job-boards.greenhouse.io/reddit/jobs/8049518,sales,senior,us,False
-8444258,"Client Account Manager, Large Customer Sales (Tech)",,"New York City, NY; San Francisco, CA",2026-12-13T19:21:33-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444258,sales,senior,us,False
-8456475,"Client Account Manager, Mid-Market, Benelux (Acquisitions)",,"Amsterdam, Netherlands",2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456475,other,senior,other,False
-8329278,"Client Account Manager, Startups",,"San Francisco, CA",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8329278,other,senior,us,False
-8114666,"Client Partner, Startups",,"San Francisco, CA",2026-12-17T19:13:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8114666,other,mid_or_unknown,us,False
+8444116,"Client Account Executive, Mid-Market (B2C Services)",,"New York City, NY",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444116,sales,mid_or_unknown,us,False
+8337440,"Client Account Manager, Large Customer Sales (Big Box Retail)",,"Chicago, IL",2026-12-21T07:11:29-05:00,https://job-boards.greenhouse.io/reddit/jobs/8337440,sales,senior,us,False
+8443418,"Client Account Manager, Large Customer Sales (Media & Entertainment)",,"New York City, NY",2026-12-21T07:11:29-05:00,https://job-boards.greenhouse.io/reddit/jobs/8443418,sales,senior,us,False
+8465230,"Client Account Manager, Large Customer Sales (Pharma)",,"Chicago, IL; New York City, NY; San Francisco, CA",2026-12-21T07:11:29-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465230,sales,senior,us,False
+8444258,"Client Account Manager, Large Customer Sales (Tech)",,"New York City, NY; San Francisco, CA",2026-12-21T07:11:38-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444258,sales,senior,us,False
+8049518,"Client Account Manager, Large Customer Sales (Tech)",,"Los Angeles, CA; San Francisco, CA",2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8049518,sales,senior,us,False
+8456475,"Client Account Manager, Mid-Market, Benelux (Acquisitions)",,"Amsterdam, Netherlands",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456475,other,senior,other,False
+8329278,"Client Account Manager, Startups",,"San Francisco, CA",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8329278,other,senior,us,False
+8114666,"Client Partner, Startups",,"San Francisco, CA",2026-12-21T07:08:15-05:00,https://job-boards.greenhouse.io/reddit/jobs/8114666,other,mid_or_unknown,us,False
 8275952,"Community Manager, Dutch Speaking (Contract)",,Remote - The Netherlands,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8275952,other,senior,remote,False
-8275964,Community Manager – French Speaking (12-Month Contract),,Remote - Ireland,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8275964,other,senior,ireland_other,False
 8143677,Community Manager – French Speaking (12-Month Contract),,Remote - United Kingdom,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8143677,other,senior,uk,False
-8142128,"Director, Intellectual Property",,Remote - United States,2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8142128,other,leadership,us,False
-8429659,"Director, Mid-Market Sales (B2B Services)",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429659,sales,leadership,us,False
-8429734,"Director, Mid-Market Sales (B2B Services)",,"San Francisco, CA",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429734,sales,leadership,us,False
-8429757,"Director, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429757,sales,leadership,us,False
-8429663,"Director, Mid-Market Sales (Signature Goods)",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429663,sales,leadership,us,False
-8444076,"Engineering Manager, Ad Formats Foundation",,Remote - United States,2026-12-13T19:20:55-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444076,software_engineering,senior,us,False
+8275964,Community Manager – French Speaking (12-Month Contract),,Remote - Ireland,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8275964,other,senior,ireland_other,False
+8142128,"Director, Intellectual Property",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8142128,other,leadership,us,False
+8429734,"Director, Mid-Market Sales (B2B Services)",,"San Francisco, CA",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429734,sales,leadership,us,False
+8429659,"Director, Mid-Market Sales (B2B Services)",,"New York City, NY",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429659,sales,leadership,us,False
+8429757,"Director, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429757,sales,leadership,us,False
+8429663,"Director, Mid-Market Sales (Signature Goods)",,"New York City, NY",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8429663,sales,leadership,us,False
+8444076,"Engineering Manager, Ad Formats Foundation",,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444076,software_engineering,senior,us,False
 8330450,"Engineering Manager, Ads Product Catalogs",,Remote - United Kingdom,2026-12-15T17:24:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/8330450,software_engineering,senior,uk,False
 8330469,"Engineering Manager, Ads Product Catalogs",,Remote - The Netherlands,2026-12-15T17:24:50-05:00,https://job-boards.greenhouse.io/reddit/jobs/8330469,software_engineering,senior,remote,False
-8329520,"Engineering Manager, Brand Safety & Verification",,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8329520,software_engineering,senior,us,False
+8329520,"Engineering Manager, Brand Safety & Verification",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8329520,software_engineering,senior,us,False
 8379092,"Engineering Manager, Ranking Platform ",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8379092,software_engineering,senior,us,False
 8373909,"Engineering Manager, Reddit Perspectives",,Remote - United States,2026-12-03T16:00:46-05:00,https://job-boards.greenhouse.io/reddit/jobs/8373909,software_engineering,senior,us,False
-8194576,"Frontend Engineer, Ads",,Remote - United States,2026-12-15T19:28:47-05:00,https://job-boards.greenhouse.io/reddit/jobs/8194576,software_engineering,mid_or_unknown,us,False
-8240716,"Frontend Engineer, Ads Campaign Manager",,Remote - United States,2026-12-15T19:29:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8240716,software_engineering,senior,us,False
+8194576,"Frontend Engineer, Ads",,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8194576,software_engineering,mid_or_unknown,us,False
+8240716,"Frontend Engineer, Ads Campaign Manager",,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8240716,software_engineering,senior,us,False
 8147559,"Front End Software Engineer, Consumer Engineering",,Remote - United States,2026-12-03T15:17:33-05:00,https://job-boards.greenhouse.io/reddit/jobs/8147559,software_engineering,mid_or_unknown,us,False
-8415139,"Full-Stack Software Engineer, Signals",,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8415139,software_engineering,mid_or_unknown,us,False
-8487952,Global Head of Partner Enablement,,"London, United Kingdom",2026-12-15T12:26:48-05:00,https://job-boards.greenhouse.io/reddit/jobs/8487952,other,leadership,uk,False
+8415139,"Full-Stack Software Engineer, Signals",,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8415139,software_engineering,mid_or_unknown,us,False
 8403042,Global Head of Partner Enablement,,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-15T12:26:46-05:00,https://job-boards.greenhouse.io/reddit/jobs/8403042,other,leadership,us,False
-8075185,"Group Product Manager, Finance Technology",,Remote - United States,2026-12-13T19:20:53-05:00,https://job-boards.greenhouse.io/reddit/jobs/8075185,product_management,senior,us,False
+8487952,Global Head of Partner Enablement,,"London, United Kingdom",2026-12-15T12:26:48-05:00,https://job-boards.greenhouse.io/reddit/jobs/8487952,other,leadership,uk,False
+8075185,"Group Product Manager, Finance Technology",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8075185,product_management,senior,us,False
 8143702,Growth Manager (Contract),,Remote - United Kingdom,2026-11-25T10:47:23-05:00,https://job-boards.greenhouse.io/reddit/jobs/8143702,other,senior,uk,False
-8192369,International Payroll Analyst,,Remote - United States,2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8192369,accounting_finance,mid_or_unknown,us,False
+8192369,International Payroll Analyst,,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8192369,accounting_finance,mid_or_unknown,us,False
 8404527,"Lead, Agency Development (Indies)",,"New York City, NY",2026-12-11T18:07:12-05:00,https://job-boards.greenhouse.io/reddit/jobs/8404527,other,senior,us,False
 8399795,"Lead Client Partner, Large Customer Sales (AUS)",,"Sydney, Australia",2026-12-15T17:26:32-05:00,https://job-boards.greenhouse.io/reddit/jobs/8399795,sales,senior,other,False
-8396679,"Lead Client Partner, Large Customer Sales (Tech / AI)",,"San Francisco, CA",2026-12-13T19:21:32-05:00,https://job-boards.greenhouse.io/reddit/jobs/8396679,data_ai,senior,us,True
-8301736,Lead Forward Deployed Engineer (AI Enablement),,Remote - United States,2026-12-15T19:25:28-05:00,https://job-boards.greenhouse.io/reddit/jobs/8301736,data_ai,senior,us,True
+8396679,"Lead Client Partner, Large Customer Sales (Tech / AI)",,"San Francisco, CA",2026-12-21T07:11:38-05:00,https://job-boards.greenhouse.io/reddit/jobs/8396679,data_ai,senior,us,True
+8301736,Lead Forward Deployed Engineer (AI Enablement),,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8301736,data_ai,senior,us,True
 8434353,Lead GTM Enablement Program Manager ,,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-10T17:11:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8434353,other,senior,us,False
 8414916,Lead GTM Strategy & Analytics Partner,,"New York City, NY",2026-12-08T12:08:20-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414916,other,senior,us,False
 8434657,"Lead Partner Success Program Manager, EMEA",,"London, United Kingdom",2026-12-15T17:29:28-05:00,https://job-boards.greenhouse.io/reddit/jobs/8434657,other,senior,uk,False
-8263435,"Lead Product Adoption Strategist, SMB",,"Chicago, IL; New York City, NY",2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8263435,other,senior,us,False
-8414951,"Learning Architect, AI Readiness",,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-16T12:48:11-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414951,data_ai,mid_or_unknown,us,True
+8263435,"Lead Product Adoption Strategist, SMB",,"Chicago, IL; New York City, NY",2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8263435,other,senior,us,False
 8495460,"Learning Architect, AI Readiness",,"London, United Kingdom",2026-12-16T12:48:13-05:00,https://job-boards.greenhouse.io/reddit/jobs/8495460,data_ai,mid_or_unknown,uk,True
+8414951,"Learning Architect, AI Readiness",,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-16T12:48:11-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414951,data_ai,mid_or_unknown,us,True
 8414836,Lower Funnel Product Adoption Strategist,,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-02T16:30:27-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414836,other,mid_or_unknown,us,False
-7131932,Machine Learning Engineer,,Remote - United States,2026-12-16T11:41:33-05:00,https://job-boards.greenhouse.io/reddit/jobs/7131932,data_ai,mid_or_unknown,us,True
 7131934,Machine Learning Engineer,,"Remote - Ontario, Canada",2026-12-16T11:41:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/7131934,data_ai,mid_or_unknown,remote,True
+7131932,Machine Learning Engineer,,Remote - United States,2026-12-16T11:41:33-05:00,https://job-boards.greenhouse.io/reddit/jobs/7131932,data_ai,mid_or_unknown,us,True
 8095009,"Machine Learning Manager, Feed Ecosystems",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8095009,data_ai,senior,us,True
 8486997,Machine Learning Platform Engineer,,Remote - United States,2026-12-15T02:29:32-05:00,https://job-boards.greenhouse.io/reddit/jobs/8486997,data_ai,mid_or_unknown,us,True
-8395504,"Manager, Business Risk and AI Automation",,Remote - United States,2026-12-15T19:26:57-05:00,https://job-boards.greenhouse.io/reddit/jobs/8395504,data_ai,senior,us,True
+8395504,"Manager, Business Risk and AI Automation",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8395504,data_ai,senior,us,True
 8318010,"Manager, EMEA Community (Contract)",,Remote - United Kingdom,2026-12-01T10:24:12-05:00,https://job-boards.greenhouse.io/reddit/jobs/8318010,other,senior,uk,False
-8456313,"Manager, Mid-Market Sales (Benelux)",,"Amsterdam, Netherlands",2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456313,sales,senior,other,False
-8456316,"Manager, Mid-Market Sales (DACH)",,"Amsterdam, Netherlands",2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456316,sales,senior,other,False
+8456313,"Manager, Mid-Market Sales (Benelux)",,"Amsterdam, Netherlands",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456313,sales,senior,other,False
+8456316,"Manager, Mid-Market Sales (DACH)",,"Amsterdam, Netherlands",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456316,sales,senior,other,False
 8465367,Marketing Science Manager,,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-15T12:28:40-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465367,marketing_content,senior,us,False
-8441378,"Partner Manager (Customer Growth), Channel Partnerships - UK",,"London, United Kingdom",2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8441378,other,senior,uk,False
-8289345,"Principal Data Scientist, User Ecosystem",,Remote - United States,2026-12-15T19:22:13-05:00,https://job-boards.greenhouse.io/reddit/jobs/8289345,data_ai,senior,us,False
+8441378,"Partner Manager (Customer Growth), Channel Partnerships - UK",,"London, United Kingdom",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8441378,other,senior,uk,False
+8289345,"Principal Data Scientist, User Ecosystem",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8289345,data_ai,senior,us,False
 8399817,"Principal Engineer, Security",,Remote - United States,2026-12-15T19:23:24-05:00,https://job-boards.greenhouse.io/reddit/jobs/8399817,software_engineering,senior,us,False
 8350761,"Principal Software Engineer, Infrastructure ",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8350761,software_engineering,senior,us,False
 8367400,"Product Manager, AI Foundations",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8367400,product_management,mid_or_unknown,us,True
 8331370,"Product Manager, Developer Ecosystem",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8331370,product_management,mid_or_unknown,us,False
 8148055,"Product Manager, Ecosystem Relevance",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8148055,product_management,mid_or_unknown,us,False
 8498140,Revenue Strategy & Operations Lead,,"New York City, NY",2026-12-17T10:07:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8498140,other,senior,us,False
-8446490,"Senior Account Executive App Dev, APAC",,Remote - Singapore,2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446490,sales,senior,remote,False
+8446490,"Senior Account Executive App Dev, APAC",,Remote - Singapore,2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446490,sales,senior,remote,False
 8318903,"Senior Android Engineer, Android Platform",,Remote - United States,2026-12-08T13:23:11-05:00,https://job-boards.greenhouse.io/reddit/jobs/8318903,software_engineering,senior,us,False
 8263407,"Senior Android Software Engineer, Consumer Engineering",,Remote - United States,2026-12-02T16:53:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8263407,software_engineering,senior,us,False
 8128860,"Senior Backend Engineer, Compliance Engineering",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8128860,software_engineering,senior,us,False
 8044767,"Senior Backend Engineer, IAM",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8044767,software_engineering,senior,us,False
-8501777,Senior Business Engineer - Ads,,Remote - United States,2026-12-18T14:32:22-05:00,https://job-boards.greenhouse.io/reddit/jobs/8501777,software_engineering,senior,us,False
-8171546,Senior Client Account Executive (B2C Services),,"New York City, NY",2026-12-17T19:13:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8171546,sales,senior,us,False
-8448397,"Senior Client Account Executive, Mid-Market (B2C Services)",,"Los Angeles, CA",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8448397,sales,senior,us,False
-8441025,"Senior Client Account Executive, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-17T19:13:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8441025,sales,senior,us,False
-8444505,"Senior Client Account Executive, Mid-Market (Shopping Goods)",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444505,sales,senior,us,False
-8456318,"Senior Client Account Executive, Mid-Market - UK",,"London, United Kingdom",2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456318,sales,senior,uk,False
-8446492,"Senior Client Account Manager App Dev, APAC",,Remote - Singapore,2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446492,other,senior,remote,False
-8442276,"Senior Client Account Manager, App Dev Enterprise",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8442276,other,senior,us,False
+8501777,Senior Business Engineer - Ads,,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8501777,software_engineering,senior,us,False
+8171546,Senior Client Account Executive (B2C Services),,"New York City, NY",2026-12-21T07:08:15-05:00,https://job-boards.greenhouse.io/reddit/jobs/8171546,sales,senior,us,False
+8448397,"Senior Client Account Executive, Mid-Market (B2C Services)",,"Los Angeles, CA",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8448397,sales,senior,us,False
+8441025,"Senior Client Account Executive, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8441025,sales,senior,us,False
+8444505,"Senior Client Account Executive, Mid-Market (Shopping Goods)",,"New York City, NY",2026-12-21T07:08:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444505,sales,senior,us,False
+8456318,"Senior Client Account Executive, Mid-Market - UK",,"London, United Kingdom",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8456318,sales,senior,uk,False
+8446492,"Senior Client Account Manager App Dev, APAC",,Remote - Singapore,2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446492,other,senior,remote,False
+8442276,"Senior Client Account Manager, App Dev Enterprise",,"New York City, NY",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8442276,other,senior,us,False
 8399813,"Senior Client Account Manager, Large Customer Sales (AUS)",,"Sydney, Australia",2026-12-16T20:44:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8399813,sales,senior,other,False
-8411910,"Senior Client Account Manager, Large Customer Sales (Financial Services)",,"New York City, NY",2026-12-15T19:20:58-05:00,https://job-boards.greenhouse.io/reddit/jobs/8411910,sales,senior,us,False
+8411910,"Senior Client Account Manager, Large Customer Sales (Financial Services)",,"New York City, NY",2026-12-21T07:11:28-05:00,https://job-boards.greenhouse.io/reddit/jobs/8411910,sales,senior,us,False
 8017274,"Senior Client Account Manager, Large Customer Sales - UK",,"London, United Kingdom",2026-12-15T17:12:43-05:00,https://job-boards.greenhouse.io/reddit/jobs/8017274,sales,senior,uk,False
-8351484,"Senior Client Account Manager, Mid-Market (Goods - Shopping)",,"New York City, NY",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8351484,other,senior,us,False
-8446496,"Senior Client Partner App Dev, APAC",,Remote - Singapore,2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446496,other,senior,remote,False
-8140121,"Senior Client Partner, Large Customer Sales (Big Box Retail)",,"New York City, NY",2026-12-13T19:21:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/8140121,sales,senior,us,False
+8351484,"Senior Client Account Manager, Mid-Market (Goods - Shopping)",,"New York City, NY",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8351484,other,senior,us,False
+8446496,"Senior Client Partner App Dev, APAC",,Remote - Singapore,2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446496,other,senior,remote,False
+8140121,"Senior Client Partner, Large Customer Sales (Big Box Retail)",,"New York City, NY",2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8140121,sales,senior,us,False
 8398820,"Senior Client Partner, Large Customer Sales – DACH",,"Berlin, Germany",2026-12-15T17:25:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8398820,sales,senior,other,False
-8465203,"Senior Client Partner, Large Customer Sales (Pharma)",,"Chicago, IL; New York City, NY; San Francisco, CA",2026-12-13T19:21:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465203,sales,senior,us,False
-8407605,"Senior Client Partner, Large Customer Sales (Retail)",,"Chicago, IL",2026-12-13T19:21:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8407605,sales,senior,us,False
-8244090,"Senior Client Partner, Large Customer Sales (Tech)",,"Los Angeles, CA; San Francisco, CA",2026-12-15T19:27:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/8244090,sales,senior,us,False
-8293700,"Senior Client Partner, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-17T19:13:07-05:00,https://job-boards.greenhouse.io/reddit/jobs/8293700,sales,senior,us,False
-8196990,"Senior Client Partner, Startups",,"San Francisco, CA",2026-12-17T19:13:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8196990,other,senior,us,False
-8104403,"Senior Data Scientist, Ads",,Remote - United States,2026-12-13T19:20:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/8104403,data_ai,senior,us,False
-8126946,Senior Data Scientist - Consumer,,Remote - United States,2026-12-13T19:20:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/8126946,data_ai,senior,us,False
+8465203,"Senior Client Partner, Large Customer Sales (Pharma)",,"Chicago, IL; New York City, NY; San Francisco, CA",2026-12-21T07:11:29-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465203,sales,senior,us,False
+8407605,"Senior Client Partner, Large Customer Sales (Retail)",,"Chicago, IL",2026-12-21T07:11:28-05:00,https://job-boards.greenhouse.io/reddit/jobs/8407605,sales,senior,us,False
+8244090,"Senior Client Partner, Large Customer Sales (Tech)",,"Los Angeles, CA; San Francisco, CA",2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8244090,sales,senior,us,False
+8506000,"Senior Client Partner, Large Customer Sales - UK",,"London, United Kingdom",2026-12-21T07:11:38-05:00,https://job-boards.greenhouse.io/reddit/jobs/8506000,sales,senior,uk,False
+8293700,"Senior Client Partner, Mid-Market Sales (Signature Goods)",,"San Francisco, CA",2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8293700,sales,senior,us,False
+8196990,"Senior Client Partner, Startups",,"San Francisco, CA",2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8196990,other,senior,us,False
+8104403,"Senior Data Scientist, Ads",,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8104403,data_ai,senior,us,False
+8126946,Senior Data Scientist - Consumer,,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8126946,data_ai,senior,us,False
 8110339,"Senior Data Scientist, Safety",,Remote - United States,2026-12-04T18:04:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8110339,data_ai,senior,us,False
-8301784,Senior Forward Deployed Engineer (AI Enablement),,Remote - United States,2026-12-15T19:26:03-05:00,https://job-boards.greenhouse.io/reddit/jobs/8301784,data_ai,senior,us,True
+8301784,Senior Forward Deployed Engineer (AI Enablement),,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8301784,data_ai,senior,us,True
 8147617,"Senior Frontend Software Engineer, Consumer Engineering",,Remote - United States,2026-12-02T10:13:45-05:00,https://job-boards.greenhouse.io/reddit/jobs/8147617,software_engineering,senior,us,False
 8263374,"Senior iOS Software Engineer, Consumer Engineering",,"San Francisco, CA",2026-12-02T16:54:13-05:00,https://job-boards.greenhouse.io/reddit/jobs/8263374,software_engineering,senior,us,False
-6960831,Senior Machine Learning Engineer,,Remote - United States,2026-12-07T15:40:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/6960831,data_ai,senior,us,True
 6960833,Senior Machine Learning Engineer,,"Remote - Ontario, Canada",2026-12-15T17:10:28-05:00,https://job-boards.greenhouse.io/reddit/jobs/6960833,data_ai,senior,remote,True
-8029120,"Senior Machine Learning Engineer, Ads Forecasting & Scenarios",,Remote - United States,2026-12-13T19:20:51-05:00,https://job-boards.greenhouse.io/reddit/jobs/8029120,data_ai,senior,us,True
+6960831,Senior Machine Learning Engineer,,Remote - United States,2026-12-07T15:40:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/6960831,data_ai,senior,us,True
+8029120,"Senior Machine Learning Engineer, Ads Forecasting & Scenarios",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8029120,data_ai,senior,us,True
 8304463,"Senior Machine Learning Engineer, Ads ML Efficiency",,Remote - United States,2026-12-02T15:49:40-05:00,https://job-boards.greenhouse.io/reddit/jobs/8304463,data_ai,senior,us,True
 8125507,"Senior Machine Learning Manager, Video Ranking ",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8125507,data_ai,senior,us,True
 8486996,Senior Machine Learning Platform Engineer,,Remote - United States,2026-12-15T02:29:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8486996,data_ai,senior,us,True
-8446502,"Senior Manager App Dev, APAC",,Remote - Singapore,2026-12-17T19:13:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446502,other,senior,remote,False
-8446546,"Senior Manager, Growth Marketing Strategy & Analytics",,Remote - United States,2026-12-13T19:20:53-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446546,marketing_content,senior,us,False
-8414418,"Senior Manager, Large Customer Sales (Pharma)",,"San Francisco, CA",2026-12-13T19:21:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414418,sales,senior,us,False
+8446502,"Senior Manager App Dev, APAC",,Remote - Singapore,2026-12-21T07:08:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446502,other,senior,remote,False
+8446546,"Senior Manager, Growth Marketing Strategy & Analytics",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8446546,marketing_content,senior,us,False
+8414418,"Senior Manager, Large Customer Sales (Pharma)",,"San Francisco, CA",2026-12-21T07:11:29-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414418,sales,senior,us,False
 8417622,"Senior Manager, Revenue Strategy & Operations",,"New York City, NY",2026-12-15T19:24:00-05:00,https://job-boards.greenhouse.io/reddit/jobs/8417622,other,senior,us,False
-8465335,Senior Marketing Science Partner,,"Toronto, Canada",2026-12-15T17:05:01-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465335,marketing_content,senior,other,False
 8465326,Senior Marketing Science Partner,,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-10T14:07:58-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465326,marketing_content,senior,us,False
+8465335,Senior Marketing Science Partner,,"Toronto, Canada",2026-12-15T17:05:01-05:00,https://job-boards.greenhouse.io/reddit/jobs/8465335,marketing_content,senior,other,False
 8487714,"Senior Marketing Science Partner, App Dev - EMEA",,"Amsterdam, Netherlands; London, United Kingdom",2026-12-16T06:07:44-05:00,https://job-boards.greenhouse.io/reddit/jobs/8487714,marketing_content,senior,uk,False
 8487237,Senior Marketing Science Partner - DACH,,"Berlin, Germany",2026-12-15T17:07:59-05:00,https://job-boards.greenhouse.io/reddit/jobs/8487237,marketing_content,senior,other,False
 8487219,Senior Marketing Science Partner - EMEA,,"Amsterdam, Netherlands; London, United Kingdom",2026-12-15T06:20:44-05:00,https://job-boards.greenhouse.io/reddit/jobs/8487219,marketing_content,senior,uk,False
 8237375,Senior Partnerships & Insights Manager,,"New York City, NY",2026-12-11T13:59:05-05:00,https://job-boards.greenhouse.io/reddit/jobs/8237375,other,senior,us,False
 8439166,"Senior Privacy Engineer, Compliance Engineering",,Remote - United States,2026-12-03T12:40:44-05:00,https://job-boards.greenhouse.io/reddit/jobs/8439166,software_engineering,senior,us,False
-8316020,"Senior Product Manager, Ads Ranking",,Remote - United States,2026-12-17T17:39:03-05:00,https://job-boards.greenhouse.io/reddit/jobs/8316020,product_management,senior,us,False
-8359289,"Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",,Remote - United States,2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8359289,product_management,senior,us,False
+8316020,"Senior Product Manager, Ads Ranking",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8316020,product_management,senior,us,False
+8359289,"Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8359289,product_management,senior,us,False
 8415027,"Senior Product Manager, GTM Automation",,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-08T14:44:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8415027,product_management,senior,us,False
 8445428,Senior Product Security Engineer,,Remote - United States,2026-12-07T12:39:45-05:00,https://job-boards.greenhouse.io/reddit/jobs/8445428,software_engineering,senior,us,False
 6909091,"Senior Software Engineer, Ads",,Remote - United States,2026-12-02T16:43:17-05:00,https://job-boards.greenhouse.io/reddit/jobs/6909091,software_engineering,senior,us,False
 6909093,"Senior Software Engineer, Ads",,"Remote - Ontario, Canada",2026-12-15T17:09:38-05:00,https://job-boards.greenhouse.io/reddit/jobs/6909093,software_engineering,senior,remote,False
-7980795,"Senior Software Engineer, Agentic Ads Experience",,Remote - United States,2026-12-15T19:30:16-05:00,https://job-boards.greenhouse.io/reddit/jobs/7980795,software_engineering,senior,us,True
+7980795,"Senior Software Engineer, Agentic Ads Experience",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/7980795,software_engineering,senior,us,True
 8187247,"Senior Software Engineer, Consumer Engineering",,Remote - United States,2026-12-02T17:51:43-05:00,https://job-boards.greenhouse.io/reddit/jobs/8187247,software_engineering,senior,us,False
 7950520,Senior Software Engineer - DevX,,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/7950520,software_engineering,senior,us,False
 8350749,"Senior Software Engineer, GRC ",,Remote - United States,2026-12-03T12:37:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/8350749,software_engineering,senior,us,False
@@ -126,42 +127,42 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8303798,"Senior Software Engineer, Web Platform",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8303798,software_engineering,senior,us,False
 8404524,"Senior Specialist, Agency Development (Indies)",,"New York City, NY",2026-12-11T18:04:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8404524,other,senior,us,False
 8369767,"Senior SRE, Site Experience",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8369767,software_engineering,senior,us,False
-8282748,"Senior Staff Applied Scientist, Science Platform",,Remote - United States,2026-12-13T19:20:55-05:00,https://job-boards.greenhouse.io/reddit/jobs/8282748,other,senior,us,False
-7974605,"Senior Staff Data Scientist, Consumer Relevance",,Remote - United States,2026-12-13T19:20:51-05:00,https://job-boards.greenhouse.io/reddit/jobs/7974605,data_ai,senior,us,False
-8440092,"Senior Staff Engineer, Ads Formats, Catalogs and Safety",,Remote - United States,2026-12-15T19:31:08-05:00,https://job-boards.greenhouse.io/reddit/jobs/8440092,software_engineering,senior,us,False
-8368600,"Senior Staff Machine Learning Engineer, Ads Ranking ",,Remote - United States,2026-12-13T19:20:53-05:00,https://job-boards.greenhouse.io/reddit/jobs/8368600,data_ai,senior,us,True
+8282748,"Senior Staff Applied Scientist, Science Platform",,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8282748,other,senior,us,False
+7974605,"Senior Staff Data Scientist, Consumer Relevance",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/7974605,data_ai,senior,us,False
+8440092,"Senior Staff Engineer, Ads Formats, Catalogs and Safety",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8440092,software_engineering,senior,us,False
+8368600,"Senior Staff Machine Learning Engineer, Ads Ranking ",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8368600,data_ai,senior,us,True
 8122606,"Senior Staff Machine Learning Engineer, Feed Relevance",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8122606,data_ai,senior,us,True
 7772274,"Senior Staff Machine Learning Engineer, GenAI Platform",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/7772274,data_ai,senior,us,True
 8243010,"Senior Staff Machine Learning Engineer, ML Understanding",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8243010,data_ai,senior,us,True
-8157275,"Senior Staff Machine Learning Systems Engineer, Ads ML Platform",,Remote - United States,2026-12-13T19:20:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/8157275,data_ai,senior,us,True
+8157275,"Senior Staff Machine Learning Systems Engineer, Ads ML Platform",,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/8157275,data_ai,senior,us,True
 8369169,"Senior Staff SRE, Site Experience",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8369169,software_engineering,senior,us,False
 8414757,"Senior Technical Solutions Manager, API",,"New York City, NY",2026-12-10T18:54:44-05:00,https://job-boards.greenhouse.io/reddit/jobs/8414757,other,senior,us,False
 8350912,"Senior Technical Solutions Manager, Signals",,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-02T16:35:19-05:00,https://job-boards.greenhouse.io/reddit/jobs/8350912,other,senior,us,False
-6512458,"Software Engineer, Ads",,"Remote - Ontario, Canada",2026-12-15T17:08:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/6512458,software_engineering,mid_or_unknown,remote,False
 6469397,"Software Engineer, Ads",,Remote - United States,2026-12-02T16:36:20-05:00,https://job-boards.greenhouse.io/reddit/jobs/6469397,software_engineering,mid_or_unknown,us,False
+6512458,"Software Engineer, Ads",,"Remote - Ontario, Canada",2026-12-15T17:08:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/6512458,software_engineering,mid_or_unknown,remote,False
 8172457,"Software Engineer, Consumer Engineering",,Remote - United States,2026-12-02T18:32:57-05:00,https://job-boards.greenhouse.io/reddit/jobs/8172457,software_engineering,mid_or_unknown,us,False
 8337444,"Software Engineer, Infrastructure Engineering",,Remote - United States,2026-12-15T00:08:26-05:00,https://job-boards.greenhouse.io/reddit/jobs/8337444,software_engineering,mid_or_unknown,us,False
 8204924,"Staff Backend Engineer, User Safety",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8204924,software_engineering,senior,us,False
-7721787,"Staff Data Scientist, Ads",,Remote - United States,2026-12-13T19:20:49-05:00,https://job-boards.greenhouse.io/reddit/jobs/7721787,data_ai,senior,us,False
-7721851,"Staff Data Scientist, Ads",,"Remote - Ontario, Canada",2026-12-15T17:11:13-05:00,https://job-boards.greenhouse.io/reddit/jobs/7721851,data_ai,senior,remote,False
-8103609,"Staff Data Scientist - Ads Measurement, Signals, Privacy ",,"Remote - Ontario, Canada",2026-12-17T10:01:44-05:00,https://job-boards.greenhouse.io/reddit/jobs/8103609,data_ai,senior,remote,False
-8072076,"Staff Data Scientist - Ads Measurement, Signals, Privacy ",,Remote - United States,2026-12-17T10:01:41-05:00,https://job-boards.greenhouse.io/reddit/jobs/8072076,data_ai,senior,us,False
-8486463,"Staff Engineer, Ads Recommendations and Forecasting",,Remote - United States,2026-12-15T13:25:18-05:00,https://job-boards.greenhouse.io/reddit/jobs/8486463,software_engineering,senior,us,False
+7721851,"Staff Data Scientist, Ads",,"Remote - Ontario, Canada",2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/7721851,data_ai,senior,remote,False
+7721787,"Staff Data Scientist, Ads",,Remote - United States,2026-12-21T07:11:34-05:00,https://job-boards.greenhouse.io/reddit/jobs/7721787,data_ai,senior,us,False
+8072076,"Staff Data Scientist - Ads Measurement, Signals, Privacy ",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8072076,data_ai,senior,us,False
+8103609,"Staff Data Scientist - Ads Measurement, Signals, Privacy ",,"Remote - Ontario, Canada",2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8103609,data_ai,senior,remote,False
+8486463,"Staff Engineer, Ads Recommendations and Forecasting",,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8486463,software_engineering,senior,us,False
 7895156,"Staff iOS Engineer, Media Foundation",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/7895156,software_engineering,senior,us,False
-8477534,"Staff Machine Learning Engineer, Ads",,Remote - United States,2026-12-15T15:50:20-05:00,https://job-boards.greenhouse.io/reddit/jobs/8477534,data_ai,senior,us,True
-8250389,"Staff Machine Learning Engineer, Ads Creative Effectiveness",,Remote - United States,2026-12-13T19:20:51-05:00,https://job-boards.greenhouse.io/reddit/jobs/8250389,data_ai,senior,us,True
-8334138,"Staff Machine Learning Engineer, Ads Forecasting & Scenarios",,Remote - United States,2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8334138,data_ai,senior,us,True
-8382925,"Staff Machine Learning Engineer, Ads Foundational Representations",,"New York City, NY",2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8382925,data_ai,senior,us,True
+8477534,"Staff Machine Learning Engineer, Ads",,Remote - United States,2026-12-21T07:11:37-05:00,https://job-boards.greenhouse.io/reddit/jobs/8477534,data_ai,senior,us,True
+8250389,"Staff Machine Learning Engineer, Ads Creative Effectiveness",,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8250389,data_ai,senior,us,True
+8334138,"Staff Machine Learning Engineer, Ads Forecasting & Scenarios",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8334138,data_ai,senior,us,True
 8018517,"Staff Machine Learning Engineer, Ads Foundational Representations",,Remote - The Netherlands,2026-12-15T17:14:20-05:00,https://job-boards.greenhouse.io/reddit/jobs/8018517,data_ai,senior,remote,True
+8382925,"Staff Machine Learning Engineer, Ads Foundational Representations",,"New York City, NY",2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8382925,data_ai,senior,us,True
 8018513,"Staff Machine Learning Engineer, Ads Foundational Representations",,Remote - United Kingdom,2026-12-15T17:13:46-05:00,https://job-boards.greenhouse.io/reddit/jobs/8018513,data_ai,senior,uk,True
-8476557,"Staff Machine Learning Engineer, Ads Measurement",,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8476557,data_ai,senior,us,True
+8476557,"Staff Machine Learning Engineer, Ads Measurement",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8476557,data_ai,senior,us,True
 8247280,"Staff Machine Learning Engineer, Ads ML Efficiency",,Remote - United States,2026-12-02T15:49:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8247280,data_ai,senior,us,True
 7747244,"Staff Machine Learning Engineer, Consumer ",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/7747244,data_ai,senior,us,True
 7731788,Staff Machine Learning Systems Engineer,,Remote - United States,2026-12-03T13:16:14-05:00,https://job-boards.greenhouse.io/reddit/jobs/7731788,data_ai,senior,us,True
-8444915,Staff People Analytics Engineer,,Remote - United States,2026-12-13T19:20:52-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444915,software_engineering,senior,us,False
+8444915,Staff People Analytics Engineer,,Remote - United States,2026-12-21T07:11:35-05:00,https://job-boards.greenhouse.io/reddit/jobs/8444915,software_engineering,senior,us,False
 8120566,"Staff Product Designer, Presence",,Remote - United States,2026-12-18T11:44:56-05:00,https://job-boards.greenhouse.io/reddit/jobs/8120566,other,senior,us,False
-8407162,"Staff Product Manager, Agentic Ads Buying",,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8407162,product_management,senior,us,True
-8400056,"Staff Product Manager, Agentic Ads Buying",,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8400056,product_management,senior,us,True
+8407162,"Staff Product Manager, Agentic Ads Buying",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8407162,product_management,senior,us,True
+8400056,"Staff Product Manager, Agentic Ads Buying",,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8400056,product_management,senior,us,True
 8237636,"Staff Software Engineer, Android Design System",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8237636,software_engineering,senior,us,False
 8205702,"Staff Software Engineer, Consumer Engineering",,Remote - United States,2026-12-02T18:30:02-05:00,https://job-boards.greenhouse.io/reddit/jobs/8205702,software_engineering,senior,us,False
 8049901,"Staff Software Engineer, DevPlatform",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8049901,software_engineering,senior,us,False
@@ -171,6 +172,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8131228,"Staff Software Engineer , Observability",,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8131228,software_engineering,senior,us,False
 8175131,Staff Software Engineer - Site Defense,,Remote - United States,2026-11-23T11:30:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8175131,software_engineering,senior,us,False
 8018555,"Staff SRE, Site Experience",,Remote - United States,2026-12-02T19:41:30-05:00,https://job-boards.greenhouse.io/reddit/jobs/8018555,software_engineering,senior,us,False
-8244067,Strategic Finance Senior Manager ,,Remote - United States,2026-12-13T19:20:54-05:00,https://job-boards.greenhouse.io/reddit/jobs/8244067,other,senior,us,False
+8244067,Strategic Finance Senior Manager ,,Remote - United States,2026-12-21T07:11:36-05:00,https://job-boards.greenhouse.io/reddit/jobs/8244067,other,senior,us,False
 8282187,"Technical Solutions Manager, App Ads",,"Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",2026-12-15T15:27:47-05:00,https://job-boards.greenhouse.io/reddit/jobs/8282187,other,senior,us,False
 8500842,Trust & Safety Policy - User Rights Policy Senior Specialist (IE),,Remote - Ireland,2026-12-18T13:57:06-05:00,https://job-boards.greenhouse.io/reddit/jobs/8500842,other,senior,ireland_other,False
