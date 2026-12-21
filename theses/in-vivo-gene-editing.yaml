@@ -8,6 +8,7 @@ opened: '2026-10-26'
 horizon: 6-18 months
 owner_conviction: null
 evidence_for:
+- {"date": "2026-12-21", "claim": "Beam risto-cel (BEACON, ASH 12 Dec): 49 treated (39 adults, 10 adolescents), all evaluable patients free of severe pain crises; fetal haemoglobin 60% against 37% for Casgevy (cross-trial); BLA submission \"as early as the end of December\". Risto-cel is edited outside the body, so it is indirect support for the in vivo thesis", "source": "https://www.bostonglobe.com/2026/12/14/business/beam-therapeutics-crispr-therapy-sickle-cell-disease/", "engine": "daily-run"}
 - date: '2026-11-09'
   claim: CTX310 Phase 1b in severe hypertriglyceridemia (n=10, about 0.8 mg/kg) cut triglycerides 63% on average at
     day 30, no treatment-related serious adverse events; FDA RMAT designations in sHTG and elevated LDL-C

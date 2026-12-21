@@ -40,6 +40,16 @@
 "url": "https://job-boards.greenhouse.io/intercom/jobs/8417107"
 },
 {
+"key": "mongodb|8495000",
+"company": "MongoDB",
+"title": "Director, Product Management",
+"level": "leadership",
+"location": "Cork, Ireland; Dublin, Ireland; Ireland",
+"ai_related": false,
+"updated": "2026-12-18",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
+},
+{
 "key": "mongodb|7113803",
 "company": "MongoDB",
 "title": "Senior Product Manager",
@@ -172,11 +182,11 @@
 {
 "key": "toast|8485314",
 "company": "Toast",
-"title": "Senior Product Manager, Fintech Reporting",
+"title": "Senior Product Manager, Fintech Intelligence and Reporting",
 "level": "senior",
 "location": "Dublin",
 "ai_related": false,
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8485314"
 },
 {
@@ -186,7 +196,7 @@
 "level": "senior",
 "location": "Dublin",
 "ai_related": false,
-"updated": "2026-12-15",
+"updated": "2026-12-18",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8258222"
 }
 ]

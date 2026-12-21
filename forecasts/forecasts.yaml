@@ -3243,3 +3243,23 @@ forecasts:
   evidence:
     summary: "General Mills reaffirmed fiscal 2027 adjusted diluted EPS $3.00-3.20, expected toward the lower end"
     url: https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm
+- id: EV-20261221-CHIP-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2026-12-21'
+  statement: The US House passes the AI chip export-control package (S. 6088, or a House bill or amended version containing the AI OVERWATCH Act) on or before 23 December 2026
+  probability_raw: 0.85
+  probability: 0.912
+  reasoning: Bills brought up under suspension of the rules pass well over nine times in ten, and the Senate passed its version without objection on 20 Dec. The discount is for the vote slipping in the last days before Christmas and for the two chambers' texts differing. Written at about 10:00 UTC on 21 Dec, before the vote expected at 16:00 Washington time (21:00 UTC); no market price was found.
+  expected: Passage with the two-thirds majority needed, on 21 Dec or the day after
+  implications:
+    if_yes: Tighter licensing for AI chips to China moves closer to law; a revenue risk for Nvidia and AMD, and little direct effect on US hyperscaler capex
+    if_no: The bills slip into the next Congress and must restart; short-term relief for Nvidia
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-21'
+  resolves_by: '2026-12-24'
+  resolution:
+    method: judged
+    guidance: House Clerk roll call or congress.gov actions for S. 6088 and the AI OVERWATCH Act. Passage of the Chip Security or MATCH Act alone does not count. Sources https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html ; https://chipdispatch.com/articles/senate-clears-three-ai-chip-export-bills-house-votes-amended-versions
+  status: open
+  outcome: null
