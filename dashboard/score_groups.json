@@ -3,8 +3,8 @@
 "key": "Kind: event",
 "group_type": "Kind",
 "group": "event",
-"n": 98,
-"brier": 0.1597
+"n": 99,
+"brier": 0.1582
 },
 {
 "key": "Kind: thesis",
@@ -45,8 +45,8 @@
 "key": "Thesis: Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
 "group_type": "Thesis",
 "group": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
-"n": 24,
-"brier": 0.1812
+"n": 25,
+"brier": 0.1743
 },
 {
 "key": "Thesis: In vivo gene editing reaches commercial proof in 2026-27, lifting CRISPR Therapeutics, Intellia, Beam and their suppliers",

@@ -1,5 +1,53 @@
 [
 {
+"key": "2026-12-22-1",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 1,
+"text": "Resolved: the House passed the AI chip export package 331-0 under suspension on 21 Dec, so EV-20261221-CHIP-1 (91.2%) hit, Brier 0.008. The package (Export Controls Modernization Act, combining the AI OVERWATCH, MATCH and Chip Security acts) now goes to the President. Source is press reporting; no House Clerk roll call or congress.gov page was found ([ABC News](https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252), [Clash Report](https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7))."
+},
+{
+"key": "2026-12-22-2",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 2,
+"text": "New forecast: the package becomes law by 3 Jan 2027, raw 55%, calibrated 69% (EV-20261222-CHIP-2). The White House has not said whether it will sign, officials told Semafor parts go too far, and with Congress out until the 119th Congress ends on 3 Jan, an unsigned bill would likely die by pocket veto ([The Next Web](https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump), [Mish Talk](https://mishtalk.com/economics/house-votes-331-0-to-restrict-chip-exports-will-trump-sign-or-veto/)). Signature would keep Nvidia's China data-centre sales near zero, and the MATCH Act part is a risk for ASML."
+},
+{
+"key": "2026-12-22-3",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 3,
+"text": "Scores: overall Brier 0.164 on 109 resolved (was 0.166 on 108). Recalibration unchanged at k 1.00, b 0.60."
+},
+{
+"key": "2026-12-22-4",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 4,
+"text": "The Hays notice that could not be read yesterday is a dividend reinvestment by CFO James Hilton and his wife on 2 Dec: 118 shares at 79.675p, about £94. Not a discretionary purchase, so not logged as one ([Investegate](https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9910323))."
+},
+{
+"key": "2026-12-22-5",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 5,
+"text": "No action cards, no kill criterion hit, conviction unchanged on every thesis, no comments or edits from you on the docs. US core PCE and the third Q3 GDP estimate (23 Dec) are again not forecast, pending the weekly review's open question on macro releases."
+},
+{
+"key": "2026-12-22-6",
+"date": "2026-12-22",
+"kind": "daily",
+"title": "22 December 2026",
+"rank": 6,
+"text": "Today's GitHub snapshot had not reached the repository when this run started at 09:37 Dublin, so career-board, Hiring Lab and FRED series on the dashboard are as of 21 Dec."
+},
+{
 "key": "2026-12-21-1",
 "date": "2026-12-21",
 "kind": "daily",
@@ -206,62 +254,6 @@
 "title": "16 December 2026",
 "rank": 6,
 "text": "No action cards, no macro indicator or regime change (late cycle, 4 on watch), no director purchases found at the non-US watch-list companies, and no comments or edits from you on the Signal Desk docs."
-},
-{
-"key": "2026-12-15-1",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 1,
-"text": "Action card (capex thesis): Oracle's remaining performance obligations fell to $638B from $664B a quarter earlier (consensus about $692B). The CFO cited faster conversion to revenue and the removal of some contracts tied to regulatory changes, value not given. Our 61.1% on $700B or more missed, Brier 0.37. The FY2027 capex guide of $90-95B was kept, so no kill criterion is hit ([Oracle](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/), [SiliconANGLE](https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/))."
-},
-{
-"key": "2026-12-15-2",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 2,
-"text": "Hits: Oracle revenue $22.09B (+38%) against our $21.3B line at 71.8% (Brier 0.08), and cloud infrastructure +146% against our 110% line at 76.7% (Brier 0.05). Free cash flow was -$24.4B in the quarter ([8-K](https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm)). Overall Brier 0.171 on 97 resolved; recalibration refitted to k 1.00, b 0.55."
-},
-{
-"key": "2026-12-15-3",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 3,
-"text": "Build-out delay bet: Oracle says some capacity, including the Abilene campus, was delivered ahead of schedule. That is close to the kill criterion \"hyperscalers report capacity ahead of plan\" but it is one company, so not hit. Conviction 56 to 53; capex thesis 62 to 63."
-},
-{
-"key": "2026-12-15-4",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 4,
-"text": "Margin debt: November debit balances $1,360.7B, down 6.1% on October and up 12.1% on a year earlier (October: +22.4%). The indicator stays normal (watch at 30%) ([FINRA](https://www.finra.org/investors/margin-statistics))."
-},
-{
-"key": "2026-12-15-5",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 5,
-"text": "Insider buying: Atlassian CEO Mike Cannon-Brookes bought 14,500 shares on 11 Dec at about $122.50-128.00, about $1.69M ([Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml))."
-},
-{
-"key": "2026-12-15-6",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 6,
-"text": "Coming up: UK CPI tomorrow (71.8% on 3.6% or more); Micron, Accenture, General Mills, BoE (hold 85.4%, hike 82.4%; these conflict and one will miss) and ECB on 17 Dec; BoJ on 18 Dec (96.4%). No new forecasts today: every watch-list or thesis event in the next 7 days is already registered."
-},
-{
-"key": "2026-12-15-7",
-"date": "2026-12-15",
-"kind": "daily",
-"title": "15 December 2026",
-"rank": 7,
-"text": "No comments or edits from you on the Signal Desk docs."
 },
 {
 "key": "2026-51-1",
