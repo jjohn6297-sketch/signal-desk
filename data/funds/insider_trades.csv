@@ -288,3 +288,6 @@ transaction_date,filed,company,ticker,insider,role,code,shares,price,value_usd,a
 2026-12-21,2026-12-22,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,8484,129.7824,1101073,0001666120-26-000060,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000060/primarydocument.xml
 2026-12-21,2026-12-23,TSMC,TSM,Hsu Kuo-Chin,VP,P,300,359.0,107700,0001046179-26-000882,https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/wk-form4_1798023628.xml
 2026-12-22,2026-12-23,TSMC,TSM,Yuan Lipen,VP,P,1000,62.85,62850,0001046179-26-000883,https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/wk-form4_1798023635.xml
+2026-12-22,2026-12-23,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,6406,127.6463,817702,0001666120-26-000061,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml
+2026-12-22,2026-12-23,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,6194,128.4821,795818,0001666120-26-000061,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml
+2026-12-22,2026-12-23,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,800,129.4846,103587,0001666120-26-000061,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml
