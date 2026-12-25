@@ -1,5 +1,85 @@
 [
 {
+"key": "2026-12-24-1",
+"date": "2026-12-24",
+"kind": "daily",
+"title": "24 December 2026",
+"rank": 1,
+"text": "Kill criterion hit on the long-duration bonds thesis: November core PCE rose 3.4% year on year (October 3.3%), above the 3.3% line ([BEA](https://bea.gov/news/2026/personal-income-and-outlays-november-2026), released 23 Dec). The thesis was already closed on 13 Dec, so no action card; BOND-1 to BOND-3 stay open (10-year 5.02% on 21 Dec, against the BOND-1 line of 5.31%)."
+},
+{
+"key": "2026-12-24-2",
+"date": "2026-12-24",
+"kind": "daily",
+"title": "24 December 2026",
+"rank": 2,
+"text": "Chip export package (EV-20261222-CHIP-2, 69% that it becomes law by 3 Jan): still unsigned. On 22 Dec Trump said \"We'll see\" ([ABC News](https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170)); he told Politico he is undecided ([Washington Sun](https://www.washingtonsun.com/whitehouse/trump-veto-chip-export-controls-modernization-act-china-nvidia-jensen-huang), which puts the signing deadline at 2 Jan). The forecast stands as written."
+},
+{
+"key": "2026-12-24-3",
+"date": "2026-12-24",
+"kind": "daily",
+"title": "24 December 2026",
+"rank": 3,
+"text": "No forecasts due or resolved and none pre-registered. Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
+},
+{
+"key": "2026-12-24-4",
+"date": "2026-12-24",
+"kind": "daily",
+"title": "24 December 2026",
+"rank": 4,
+"text": "Yesterday's run commit never reached GitHub (auto mode blocked the push), and today's push was blocked the same way."
+},
+{
+"key": "2026-12-24-5",
+"date": "2026-12-24",
+"kind": "daily",
+"title": "24 December 2026",
+"rank": 5,
+"text": "Today's GitHub snapshot had not landed when this run started at 09:37 Dublin. No comments or edits from you on the docs."
+},
+{
+"key": "2026-12-23-1",
+"date": "2026-12-23",
+"kind": "daily",
+"title": "23 December 2026",
+"rank": 1,
+"text": "Nothing material today: no forecasts due or resolved, no action cards, no kill criterion hit, conviction unchanged on every thesis, and no comments or edits from you on the docs."
+},
+{
+"key": "2026-12-23-2",
+"date": "2026-12-23",
+"kind": "daily",
+"title": "23 December 2026",
+"rank": 2,
+"text": "Chip export package (EV-20261222-CHIP-2, 69% that it becomes law by 3 Jan): no signature or veto yet. The last report found says the White House had not signalled either way ([Newsquawk, 21 Dec, citing Semafor](https://www.newsquawk.com/headlines/the-white-house-has-yet-to-signal-whether-president-donald-trump-will-sign-or-veto-legislation-cracking-down-on-exports-of-ai-chips-should-the-house-pass-it-on-monday-afternoon))."
+},
+{
+"key": "2026-12-23-3",
+"date": "2026-12-23",
+"kind": "daily",
+"title": "23 December 2026",
+"rank": 3,
+"text": "No new forecasts: the next seven days hold no results or decisions for the watch list or theses beyond the chip bill. Scores unchanged: Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
+},
+{
+"key": "2026-12-23-4",
+"date": "2026-12-23",
+"kind": "daily",
+"title": "23 December 2026",
+"rank": 4,
+"text": "The dashboard now carries the 22 Dec GitHub snapshot. Macro indicator states are unchanged (10-year yield 4.98% and curve 0.16 points still on watch)."
+},
+{
+"key": "2026-12-23-5",
+"date": "2026-12-23",
+"kind": "daily",
+"title": "23 December 2026",
+"rank": 5,
+"text": "This run's commit could not be pushed to GitHub: auto mode blocked the push."
+},
+{
 "key": "2026-12-22-1",
 "date": "2026-12-22",
 "kind": "daily",
@@ -174,86 +254,6 @@
 "title": "18 December 2026",
 "rank": 8,
 "text": "Atlassian CEO Mike Cannon-Brookes bought another 13,400 shares on 15 Dec at about $122-125, about $1.66M, his third purchase in two weeks ([Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml)). No new forecasts: no watch-list or thesis event found for 19-25 Dec. No comments or edits from you on the docs. Today's GitHub snapshot had not reached the repository by 09:41 Dublin."
-},
-{
-"key": "2026-12-17-1",
-"date": "2026-12-17",
-"kind": "daily",
-"title": "17 December 2026",
-"rank": 1,
-"text": "Nothing material since yesterday: no forecasts resolved (today's events report after this run), no action cards, no kill criteria hit or close, no macro indicator or regime change, no comments or edits from you on the Signal Desk docs. Overall Brier 0.170 on 98 resolved."
-},
-{
-"key": "2026-12-17-2",
-"date": "2026-12-17",
-"kind": "daily",
-"title": "17 December 2026",
-"rank": 2,
-"text": "Today, all pre-registered: General Mills and Accenture before the US open; Bank of England at 12:00 (hold 85.4% and hike 82.4%; one will miss); ECB (hike 70%); Micron after the US close ([Micron date](https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026)). BoJ tomorrow (hike 96.4%). These resolve in tomorrow's run."
-},
-{
-"key": "2026-12-17-3",
-"date": "2026-12-17",
-"kind": "daily",
-"title": "17 December 2026",
-"rank": 3,
-"text": "No new forecasts: no other watch-list or thesis event found for 18-24 Dec."
-},
-{
-"key": "2026-12-17-4",
-"date": "2026-12-17",
-"kind": "daily",
-"title": "17 December 2026",
-"rank": 4,
-"text": "Today's GitHub snapshot (due 06:17 UTC) had not reached the repository by 09:40 Dublin; yesterday's ran at 02:21 and 17:15 UTC."
-},
-{
-"key": "2026-12-16-1",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 1,
-"text": "Hit: UK CPI was 3.6% in November, unchanged from October and below the 3.7% consensus; core 2.8% (consensus 2.9%). Our 71.8% on 3.6% or more resolved yes, Brier 0.08. Figures from ForexFundamentals citing the ONS; the ONS bulletin itself was not readable in this run ([ForexFundamentals](https://forexfundamentals.com/economic-calendar/uk-cpi/2026-12-16), [ONS release](https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries))."
-},
-{
-"key": "2026-12-16-2",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 2,
-"text": "Bank of England tomorrow: the softer CPI print weakens the case for a hike, which our BOE-2 (hike, 82.4%) assumes; BOE-1 (hold, 85.4%) stays as written. One of the two will miss. Added as evidence for the UK large caps thesis; conviction unchanged at 57, no kill criterion close."
-},
-{
-"key": "2026-12-16-3",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 3,
-"text": "Overall Brier 0.170 on 98 resolved; recalibration refitted to k 1.05, b 0.55."
-},
-{
-"key": "2026-12-16-4",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 4,
-"text": "Insider buying: Atlassian CEO Mike Cannon-Brookes bought another 13,400 shares on 14 Dec at about $123.6-127.5, about $1.69M, his second purchase in a week ([Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml)). GE Vernova director Stephen Angel bought 1,500 shares on 11 Dec at about $691-696, about $1.04M (grid thesis) ([Form 4](https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/wk-form4_1797371438.xml))."
-},
-{
-"key": "2026-12-16-5",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 5,
-"text": "Coming up, all pre-registered: Micron, Accenture, General Mills, BoE and ECB on 17 Dec; BoJ on 18 Dec (96.4%). No new forecasts: no other watch-list or thesis event found for 17-23 Dec (Conagra reports on 6 Jan, [Finviz](https://finviz.com/news/430158/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027))."
-},
-{
-"key": "2026-12-16-6",
-"date": "2026-12-16",
-"kind": "daily",
-"title": "16 December 2026",
-"rank": 6,
-"text": "No action cards, no macro indicator or regime change (late cycle, 4 on watch), no director purchases found at the non-US watch-list companies, and no comments or edits from you on the Signal Desk docs."
 },
 {
 "key": "2026-51-1",

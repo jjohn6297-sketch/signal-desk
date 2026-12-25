@@ -1,13 +1,13 @@
 [
 {
-"key": "intercom|8350909",
-"company": "Intercom",
-"title": "Senior Product Manager (Growth)",
+"key": "gitlab|8987314002",
+"company": "GitLab",
+"title": "Principal Product Manager, AI Software Factory",
 "level": "senior",
-"location": "Dublin, Ireland",
-"ai_related": false,
-"updated": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/8350909"
+"location": "Remote Ireland; Remote, United Kingdom",
+"ai_related": true,
+"updated": "2026-12-22",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002"
 },
 {
 "key": "intercom|7377200",
@@ -46,18 +46,8 @@
 "level": "leadership",
 "location": "Cork, Ireland; Dublin, Ireland; Ireland",
 "ai_related": false,
-"updated": "2026-12-18",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
-},
-{
-"key": "mongodb|7113803",
-"company": "MongoDB",
-"title": "Senior Product Manager",
-"level": "senior",
-"location": "Dublin; Ireland",
-"ai_related": false,
-"updated": "2026-12-08",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
 },
 {
 "key": "mongodb|8233734",
@@ -66,8 +56,18 @@
 "level": "senior",
 "location": "Dublin, Ireland",
 "ai_related": false,
-"updated": "2026-12-08",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
+},
+{
+"key": "mongodb|7113803",
+"company": "MongoDB",
+"title": "Senior Product Manager",
+"level": "senior",
+"location": "Dublin; Ireland",
+"ai_related": false,
+"updated": "2026-12-22",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
 },
 {
 "key": "mongodb|8328176",
@@ -76,7 +76,7 @@
 "level": "senior",
 "location": "Dublin",
 "ai_related": true,
-"updated": "2026-12-08",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8328176"
 },
 {
@@ -86,7 +86,7 @@
 "level": "senior",
 "location": "Dublin, Ireland",
 "ai_related": true,
-"updated": "2026-12-08",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8355989"
 },
 {
@@ -96,7 +96,7 @@
 "level": "senior",
 "location": "Cork, Ireland; Dublin, Ireland",
 "ai_related": false,
-"updated": "2026-12-08",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8127995"
 },
 {
@@ -106,18 +106,8 @@
 "level": "senior",
 "location": "Dublin, Ireland",
 "ai_related": false,
-"updated": "2026-12-08",
+"updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8177034"
-},
-{
-"key": "mongodb|8177496",
-"company": "MongoDB",
-"title": "Staff Product Manager, Atlas Clusters",
-"level": "senior",
-"location": "Dublin, Ireland",
-"ai_related": false,
-"updated": "2026-12-08",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8177496"
 },
 {
 "key": "stripe|8041655",
