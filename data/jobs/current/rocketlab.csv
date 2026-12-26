@@ -16,9 +16,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8227130003,Avionics Test Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8227130003,software_engineering,junior,us,False
 8227131003,Avionics Test Engineer II,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8227131003,software_engineering,mid_or_unknown,us,False
 8007196003,Build Engineer II ,,"Stennis Space Center, MS",2026-12-18T15:37:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007196003,software_engineering,mid_or_unknown,other,False
-8202971003,Business Development Director - Civil & Commercial,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202971003,sales,leadership,us,False
-8202969003,Business Development Director - Civil & Commercial,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202969003,sales,leadership,us,False
 8202975003,Business Development Director - Civil & Commercial,,"Tucson, AZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202975003,sales,leadership,other,False
+8202969003,Business Development Director - Civil & Commercial,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202969003,sales,leadership,us,False
+8202971003,Business Development Director - Civil & Commercial,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202971003,sales,leadership,us,False
 8202973003,Business Development Director - Civil & Commercial,,"Chantilly, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202973003,sales,leadership,us,False
 8196889003,Business Development Engineer I,,"Littleton, CO",2026-12-18T15:40:08-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8196889003,software_engineering,junior,us,False
 8196882003,Business Development Engineer II,,"Littleton, CO",2026-12-18T15:40:08-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8196882003,software_engineering,mid_or_unknown,us,False
@@ -37,8 +37,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7565921003, Composite Technician - all levels,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7565921003,other,mid_or_unknown,other,False
 7871921003,"Composite Technician, all levels - Evening Shift ",,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7871921003,other,mid_or_unknown,other,False
 8238233003,Composite Technician I-Senior,,"Albuquerque, NM",2026-12-23T15:54:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238233003,other,senior,other,False
-7807580003,Construction Project Director,,"Albuquerque, NM",2026-12-18T15:28:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7807580003,other,leadership,other,False
 8010774003,Construction Project Director,,"Middle River, MD",2026-12-18T15:28:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010774003,other,leadership,other,False
+7807580003,Construction Project Director,,"Albuquerque, NM",2026-12-18T15:28:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7807580003,other,leadership,other,False
 8079650003,Contractor Program Security Officer,,"Long Beach, CA",2026-12-18T15:40:38-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8079650003,other,mid_or_unknown,us,False
 8015237003,Development Engineer - Neutron,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8015237003,software_engineering,mid_or_unknown,other,False
 8241863003,Development Engineer- Neutron Thermal Protection Systems,,"Auckland, NZ",2026-12-22T14:06:49-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241863003,software_engineering,mid_or_unknown,other,False
@@ -51,13 +51,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8013389003,Electrical Engineer II,,"Pasadena, CA",2026-12-23T11:31:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8013389003,software_engineering,mid_or_unknown,us,False
 8230046003,Electrical Engineer II,,"Pasadena, CA",2026-12-23T11:32:14-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8230046003,software_engineering,mid_or_unknown,us,False
 8055730003,Electrical Engineer II ,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8055730003,software_engineering,mid_or_unknown,us,False
-8240224003,Electrical Engineer II - Responsible Engineer,,"Phoenix, AZ",2026-12-22T14:43:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240224003,software_engineering,mid_or_unknown,other,False
 8240254003,Electrical Engineer II - Responsible Engineer,,"Long Beach, CA",2026-12-22T13:17:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240254003,software_engineering,mid_or_unknown,us,False
-8240921003,Electrical Engineer II - Sustaining Engineer,,"Long Beach, CA",2026-12-22T13:22:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240921003,software_engineering,mid_or_unknown,us,False
+8240224003,Electrical Engineer II - Responsible Engineer,,"Phoenix, AZ",2026-12-22T14:43:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240224003,software_engineering,mid_or_unknown,other,False
 8240226003,Electrical Engineer II - Sustaining Engineer,,"Phoenix, AZ",2026-12-22T14:44:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240226003,software_engineering,mid_or_unknown,other,False
+8240921003,Electrical Engineer II - Sustaining Engineer,,"Long Beach, CA",2026-12-22T13:22:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240921003,software_engineering,mid_or_unknown,us,False
+7990043003,Electrical Engineering Intern Summer 2027,,"Toronto, CAN",2026-12-18T15:34:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990043003,software_engineering,intern,other,False
 7998598003,Electrical Engineering Intern Summer 2027,,"Pasadena, CA",2026-12-18T15:36:23-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7998598003,software_engineering,intern,us,False
 7990683003,Electrical Engineering Intern Summer 2027,,"Long Beach, CA",2026-12-18T15:34:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990683003,software_engineering,intern,us,False
-7990043003,Electrical Engineering Intern Summer 2027,,"Toronto, CAN",2026-12-18T15:34:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990043003,software_engineering,intern,other,False
 8241734003,Electrical Technician III,,"Stennis Space Center, MS",2026-12-22T12:13:09-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241734003,other,mid_or_unknown,other,False
 8209718003,Electric Propulsion Engineer II ,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209718003,software_engineering,mid_or_unknown,us,False
 8225237003,Electric Propulsion Systems Engineer,,"Auckland, NZ",2026-12-18T15:43:46-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8225237003,software_engineering,mid_or_unknown,other,False
@@ -66,11 +66,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8059313003,Finance Manager - Manufacturing & Supply Chain,,"Long Beach, CA",2026-12-18T15:40:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8059313003,other,senior,us,False
 8007380003,Flight Analysis Engineer I/II,,"Littleton, CO",2026-12-18T15:37:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007380003,software_engineering,mid_or_unknown,us,False
 8234904003,Flight Analysis Software Engineer,,"Auckland, NZ",2026-12-18T15:44:37-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234904003,software_engineering,mid_or_unknown,other,False
-8241068003,Flight Dynamics Engineer II,,"Long Beach, CA",2026-12-21T19:23:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241068003,software_engineering,mid_or_unknown,us,False
 8241074003,Flight Dynamics Engineer II,,"Littleton, CO",2026-12-21T19:28:44-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241074003,software_engineering,mid_or_unknown,us,False
+8241068003,Flight Dynamics Engineer II,,"Long Beach, CA",2026-12-21T19:23:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241068003,software_engineering,mid_or_unknown,us,False
 7785980003,Flight Software Engineer I,,"Littleton, CO",2026-12-21T17:16:55-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7785980003,software_engineering,junior,us,False
-8203914003,Flight Software Engineer II,,"Long Beach, CA",2026-12-18T15:31:21-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8203914003,software_engineering,mid_or_unknown,us,False
 8230345003,Flight Software Engineer II,,"Littleton, CO",2026-12-18T15:43:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8230345003,software_engineering,mid_or_unknown,us,False
+8203914003,Flight Software Engineer II,,"Long Beach, CA",2026-12-18T15:31:21-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8203914003,software_engineering,mid_or_unknown,us,False
 8232634003,Flight Software Intern Summer 2027,,"Long Beach, CA",2026-12-22T13:51:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8232634003,software_engineering,intern,us,False
 7990365003,Fluid Component Intern Summer 2027,,"Long Beach, CA",2026-12-18T15:34:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990365003,other,intern,us,False
 8238882003,Global Supply Manager II,,"Phoenix, AZ",2026-12-21T13:00:05-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238882003,other,senior,other,False
@@ -95,8 +95,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8237498003,HITL Engineer II: Development and Test,,"Long Beach, CA",2026-12-18T15:37:37-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8237498003,software_engineering,mid_or_unknown,us,False
 8208803003,Incoming Quality Control,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8208803003,other,mid_or_unknown,other,False
 7989063003,Indirect Procurement Intern Summer 2027,,"Long Beach, CA",2026-12-18T15:33:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989063003,other,intern,us,False
-7482231003,Integrated Operations Engineer,,"Auckland, NZ",2026-12-18T15:23:43-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7482231003,software_engineering,mid_or_unknown,other,False
 7598613003,Integrated Operations Engineer,,"Auckland, NZ",2026-12-18T15:24:47-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7598613003,software_engineering,mid_or_unknown,other,False
+7482231003,Integrated Operations Engineer,,"Auckland, NZ",2026-12-18T15:23:43-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7482231003,software_engineering,mid_or_unknown,other,False
 8015847003,Integration & Test Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8015847003,software_engineering,junior,us,False
 8034770003, Integration & Test Engineer II,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8034770003,software_engineering,mid_or_unknown,us,False
 8199234003,Integration & Test Engineer II,,"Pasadena, CA",2026-12-18T15:41:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8199234003,software_engineering,mid_or_unknown,us,False
@@ -120,8 +120,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8079937003,Lead Manufacturing Engineer - Avionics & Test,,"Long Beach, CA",2026-12-18T15:21:25-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8079937003,software_engineering,senior,us,False
 8041751003,"Lead, Planning & Fulfillment",,"Long Beach, CA",2026-12-18T15:29:06-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8041751003,other,senior,us,False
 7989226003,"Lead, Propulsion Test Engineer",,"Stennis Space Center, MS",2026-12-18T15:33:43-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989226003,software_engineering,senior,other,False
-8221800003,Lead Systems Engineer,,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8221800003,software_engineering,senior,other,False
 8242071003,Lead Systems Engineer,,"Tucson, AZ",2026-12-22T17:45:47-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8242071003,software_engineering,senior,other,False
+8221800003,Lead Systems Engineer,,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8221800003,software_engineering,senior,other,False
 8165847003,"Lead, Test & Launch Operations Engineer - Launch Pad",,"Wallops Island, VA",2026-12-18T15:40:30-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8165847003,software_engineering,senior,us,False
 8165879003,"Lead, Test & Launch Operations Engineer - Vehicle",,"Wallops Island, VA",2026-12-18T15:40:48-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8165879003,software_engineering,senior,us,False
 8165852003,"Lead, Test & Launch Operations Engineer – Avionics ",,"Wallops Island, VA",2026-12-18T15:40:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8165852003,software_engineering,senior,us,False
@@ -131,24 +131,24 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8036113003,"Manager, Inventory and Logistics",,"Long Beach, CA",2026-12-18T15:39:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8036113003,other,senior,us,False
 7982071003,"Manager, Inventory and Logistics",,"Middle River, MD",2026-12-18T15:30:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7982071003,other,senior,other,False
 8080173003,"Manager, Mechanical Engineering",,"Pasadena, CA",2026-12-18T15:27:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8080173003,software_engineering,senior,us,False
-8233223003,"Manager, State and Local Government Operations",,"Littleton, CO",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233223003,other,senior,us,False
-8233225003,"Manager, State and Local Government Operations",,"Wallops Island, VA",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233225003,other,senior,us,False
 8233222003,"Manager, State and Local Government Operations",,"Middle River, MD",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233222003,other,senior,other,False
-8233224003,"Manager, State and Local Government Operations",,"Albuquerque, NM",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233224003,other,senior,other,False
 8231868003,"Manager, State and Local Government Operations",,"Washington, DC",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8231868003,other,senior,us,False
+8233223003,"Manager, State and Local Government Operations",,"Littleton, CO",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233223003,other,senior,us,False
+8233224003,"Manager, State and Local Government Operations",,"Albuquerque, NM",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233224003,other,senior,other,False
+8233225003,"Manager, State and Local Government Operations",,"Wallops Island, VA",2026-12-18T15:43:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8233225003,other,senior,us,False
 7695636003,Manager- Test & Launch Operations,,"Auckland, NZ",2026-12-18T15:26:01-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7695636003,other,senior,other,False
 7825132003,Manufacturing Engineer,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7825132003,software_engineering,mid_or_unknown,other,False
 7524182003,Manufacturing Engineer I,,"Middle River, MD",2026-12-18T15:24:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7524182003,software_engineering,junior,other,False
-8016996003,Manufacturing Engineer II,,"Middle River, MD",2026-12-18T15:24:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8016996003,software_engineering,mid_or_unknown,other,False
 7829597003,Manufacturing Engineer II,,"Wallops Island, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7829597003,software_engineering,mid_or_unknown,us,False
+8016996003,Manufacturing Engineer II,,"Middle River, MD",2026-12-18T15:24:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8016996003,software_engineering,mid_or_unknown,other,False
 8198334003,Manufacturing Engineer II - Propulsion,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8198334003,software_engineering,mid_or_unknown,us,False
 8229068003,Manufacturing Engineer II – Tooling,,"Pasadena, CA",2026-12-18T15:44:05-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8229068003,software_engineering,mid_or_unknown,us,False
 8020080003,Manufacturing Engineer II - TPA,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8020080003,software_engineering,mid_or_unknown,us,False
 7987020003,Manufacturing Engineering Intern Spring 2027,,"Middle River, MD",2026-12-18T15:32:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7987020003,software_engineering,intern,other,False
 7984943003,Manufacturing Engineering Intern Spring 2027,,"Long Beach, CA",2026-12-23T13:32:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984943003,software_engineering,intern,us,False
+7988835003,Manufacturing Engineering Intern Summer 2027,,"Middle River, MD",2026-12-18T15:33:30-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7988835003,software_engineering,intern,other,False
 7984564003,Manufacturing Engineering Intern Summer 2027,,"Long Beach, CA",2026-12-18T15:30:35-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984564003,software_engineering,intern,us,False
 7996623003,Manufacturing Engineering Intern Summer 2027,,"Wallops Island, VA",2026-12-18T15:33:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7996623003,software_engineering,intern,us,False
-7988835003,Manufacturing Engineering Intern Summer 2027,,"Middle River, MD",2026-12-18T15:33:30-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7988835003,software_engineering,intern,other,False
 8198332003,Manufacturing Engineer I - Propulsion,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8198332003,software_engineering,mid_or_unknown,us,False
 7825201003,Manufacturing Engineer - Nightshift,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7825201003,software_engineering,mid_or_unknown,other,False
 8202956003,Master CNC Machinist,,"Pasadena, CA",2026-12-18T15:41:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202956003,other,mid_or_unknown,us,False
@@ -158,14 +158,14 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8218948003,Mechanical Design Engineer,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8218948003,software_engineering,mid_or_unknown,other,False
 8037710003,Mechanical Development & Test Engineer II,,"Long Beach, CA",2026-12-18T15:39:46-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8037710003,software_engineering,mid_or_unknown,us,False
 7836127003,Mechanical Engineer I,,"Long Beach, CA",2026-12-23T13:14:12-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7836127003,software_engineering,junior,us,False
+7996051003,Mechanical Engineer II,,"Long Beach, CA",2026-12-23T13:14:14-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7996051003,software_engineering,mid_or_unknown,us,False
 7932677003,Mechanical Engineer II,,"Pasadena, CA",2026-12-16T16:34:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7932677003,software_engineering,mid_or_unknown,us,False
 8007217003,Mechanical Engineer II,,"Silver Spring, MD",2026-12-18T15:26:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007217003,software_engineering,mid_or_unknown,other,False
-7996051003,Mechanical Engineer II,,"Long Beach, CA",2026-12-23T13:14:14-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7996051003,software_engineering,mid_or_unknown,us,False
 7989904003,Mechanical Engineering Intern Summer 2027,,"Silver Spring, MD",2026-12-18T15:34:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989904003,software_engineering,intern,other,False
 7635801003,Mechanical Technician - all levels,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7635801003,other,mid_or_unknown,other,False
 8004612003,Mission Manager,,"Long Beach, CA",2026-12-18T15:37:15-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8004612003,other,senior,us,False
-8240744003,Mission Manager- TS/SCI Clearance,,"Long Beach, CA",2026-12-21T12:28:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240744003,other,senior,us,False
 8240745003,Mission Manager- TS/SCI Clearance,,"Littleton, CO",2026-12-21T12:28:55-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240745003,other,senior,us,False
+8240744003,Mission Manager- TS/SCI Clearance,,"Long Beach, CA",2026-12-21T12:28:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240744003,other,senior,us,False
 5557802003,Neutron Composite Technician ,,"Warkworth, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/5557802003,other,mid_or_unknown,other,False
 8234782003,Office Administrator,,"Tucson, AZ",2026-12-18T15:44:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234782003,other,mid_or_unknown,other,False
 8227213003,Orbital Tube Welder (All Levels),,"Middle River, MD",2026-12-22T11:48:20-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8227213003,other,mid_or_unknown,other,False
@@ -175,8 +175,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8208935003,"Precision Finishing Technician III, Deburr - B Shift ",,"Long Beach, CA",2026-12-18T15:42:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8208935003,other,mid_or_unknown,us,False
 7997781003,Principal Algorithm Engineer (EO/IR Image Analysis),,"Chantilly, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997781003,software_engineering,senior,us,False
 8024986003,Principal Algorithm Engineer (EO/IR Image Analysis),,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8024986003,software_engineering,senior,other,False
-7997785003,Principal Algorithm Engineer (EO/IR Image Analysis),,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997785003,software_engineering,senior,us,False
 7997776003,Principal Algorithm Engineer (EO/IR Image Analysis),,"Tucson, AZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997776003,software_engineering,senior,other,False
+7997785003,Principal Algorithm Engineer (EO/IR Image Analysis),,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997785003,software_engineering,senior,us,False
 7983107003,Principal Avionics Engineer - Neutron,,"Auckland, NZ",2026-12-18T15:30:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7983107003,software_engineering,senior,other,False
 8017071003,Principal Combustion Devices Engineer,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8017071003,software_engineering,senior,us,False
 8221828003,Principal Contracts Manager,,"Albuquerque, NM",2026-12-18T15:43:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8221828003,legal,senior,other,False
@@ -191,8 +191,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7679660003,Principal Program Manager,,"Tucson, AZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7679660003,other,senior,other,False
 8055395003,Principal Program Manager (TS/SCI),,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8055395003,other,senior,us,False
 6765253003,"Principal Propulsion Engineer, Engine Systems",,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/6765253003,software_engineering,senior,us,False
-8202734003,Principal Software Security Engineer,,"Long Beach, CA",2026-12-18T15:41:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202734003,software_engineering,senior,us,False
 8213446003,Principal Software Security Engineer,,"Littleton, CO",2026-12-18T15:41:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8213446003,software_engineering,senior,us,False
+8202734003,Principal Software Security Engineer,,"Long Beach, CA",2026-12-18T15:41:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202734003,software_engineering,senior,us,False
 8107846003,Principal Spacecraft GNC Engineer - Secret Clearance ,,"Long Beach, CA",2026-12-18T15:27:49-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8107846003,software_engineering,senior,us,False
 8200964003,Principal Systems Certification Engineer,,"Auckland, NZ",2026-12-22T14:44:49-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8200964003,software_engineering,senior,other,False
 8241839003,Principal Systems Engineer,,"Tucson, AZ",2026-12-22T17:42:30-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241839003,software_engineering,senior,other,False
@@ -242,10 +242,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8217182003,RF Trainee,,"Long Beach, CA",2026-12-18T15:43:02-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8217182003,other,mid_or_unknown,us,False
 8025012003,Scientist (EO/IR Image Analysis),,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8025012003,other,mid_or_unknown,other,False
 8221830003,Senior Additive Manufacturing Engineer ,,"Long Beach, CA",2026-12-18T15:43:35-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8221830003,software_engineering,senior,us,False
-8024984003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8024984003,software_engineering,senior,other,False
 7997756003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997756003,software_engineering,senior,us,False
-7997698003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Tucson, AZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997698003,software_engineering,senior,other,False
 7997743003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Chantilly, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997743003,software_engineering,senior,us,False
+8024984003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8024984003,software_engineering,senior,other,False
+7997698003,Senior Algorithm Engineer II (EO/IR Image Analysis),,"Tucson, AZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997698003,software_engineering,senior,other,False
 8232178003,"Senior Assembly, Integration and Test Technician - Optomechanical",,"Pasadena, CA",2026-12-18T15:44:27-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8232178003,other,senior,us,False
 8232220003,Senior Assembly Integration & Test Technician - Mechanisms,,"Pasadena, CA",2026-12-18T15:44:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8232220003,other,senior,us,False
 8232055003,Senior Avionics Assembly Integration & Test Technician,,"Pasadena, CA",2026-12-18T15:43:54-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8232055003,other,senior,us,False
@@ -267,16 +267,16 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8107679003,Senior Cybersecurity Engineer I -Secret Clearance,,"Long Beach, CA",2026-12-18T15:29:23-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8107679003,software_engineering,senior,us,False
 8015234003,Senior Development Engineer - Neutron,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8015234003,software_engineering,senior,other,False
 7978938003,Senior Development Engineer (Propulsion) - Electron,,"Auckland, NZ",2026-12-18T15:30:12-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7978938003,software_engineering,senior,other,False
-8205573003,Senior DevOps Engineer I,,"Littleton, CO",2026-12-18T15:39:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8205573003,software_engineering,junior,us,False
 8087772003,Senior DevOps Engineer I,,"Long Beach, CA",2026-12-18T15:39:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8087772003,software_engineering,junior,us,False
-8006991003,"Senior Director, Business Development - Civil & Commercial",,"Long Beach, CA",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8006991003,sales,leadership,us,False
-8009584003,"Senior Director, Business Development - Civil & Commercial",,"Chantilly, VA",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8009584003,sales,leadership,us,False
-8009590003,"Senior Director, Business Development - Civil & Commercial",,"Tucson, AZ",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8009590003,sales,leadership,other,False
+8205573003,Senior DevOps Engineer I,,"Littleton, CO",2026-12-18T15:39:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8205573003,software_engineering,junior,us,False
 8009530003,"Senior Director, Business Development - Civil & Commercial",,"Littleton, CO",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8009530003,sales,leadership,us,False
+8006991003,"Senior Director, Business Development - Civil & Commercial",,"Long Beach, CA",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8006991003,sales,leadership,us,False
+8009590003,"Senior Director, Business Development - Civil & Commercial",,"Tucson, AZ",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8009590003,sales,leadership,other,False
+8009584003,"Senior Director, Business Development - Civil & Commercial",,"Chantilly, VA",2026-12-18T15:37:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8009584003,sales,leadership,us,False
 7989650003,Senior Dynamics Engineer,,"Auckland, NZ",2026-12-18T15:33:58-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989650003,software_engineering,senior,other,False
 8238742003,Senior Electrical Engineer I,,"Long Beach, CA",2026-12-21T17:59:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238742003,software_engineering,junior,us,False
-8045329003,Senior Electrical Engineer II,,"Tucson, AZ",2026-12-18T15:40:03-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8045329003,software_engineering,senior,other,False
 7832703003,Senior Electrical Engineer II,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7832703003,software_engineering,senior,us,False
+8045329003,Senior Electrical Engineer II,,"Tucson, AZ",2026-12-18T15:40:03-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8045329003,software_engineering,senior,other,False
 8238743003,Senior Electrical Engineer II,,"Long Beach, CA",2026-12-18T12:18:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238743003,software_engineering,senior,us,False
 8240244003,Senior Electrical Engineer II - Responsible Engineer,,"Long Beach, CA",2026-12-22T13:12:06-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240244003,software_engineering,senior,us,False
 8056521003,Senior Electrical Engineer II - Secret Clearance,,"Long Beach, CA",2026-12-18T15:27:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056521003,software_engineering,senior,us,False
@@ -296,22 +296,22 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8241077003,Senior Flight Dynamics Engineer I,,"Littleton, CO",2026-12-21T19:29:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241077003,software_engineering,junior,us,False
 8241082003,Senior Flight Dynamics Engineer I ,,"Long Beach, CA",2026-12-21T19:34:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241082003,software_engineering,senior,us,False
 8241080003,Senior Flight Dynamics Engineer II ,,"Long Beach, CA",2026-12-21T19:33:39-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241080003,software_engineering,senior,us,False
-7657119003,Senior Flight Software Engineer,,"Auckland, NZ",2026-12-21T21:16:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7657119003,software_engineering,senior,other,False
 7763296003,Senior Flight Software Engineer,,"Auckland, NZ",2026-12-18T15:27:06-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7763296003,software_engineering,senior,other,False
+7657119003,Senior Flight Software Engineer,,"Auckland, NZ",2026-12-21T21:16:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7657119003,software_engineering,senior,other,False
 8109167003,Senior Flight Software Engineer I,,"Long Beach, CA",2026-12-18T15:28:48-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8109167003,software_engineering,junior,us,False
 8223598003,Senior Flight Software Engineer I,,"Littleton, CO",2026-12-18T15:43:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8223598003,software_engineering,junior,us,False
 8109216003,Senior Flight Software Engineer II,,"Long Beach, CA",2026-12-18T15:28:48-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8109216003,software_engineering,senior,us,False
 8107716003,Senior Flight Software Engineer II - Secret Clearance,,"Long Beach, CA",2026-12-18T15:25:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8107716003,software_engineering,senior,us,False
 8107730003,Senior Flight Software Engineer I - Secret Clearance,,"Long Beach, CA",2026-12-18T15:25:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8107730003,software_engineering,senior,us,False
 8234620003,Senior FPGA Engineer I,,"Long Beach, CA",2026-12-18T15:44:35-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234620003,software_engineering,junior,us,False
-8223695003,Senior FPGA Engineer II,,"Long Beach, CA",2026-12-18T15:29:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8223695003,software_engineering,senior,us,False
-7987237003,Senior FPGA Engineer II,,"Tucson, AZ",2026-12-18T15:24:27-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7987237003,software_engineering,senior,other,False
 8041747003,Senior FPGA Engineer II,,"Chantilly, VA",2026-12-18T16:17:19-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8041747003,software_engineering,senior,us,False
+7987237003,Senior FPGA Engineer II,,"Tucson, AZ",2026-12-18T15:24:27-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7987237003,software_engineering,senior,other,False
+8223695003,Senior FPGA Engineer II,,"Long Beach, CA",2026-12-18T15:29:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8223695003,software_engineering,senior,us,False
+8239287003,Senior Global Supply Manager I,,"Phoenix, AZ",2026-12-21T13:58:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239287003,other,junior,other,False
 8201164003,Senior Global Supply Manager I,,"Pasadena, CA",2026-12-18T15:41:47-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201164003,other,junior,us,False
 8217284003,Senior Global Supply Manager I,,"Long Beach, CA",2026-12-18T15:42:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8217284003,other,junior,us,False
-8239287003,Senior Global Supply Manager I,,"Phoenix, AZ",2026-12-21T13:58:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239287003,other,junior,other,False
-8239240003,Senior Global Supply Manager I,,"Phoenix, AZ",2026-12-21T13:54:52-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239240003,other,junior,other,False
 8217092003,Senior Global Supply Manager I,,"Long Beach, CA",2026-12-18T15:43:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8217092003,other,junior,us,False
+8239240003,Senior Global Supply Manager I,,"Phoenix, AZ",2026-12-21T13:54:52-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239240003,other,junior,other,False
 8223918003,Senior Global Supply Manager II,,"Long Beach, CA",2026-12-18T15:43:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8223918003,other,senior,us,False
 8217215003,Senior Global Supply Manager II,,"Long Beach, CA",2026-12-18T15:42:56-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8217215003,other,senior,us,False
 7984906003,Senior Global Supply Manager II,,"Pasadena, CA",2026-12-18T15:31:12-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984906003,other,senior,us,False
@@ -319,8 +319,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7783209003,Senior GNC Engineer II- Mission Formulation,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7783209003,software_engineering,senior,us,False
 7783208003,Senior GNC Engineer II- Mission Formulation,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7783208003,software_engineering,senior,us,False
 7919465003,Senior Graphic Designer,,"Long Beach, CA",2026-12-21T18:20:53-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7919465003,other,senior,us,False
-8241021003,Senior Ground Software Engineer I,,"Long Beach, CA",2026-12-21T17:56:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241021003,software_engineering,junior,us,False
 8239247003,Senior Ground Software Engineer I,,"Littleton, CO",2026-12-21T16:40:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239247003,software_engineering,junior,us,False
+8241021003,Senior Ground Software Engineer I,,"Long Beach, CA",2026-12-21T17:56:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241021003,software_engineering,junior,us,False
 8241008003,Senior Ground Software Engineer II,,"Long Beach, CA",2026-12-21T17:56:30-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241008003,software_engineering,senior,us,False
 8239173003,Senior Ground Software Engineer II,,"Littleton, CO",2026-12-21T16:40:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239173003,software_engineering,senior,us,False
 8225807003,Senior Ground Systems Engineer – Fluids,,"Wallops Island, VA",2026-12-18T15:26:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8225807003,software_engineering,senior,us,False
@@ -337,8 +337,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8034766003,Senior Integration & Test Engineer I,,"Long Beach, CA",2026-12-18T15:28:19-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8034766003,software_engineering,junior,us,False
 8034767003, Senior Integration & Test Engineer II,,"Long Beach, CA",2026-12-18T15:28:19-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8034767003,software_engineering,senior,us,False
 8216590003,Senior Integration & Test Engineer II ,,"Tucson, AZ",2026-12-21T14:45:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8216590003,software_engineering,senior,other,False
-8197875003,Senior Inventory Coordinator I,,"Toronto, CAN",2026-12-18T15:41:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8197875003,other,junior,other,False
 8217178003,Senior Inventory Coordinator I,,"Long Beach, CA",2026-12-18T15:42:45-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8217178003,other,junior,us,False
+8197875003,Senior Inventory Coordinator I,,"Toronto, CAN",2026-12-18T15:41:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8197875003,other,junior,other,False
 8202954003,Senior IQC Inspector,,"Pasadena, CA",2026-12-18T15:41:58-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202954003,other,senior,us,False
 8241018003,Senior IT Network Engineer I,,"Long Beach, CA",2026-12-21T18:45:38-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241018003,software_engineering,junior,us,False
 8108143003,Senior IT Network Engineer II,,"Long Beach, CA",2026-12-18T15:26:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8108143003,software_engineering,senior,us,False
@@ -346,8 +346,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8003909003,Senior IT Support Analyst I,,"Stennis Space Center, MS",2026-12-18T15:37:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8003909003,other,junior,other,False
 8216726003,Senior IT Systems Engineer I,,"Long Beach, CA",2026-12-18T15:42:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8216726003,software_engineering,junior,us,False
 8234538003,"Senior Manager, Facilities",,"Long Beach, CA",2026-12-21T12:09:29-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234538003,other,senior,us,False
-7829601003,Senior Manufacturing Engineer,,"Wallops Island, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7829601003,software_engineering,senior,us,False
 7825154003,Senior Manufacturing Engineer,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7825154003,software_engineering,senior,other,False
+7829601003,Senior Manufacturing Engineer,,"Wallops Island, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7829601003,software_engineering,senior,us,False
 7824283003,Senior Manufacturing Engineer ,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7824283003,software_engineering,senior,other,False
 7784295003,Senior Manufacturing Engineer I,,"Pasadena, CA",2026-12-18T15:27:39-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7784295003,software_engineering,junior,us,False
 8043399003,Senior Manufacturing Engineer I - Assembly & Integration,,"Long Beach, CA",2026-12-18T15:29:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8043399003,software_engineering,senior,us,False
@@ -360,22 +360,22 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8242002003,Senior Master Scheduler II,,"Phoenix, AZ",2026-12-22T16:29:27-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8242002003,other,senior,other,False
 8239316003,Senior Master Scheduler II,,"Long Beach, CA",2026-12-22T16:29:24-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239316003,other,senior,us,False
 8239145003,Senior Material Planner I,,"Long Beach, CA",2026-12-21T13:00:50-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239145003,other,junior,us,False
-8239318003,Senior Material Planner I,,"Long Beach, CA",2026-12-22T19:33:50-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239318003,other,junior,us,False
 8242045003,Senior Material Planner I,,"Phoenix, AZ",2026-12-22T19:33:53-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8242045003,other,junior,other,False
+8239318003,Senior Material Planner I,,"Long Beach, CA",2026-12-22T19:33:50-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239318003,other,junior,us,False
 8218947003,Senior Mechanical Design Engineer,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8218947003,software_engineering,senior,other,False
 8054388003,Senior Mechanical Development & Test Engineer  I,,"Long Beach, CA",2026-12-23T12:36:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054388003,software_engineering,junior,us,False
 8054447003,Senior Mechanical Development & Test Engineer II,,"Long Beach, CA",2026-12-18T15:31:53-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054447003,software_engineering,senior,us,False
-8054076003,Senior Mechanical Engineer I,,"Long Beach, CA",2026-12-23T13:09:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054076003,software_engineering,junior,us,False
 8242545003,Senior Mechanical Engineer I,,"Phoenix, AZ",2026-12-23T13:09:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8242545003,software_engineering,junior,other,False
+7814585003,Senior Mechanical Engineer I,,"Silver Spring, MD",2026-12-18T15:26:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7814585003,software_engineering,junior,other,False
 8004481003,Senior Mechanical Engineer I,,"Pasadena, CA",2026-12-18T15:30:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8004481003,software_engineering,junior,us,False
 8240789003,Senior Mechanical Engineer I,,"Long Beach, CA",2026-12-22T13:19:54-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240789003,software_engineering,junior,us,False
-7814585003,Senior Mechanical Engineer I,,"Silver Spring, MD",2026-12-18T15:26:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7814585003,software_engineering,junior,other,False
-7932386003,Senior Mechanical Engineer II,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7932386003,software_engineering,senior,us,False
-8240790003,Senior Mechanical Engineer II,,"Long Beach, CA",2026-12-21T13:30:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240790003,software_engineering,senior,us,False
-7965793003,Senior Mechanical Engineer II,,"Pasadena, CA",2026-12-18T15:30:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7965793003,software_engineering,senior,us,False
-8241972003,Senior Mechanical Engineer II,,"Long Beach, CA",2026-12-23T13:09:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241972003,software_engineering,senior,us,False
+8054076003,Senior Mechanical Engineer I,,"Long Beach, CA",2026-12-23T13:09:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054076003,software_engineering,junior,us,False
 7814589003,Senior Mechanical Engineer II,,"Silver Spring, MD",2026-12-18T15:26:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7814589003,software_engineering,senior,other,False
+7965793003,Senior Mechanical Engineer II,,"Pasadena, CA",2026-12-18T15:30:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7965793003,software_engineering,senior,us,False
+7932386003,Senior Mechanical Engineer II,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7932386003,software_engineering,senior,us,False
 8242547003,Senior Mechanical Engineer II,,"Phoenix, AZ",2026-12-23T13:09:27-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8242547003,software_engineering,senior,other,False
+8241972003,Senior Mechanical Engineer II,,"Long Beach, CA",2026-12-23T13:09:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241972003,software_engineering,senior,us,False
+8240790003,Senior Mechanical Engineer II,,"Long Beach, CA",2026-12-21T13:30:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8240790003,software_engineering,senior,us,False
 8238231003,Senior Mechanical Technician ,,"Wallops Island, VA",2026-12-17T16:39:38-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238231003,other,senior,us,False
 8203418003,Senior Metrology Technician,,"Middle River, MD",2026-12-18T15:27:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8203418003,other,senior,other,False
 8203995003,Senior Network Software Engineer II - Secret Clearance,,"Long Beach, CA",2026-12-18T15:25:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8203995003,software_engineering,senior,us,False
@@ -383,13 +383,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8204000003,Senior Network Software Engineer I - Secret Clearance,,"Long Beach, CA",2026-12-18T15:25:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8204000003,software_engineering,senior,us,False
 8214190003,Senior Panel Program Engineer I,,"Albuquerque, NM",2026-12-18T15:27:02-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214190003,software_engineering,junior,other,False
 8209356003,Senior PCB Layout Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209356003,software_engineering,junior,us,False
+8234986003,Senior PLM Business Analyst II - Teamcenter Development,,"Silver Spring, MD",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234986003,other,senior,other,False
+8162203003,Senior PLM Business Analyst II - Teamcenter Development,,"Long Beach, CA",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8162203003,other,senior,us,False
 8234984003,Senior PLM Business Analyst II - Teamcenter Development,,"Middle River, MD",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234984003,other,senior,other,False
 8234995003,Senior PLM Business Analyst II - Teamcenter Development,,"Littleton, CO",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234995003,other,senior,us,False
-8162203003,Senior PLM Business Analyst II - Teamcenter Development,,"Long Beach, CA",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8162203003,other,senior,us,False
-8234986003,Senior PLM Business Analyst II - Teamcenter Development,,"Silver Spring, MD",2026-12-18T15:26:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8234986003,other,senior,other,False
 8239147003,Senior Production Planner I,,"Long Beach, CA",2026-12-21T14:18:25-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8239147003,other,junior,us,False
-7984859003,Senior Program Manager I,,"Albuquerque, NM",2026-12-18T15:31:02-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984859003,other,junior,other,False
 8059448003,Senior Program Manager I,,"Long Beach, CA",2026-12-18T15:29:41-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8059448003,other,junior,us,False
+7984859003,Senior Program Manager I,,"Albuquerque, NM",2026-12-18T15:31:02-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984859003,other,junior,other,False
 8056718003,Senior Program Manager I - Flatellite,,"Long Beach, CA",2026-12-18T15:27:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056718003,other,senior,us,False
 8056744003,Senior Program Manager II - Flatellite,,"Long Beach, CA",2026-12-18T15:27:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056744003,other,senior,us,False
 8056858003,Senior Program Manager II - Laser Communications,,"Long Beach, CA",2026-12-18T20:32:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056858003,marketing_content,senior,us,False
@@ -397,12 +397,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8056919003,Senior Program Manager I - Laser Communications,,"Long Beach, CA",2026-12-18T20:32:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056919003,marketing_content,senior,us,False
 8220148003,Senior Project Engineer,,"Auckland, NZ",2026-12-18T15:43:23-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8220148003,software_engineering,senior,other,False
 8010034003,Senior Proposal Manager I,,"Long Beach, CA",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010034003,other,junior,us,False
-8010039003,Senior Proposal Manager I,,"Tucson, AZ",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010039003,other,junior,other,False
 8003944003,Senior Proposal Manager I,,"Littleton, CO",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8003944003,other,junior,us,False
+8010039003,Senior Proposal Manager I,,"Tucson, AZ",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010039003,other,junior,other,False
 8010037003,Senior Proposal Manager I,,"Chantilly, VA",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010037003,other,junior,us,False
-8004018003,Senior Proposal Manager II,,"Littleton, CO",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8004018003,other,senior,us,False
-8010036003,Senior Proposal Manager II,,"Long Beach, CA",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010036003,other,senior,us,False
 8010038003,Senior Proposal Manager II,,"Chantilly, VA",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010038003,other,senior,us,False
+8010036003,Senior Proposal Manager II,,"Long Beach, CA",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010036003,other,senior,us,False
+8004018003,Senior Proposal Manager II,,"Littleton, CO",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8004018003,other,senior,us,False
 8010042003,Senior Proposal Manager II,,"Tucson, AZ",2026-12-18T15:37:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8010042003,other,senior,other,False
 7805047003,Senior Propulsion and Fluids Test Engineer,,"Auckland, NZ",2026-12-18T15:25:58-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7805047003,software_engineering,senior,other,False
 7833415003,Senior Propulsion Design Engineer I,,"Long Beach, CA",2026-12-18T15:29:02-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7833415003,software_engineering,junior,us,False
@@ -412,8 +412,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8228695003,Senior Purchasing Coordinator I,,"Chantilly, VA",2026-12-18T15:44:03-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8228695003,other,junior,us,False
 8211078003,Senior Quality Engineer I,,"Pasadena, CA",2026-12-18T15:42:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8211078003,software_engineering,junior,us,False
 8227800003,Senior Quality Inspector -  Avionics,,"Long Beach, CA",2026-12-18T15:41:36-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8227800003,other,senior,us,False
-8238024003,Senior Quality Technician,,"Tucson, AZ",2026-12-17T17:22:47-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238024003,other,senior,other,False
 7821020003,Senior Quality Technician,,"Middle River, MD",2026-12-18T15:27:18-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7821020003,other,senior,other,False
+8238024003,Senior Quality Technician,,"Tucson, AZ",2026-12-17T17:22:47-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238024003,other,senior,other,False
 8221662003,Senior Radar Phased Array Engineer I,,"Long Beach, CA",2026-12-18T15:43:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8221662003,software_engineering,junior,us,False
 8056274003,Senior RF Digital Payload Engineer II Pipeline,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056274003,software_engineering,senior,us,False
 8056325003,Senior RF Digital Payload Engineer I Pipeline,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056325003,software_engineering,senior,us,False
@@ -428,8 +428,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8202565003,Senior Software Engineer II - Digital Engineering,,"Littleton, CO",2026-12-18T15:29:29-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202565003,software_engineering,senior,us,False
 8214656003,Senior Spacecraft GNC Engineer I,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214656003,software_engineering,junior,us,False
 8229878003,Senior Spacecraft GNC Engineer I,,"Long Beach, CA",2026-12-18T15:30:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8229878003,software_engineering,junior,us,False
-8214657003,Senior Spacecraft GNC Engineer II,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214657003,software_engineering,senior,us,False
 8229873003,Senior Spacecraft GNC Engineer II,,"Long Beach, CA",2026-12-18T15:30:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8229873003,software_engineering,senior,us,False
+8214657003,Senior Spacecraft GNC Engineer II,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214657003,software_engineering,senior,us,False
 7724323003,Senior Spacecraft Operations Engineer,,"Auckland, NZ",2026-12-18T15:26:16-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7724323003,software_engineering,senior,other,False
 7997670003,Senior Spacecraft Operations Engineer I,,"Long Beach, CA",2026-12-18T15:36:21-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997670003,software_engineering,junior,us,False
 8058688003,Senior Spacecraft Propulsion Components Engineer II,,"Long Beach, CA",2026-12-18T15:26:46-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8058688003,software_engineering,senior,us,False
@@ -452,8 +452,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7984980003,Senior Systems Engineer - Configuration and Change Management,,"Auckland, NZ",2026-12-22T17:47:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984980003,software_engineering,senior,other,False
 8202848003,Senior Systems Engineer I,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8202848003,software_engineering,junior,us,False
 8056294003,Senior Systems Engineer I,,"Long Beach, CA",2026-12-18T15:26:44-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056294003,software_engineering,junior,us,False
-7963735003,Senior Systems Engineer II,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7963735003,software_engineering,senior,us,False
 8227674003,Senior Systems Engineer II,,"Tucson, AZ",2026-12-18T15:28:00-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8227674003,software_engineering,senior,other,False
+7963735003,Senior Systems Engineer II,,"Pasadena, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7963735003,software_engineering,senior,us,False
 8056450003,Senior Systems Engineer II,,"Long Beach, CA",2026-12-18T15:26:44-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8056450003,software_engineering,senior,us,False
 8020899003,Senior Systems Engineer II - Mission Architecture,,"Long Beach, CA",2026-12-18T15:38:58-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8020899003,software_engineering,senior,us,False
 7982165003,Senior Systems Engineer II - RF Mission Solutions,,"Long Beach, CA",2026-12-18T15:30:23-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7982165003,software_engineering,senior,us,False
@@ -464,13 +464,13 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8049802003,Senior Systems Safety Engineer I ,,"Long Beach, CA",2026-12-18T15:27:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8049802003,software_engineering,senior,us,False
 7784156003,Senior Systems Safety Engineer II,,"Long Beach, CA",2026-12-18T15:27:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7784156003,software_engineering,senior,us,False
 8237228003,Senior Talent Acquisition Partner I,,"Albuquerque, NM",2026-12-18T15:43:22-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8237228003,people_admin,junior,other,False
-8007024003,Senior Talent Acquisition Partner I,,"Middle River, MD",2026-12-18T15:37:09-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007024003,people_admin,junior,other,False
 8209734003,Senior Talent Acquisition Partner I,,"Long Beach, CA",2026-12-18T15:38:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209734003,people_admin,junior,us,False
+8007024003,Senior Talent Acquisition Partner I,,"Middle River, MD",2026-12-18T15:37:09-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007024003,people_admin,junior,other,False
 7978430003,Senior Talent Acquisition Sourcer I - Temporary,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7978430003,people_admin,senior,us,False
 7988075003,Senior Technical Program Manager II,,"Tucson, AZ",2026-12-18T15:24:28-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7988075003,other,senior,other,False
 8005708003,Senior Technical Trainer,,"Middle River, MD",2026-12-18T15:37:19-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8005708003,other,senior,other,False
-8201118003,Senior Technical Writer I,,"Long Beach, CA",2026-12-18T15:41:45-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201118003,other,junior,us,False
 8201123003,Senior Technical Writer I,,"Littleton, CO",2026-12-18T15:41:45-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201123003,other,junior,us,False
+8201118003,Senior Technical Writer I,,"Long Beach, CA",2026-12-18T15:41:45-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201118003,other,junior,us,False
 8210577003,Senior Test and Launch Operations Engineer I - Avionics,,"Wallops Island, VA",2026-12-18T15:42:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8210577003,software_engineering,senior,us,False
 8207381003,Senior Test and Launch Operations Engineer I - Launch Pad,,"Wallops Island, VA",2026-12-18T15:42:33-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8207381003,software_engineering,senior,us,False
 8210575003,Senior Test and Launch Operations Engineer I - Vehicle ,,"Wallops Island, VA",2026-12-18T15:42:39-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8210575003,software_engineering,senior,us,False
@@ -478,8 +478,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8207869003,Senior Test Engineer I – Stage Fluids and Propulsion Components,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8207869003,software_engineering,senior,us,False
 7977751003,Senior Test Operations Electrical Technician,,"Stennis Space Center, MS",2026-12-18T15:30:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7977751003,other,senior,other,False
 8237776003,Senior Test Site Operations Engineer II,,"Stennis Space Center, MS",2026-12-22T13:07:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8237776003,software_engineering,senior,other,False
-8236586003,Senior Test Technician,,"Long Beach, CA",2026-12-16T14:02:05-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8236586003,other,senior,us,False
 8209412003,Senior Test Technician,,"Pasadena, CA",2026-12-18T15:42:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209412003,other,senior,us,False
+8236586003,Senior Test Technician,,"Long Beach, CA",2026-12-16T14:02:05-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8236586003,other,senior,us,False
 8036107003,Senior Thermal Engineer Engineer II,,"Tucson, AZ",2026-12-23T13:02:10-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8036107003,software_engineering,senior,other,False
 8220128003,Senior Thermal Engineer II,,"Long Beach, CA",2026-12-18T15:43:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8220128003,software_engineering,senior,us,False
 7984999003,Senior Thermofluids Analyst,,"Auckland, NZ",2026-12-18T15:27:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984999003,other,senior,other,False
@@ -498,17 +498,17 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8218206003,Software Engineer - Data Engineering,,"Auckland, NZ",2026-12-18T15:43:04-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8218206003,data_ai,mid_or_unknown,other,False
 8204599003,Software Engineer II,,"Pasadena, CA",2026-12-18T15:42:16-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8204599003,software_engineering,mid_or_unknown,us,False
 8238145003,Software Engineer - Web Services,,"Auckland, NZ",2026-12-18T15:45:26-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8238145003,software_engineering,mid_or_unknown,other,False
-8201168003,Sourcing Specialist II,,"Pasadena, CA",2026-12-21T19:46:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201168003,other,mid_or_unknown,us,False
 8165861003,Sourcing Specialist II,,"Long Beach, CA",2026-12-21T16:54:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8165861003,other,mid_or_unknown,us,False
+8201168003,Sourcing Specialist II,,"Pasadena, CA",2026-12-21T19:46:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201168003,other,mid_or_unknown,us,False
 8214652003,Spacecraft GNC Engineer I,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214652003,software_engineering,junior,us,False
 8214655003,Spacecraft GNC Engineer II,,"Littleton, CO",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8214655003,software_engineering,mid_or_unknown,us,False
 8229087003,Spacecraft GNC Engineer II,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8229087003,software_engineering,mid_or_unknown,us,False
 8241098003,Spacecraft Operations Automation Intern,,"Auckland, NZ",2026-12-23T14:27:51-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241098003,other,intern,other,False
-8241006003,Spacecraft Operations Engineer II,,"Auckland, NZ",2026-12-21T16:49:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241006003,software_engineering,mid_or_unknown,other,False
 7997666003,Spacecraft Operations Engineer II,,"Long Beach, CA",2026-12-18T15:36:16-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7997666003,software_engineering,mid_or_unknown,us,False
+8241006003,Spacecraft Operations Engineer II,,"Auckland, NZ",2026-12-21T16:49:34-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8241006003,software_engineering,mid_or_unknown,other,False
 7764225003,Spacecraft Operations Engineer Pipeline,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7764225003,software_engineering,mid_or_unknown,other,False
-8058356003,Spacecraft Propulsion Components Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8058356003,software_engineering,junior,us,False
 8058075003,Spacecraft Propulsion Components Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8058075003,software_engineering,junior,us,False
+8058356003,Spacecraft Propulsion Components Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8058356003,software_engineering,junior,us,False
 7983560003,Spacecraft Propulsion Components Engineer II ,,"Long Beach, CA",2026-12-17T12:52:48-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7983560003,software_engineering,mid_or_unknown,us,False
 8058455003,Spacecraft Propulsion Systems Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8058455003,software_engineering,junior,us,False
 7983562003,Spacecraft Propulsion Systems Engineer II ,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7983562003,software_engineering,mid_or_unknown,us,False
@@ -524,22 +524,22 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7990778003,"Supplier Quality Engineer (I, II, Senior I, Senior II) - Harnessing",,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990778003,software_engineering,senior,us,False
 7989310003,"Supplier Quality Engineer (I, II, Senior I, Senior II) - Mechanical",,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989310003,software_engineering,senior,us,False
 7989343003,"Supplier Quality Engineer (I, II, Senior I, Senior II) - PCBA",,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989343003,software_engineering,senior,us,False
-7990378003,Supply Chain Intern Spring 2027,,"Tucson, AZ",2026-12-18T15:34:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990378003,other,intern,other,False
 7990069003,Supply Chain Intern Spring 2027,,"Middle River, MD",2026-12-18T15:34:21-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990069003,other,intern,other,False
-7990063003,Supply Chain Intern Summer 2027,,"Middle River, MD",2026-12-18T15:34:07-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990063003,other,intern,other,False
+7990378003,Supply Chain Intern Spring 2027,,"Tucson, AZ",2026-12-18T15:34:40-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990378003,other,intern,other,False
 7999237003,Supply Chain Intern Summer 2027,,"Silver Spring, MD",2026-12-18T15:36:19-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7999237003,other,intern,other,False
+7990063003,Supply Chain Intern Summer 2027,,"Middle River, MD",2026-12-18T15:34:07-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990063003,other,intern,other,False
 7984568003,Supply Chain Intern Summer 2027,,"Long Beach, CA",2026-12-22T12:17:14-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7984568003,other,intern,us,False
 8007422003,Systems Engineer – Configuration and Change Management,,"Auckland, NZ",2026-12-22T17:47:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8007422003,software_engineering,mid_or_unknown,other,False
 8054797003,Systems Engineer I,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054797003,software_engineering,junior,us,False
 8054918003,Systems Engineer II,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8054918003,software_engineering,mid_or_unknown,us,False
+7990138003,Systems Engineering Intern Summer 2027,,"Pasadena, CA",2026-12-18T15:34:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990138003,software_engineering,intern,us,False
 7990272003,Systems Engineering Intern Summer 2027,,"Chantilly, VA",2026-12-18T15:34:31-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990272003,software_engineering,intern,us,False
 7990270003,Systems Engineering Intern Summer 2027,,"Tucson, AZ",2026-12-23T13:32:13-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990270003,software_engineering,intern,other,False
-7990138003,Systems Engineering Intern Summer 2027,,"Pasadena, CA",2026-12-18T15:34:11-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7990138003,software_engineering,intern,us,False
 7989768003,Systems Engineer - Mechanical,,"Auckland, NZ",2026-12-18T15:34:01-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7989768003,software_engineering,mid_or_unknown,other,False
 7812022003,Systems Safety Engineer II - Regulatory Compliance ,,"Auckland, NZ",2026-12-18T15:28:17-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7812022003,software_engineering,mid_or_unknown,other,False
 8213823003,Talent Acquisition Partner,,"Auckland, NZ",2026-12-18T15:42:42-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8213823003,people_admin,mid_or_unknown,other,False
-8209736003,Talent Acquisition Partner II,,"Long Beach, CA",2026-12-18T15:38:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209736003,people_admin,mid_or_unknown,us,False
 8209742003,Talent Acquisition Partner II,,"Middle River, MD",2026-12-18T15:37:09-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209742003,people_admin,mid_or_unknown,other,False
+8209736003,Talent Acquisition Partner II,,"Long Beach, CA",2026-12-18T15:38:57-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8209736003,people_admin,mid_or_unknown,us,False
 7854993003,Talent Acquisition Partner II / Senior,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7854993003,people_admin,senior,other,False
 7817833003,Talent Acquisition Partner II - Temporary,,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7817833003,people_admin,mid_or_unknown,us,False
 8019697003,Talent Acquisition Partner II - University Recruiting (Temporary),,"Long Beach, CA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8019697003,people_admin,mid_or_unknown,us,False
@@ -572,8 +572,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7987208003,Turbomachinery Intern Summer 2027,,"Long Beach, CA",2026-12-18T15:32:59-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7987208003,other,intern,us,False
 8201811003,Vehicle Design Engineer,,"Auckland, NZ",2026-12-18T15:41:53-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8201811003,software_engineering,mid_or_unknown,other,False
 7561114003,Vehicle Integration Engineer I,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7561114003,software_engineering,junior,other,False
-7565895003,Vehicle Integration Engineer II,,"Wallops Island, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7565895003,software_engineering,mid_or_unknown,us,False
 8017013003,Vehicle Integration Engineer II,,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/8017013003,software_engineering,mid_or_unknown,other,False
+7565895003,Vehicle Integration Engineer II,,"Wallops Island, VA",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7565895003,software_engineering,mid_or_unknown,us,False
 7515307003,Vehicle Integration Technician,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7515307003,other,mid_or_unknown,other,False
 7565913003,"Vehicle Integration Technician, all levels",,"Middle River, MD",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/7565913003,other,mid_or_unknown,other,False
 6650885003,Vehicle Integration Technician - Avionics,,"Auckland, NZ",2026-12-14T17:43:32-05:00,https://job-boards.greenhouse.io/rocketlab/jobs/6650885003,other,mid_or_unknown,other,False
