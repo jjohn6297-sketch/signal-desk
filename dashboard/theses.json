@@ -117,13 +117,13 @@
 "conviction_reason": null,
 "owner_conviction": null,
 "evidence_for": 21,
-"evidence_against": 9,
+"evidence_against": 10,
 "kill_criteria": "Two or more of MSFT, GOOGL, AMZN, META, ORCL cut 2027 capex plans by Feb 2027 calls · Group capex below 80% of operating cash flow",
 "kill_hit": "",
 "variant_view": null,
-"open_forecasts": 1,
+"open_forecasts": 2,
 "resolved_forecasts": 25,
-"next_resolves": "2027-01-03"
+"next_resolves": "2027-01-02"
 },
 {
 "id": "in-vivo-gene-editing",

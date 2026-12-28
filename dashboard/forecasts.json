@@ -3140,5 +3140,27 @@
 "outcome": null,
 "brier": null,
 "evidence": null
+},
+{
+"id": "EV-20261228-CHIP-1",
+"kind": "event",
+"thesis": "hyperscaler-capex-debt",
+"thesis_title": "Hyperscaler AI capex keeps rising through 2027, but the cost moves to depreciation and debt; power, memory and networking suppliers gain while hyperscaler free cash flow falls",
+"statement": "The Export Controls Modernization Act (S. 6088) becomes law, by the President's signature or without it, on or before 3 January 2027",
+"probability": 0.912,
+"probability_raw": 0.85,
+"override": null,
+"reasoning": "On 27 Dec Trump said he will not sign but \"will allow this misguided Legislation to move forward\", which ABC reports as letting it become law without his signature; Gizmodo, citing the New York Times, says it was presented on 22 Dec and becomes law on 2 Jan. The remaining risk is a pocket veto if Congress is treated as adjourned before the ten-day period ends, or a reversal; the presentment date is from one secondary source.",
+"expected": "Becomes law without signature on or about 2 January 2027",
+"if_yes": "Licence notice to Congress for advanced AI chip sales to China and location-verification rules become law; Nvidia's China data-centre revenue likely stays near zero; MATCH Act part is a risk for ASML and other toolmakers",
+"if_no": "Pocket veto or reversal; the package must restart in the 120th Congress; near-term relief for Nvidia and ASML",
+"made_at": "2026-12-28",
+"event_date": "2027-01-02",
+"resolves_by": "2027-01-05",
+"method": "judged",
+"status": "open",
+"outcome": null,
+"brier": null,
+"evidence": null
 }
 ]

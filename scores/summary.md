@@ -1,6 +1,6 @@
-# Forecast scores, 2026-12-27
+# Forecast scores, 2026-12-28
 
-109 resolved, 17 open, 128 in total.
+109 resolved, 18 open, 129 in total.
 
 Brier score, system forecasts: **0.164** (0.25 = always 50%; lower is better).
 

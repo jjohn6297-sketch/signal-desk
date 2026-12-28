@@ -3288,3 +3288,24 @@ forecasts:
     guidance: congress.gov actions for S. 6088 ("Became Public Law") or a White House signing statement; a veto message or no signature by noon 3 Jan 2027 with Congress adjourned resolves no. Sources https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump ; https://mishtalk.com/economics/house-votes-331-0-to-restrict-chip-exports-will-trump-sign-or-veto/
   status: open
   outcome: null
+- id: EV-20261228-CHIP-1
+  kind: event
+  thesis: hyperscaler-capex-debt
+  event_date: '2027-01-02'
+  revises: EV-20261222-CHIP-2
+  statement: The Export Controls Modernization Act (S. 6088) becomes law, by the President's signature or without it, on or before 3 January 2027
+  probability_raw: 0.85
+  probability: 0.912
+  reasoning: On 27 Dec Trump said he will not sign but "will allow this misguided Legislation to move forward", which ABC reports as letting it become law without his signature; Gizmodo, citing the New York Times, says it was presented on 22 Dec and becomes law on 2 Jan. The remaining risk is a pocket veto if Congress is treated as adjourned before the ten-day period ends, or a reversal; the presentment date is from one secondary source.
+  expected: Becomes law without signature on or about 2 January 2027
+  implications:
+    if_yes: Licence notice to Congress for advanced AI chip sales to China and location-verification rules become law; Nvidia's China data-centre revenue likely stays near zero; MATCH Act part is a risk for ASML and other toolmakers
+    if_no: Pocket veto or reversal; the package must restart in the 120th Congress; near-term relief for Nvidia and ASML
+  forecaster: system:claude-opus-5-5
+  made_at: '2026-12-28'
+  resolves_by: '2027-01-05'
+  resolution:
+    method: judged
+    guidance: congress.gov actions for S. 6088 ("Became Public Law", including "without signature") or a Federal Register / White House notice; a pocket veto or veto message, or no enactment by 3 Jan 2027, resolves no. Sources https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507 ; https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
+  status: open
+  outcome: null

@@ -939,13 +939,13 @@
 "key": "hy_spread|2026-12-25",
 "id": "hy_spread",
 "date": "2026-12-25",
-"value": 3.58
+"value": 3.55
 },
 {
-"key": "hy_spread|2026-12-22|last",
+"key": "hy_spread|2026-12-23|last",
 "id": "hy_spread",
-"date": "2026-12-22",
-"value": 3.58
+"date": "2026-12-23",
+"value": 3.55
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -2193,13 +2193,13 @@
 "key": "curve_10y2y|2026-12-25",
 "id": "curve_10y2y",
 "date": "2026-12-25",
-"value": 0.17
+"value": 0.19
 },
 {
-"key": "curve_10y2y|2026-12-23|last",
+"key": "curve_10y2y|2026-12-24|last",
 "id": "curve_10y2y",
-"date": "2026-12-23",
-"value": 0.17
+"date": "2026-12-24",
+"value": 0.19
 },
 {
 "key": "ust10y|2023-01-06",
@@ -4701,13 +4701,13 @@
 "key": "inflation_5y5y|2026-12-25",
 "id": "inflation_5y5y",
 "date": "2026-12-25",
-"value": 2.16
+"value": 2.18
 },
 {
-"key": "inflation_5y5y|2026-12-23|last",
+"key": "inflation_5y5y|2026-12-24|last",
 "id": "inflation_5y5y",
-"date": "2026-12-23",
-"value": 2.16
+"date": "2026-12-24",
+"value": 2.18
 },
 {
 "key": "brent|2023-01-06",
@@ -9717,13 +9717,13 @@
 "key": "vix|2026-12-25",
 "id": "vix",
 "date": "2026-12-25",
-"value": 17.35
+"value": 15.68
 },
 {
-"key": "vix|2026-12-22|last",
+"key": "vix|2026-12-23|last",
 "id": "vix",
-"date": "2026-12-22",
-"value": 17.35
+"date": "2026-12-23",
+"value": 15.68
 },
 {
 "key": "margin_debt_yoy|2026-10-02",

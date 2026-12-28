@@ -511,5 +511,32 @@
 "pm_share": 0.0326,
 "pm_ai_share": 0.1316,
 "pm_ireland": 19
+},
+{
+"date": "2026-12-25",
+"boards": 31,
+"all_open": 8128,
+"pm_open": 268,
+"pm_share": 0.033,
+"pm_ai_share": 0.1306,
+"pm_ireland": 19
+},
+{
+"date": "2026-12-26",
+"boards": 31,
+"all_open": 8125,
+"pm_open": 268,
+"pm_share": 0.033,
+"pm_ai_share": 0.1306,
+"pm_ireland": 19
+},
+{
+"date": "2026-12-27",
+"boards": 31,
+"all_open": 8134,
+"pm_open": 268,
+"pm_share": 0.0329,
+"pm_ai_share": 0.1306,
+"pm_ireland": 19
 }
 ]
