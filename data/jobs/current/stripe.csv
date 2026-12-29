@@ -1,6 +1,6 @@
 job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_related
-8138044,"Account Executive, AI Sales",,"San Francisco, CA",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8138044,data_ai,mid_or_unknown,us,True
 8332467,"Account Executive, AI Sales",,"San Francisco, CA",2026-12-15T17:31:50-05:00,https://stripe.com/jobs/search?gh_jid=8332467,data_ai,mid_or_unknown,us,True
+8138044,"Account Executive, AI Sales",,"San Francisco, CA",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8138044,data_ai,mid_or_unknown,us,True
 8404665,"Account Executive, AI Startups - Grower",,San Francisco,2026-12-23T12:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8404665,data_ai,mid_or_unknown,us,True
 8274927,"Account Executive, Amer Platform (Growth Velocity)",,"Chicago, San Francisco, New York ",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8274927,sales,mid_or_unknown,us,False
 8215824,Account Executive - Bridge,,"SF, NYC, CHI, ATL, SEA",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8215824,sales,mid_or_unknown,other,False
@@ -14,12 +14,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8352489,"Account Executive, Commercial & SMB (India)",,Bangalore,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8352489,sales,mid_or_unknown,other,False
 8201690,"Account Executive, DACH, Commercial (Existing Business)",,Dublin or Germany (Berlin or Remote),2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8201690,sales,mid_or_unknown,dublin,False
 8319488,Account Executive- Enterprise Grower,,London,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8319488,sales,mid_or_unknown,uk,False
-8470912,"Account Executive, Enterprise (Grower)",,Chicago,2026-12-21T16:21:18-05:00,https://stripe.com/jobs/search?gh_jid=8470912,sales,mid_or_unknown,us,False
 7993151,"Account Executive, Enterprise (Grower)",,"US-New York, US-Chicago",2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7993151,sales,mid_or_unknown,us,False
+8470912,"Account Executive, Enterprise (Grower)",,Chicago,2026-12-21T16:21:18-05:00,https://stripe.com/jobs/search?gh_jid=8470912,sales,mid_or_unknown,us,False
 8431967,"Account Executive, Enterprise (Grower) ",,US-San Francisco,2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8431967,sales,mid_or_unknown,us,False
 8288561,Account Executive - Enterprise Grower (DACH Market) ,,Germany,2026-12-15T17:30:08-05:00,https://stripe.com/jobs/search?gh_jid=8288561,sales,mid_or_unknown,other,False
-7930343,"Account Executive, Enterprise - Hunter",,"US-SF, US-Seattle, US-West-Remote",2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7930343,sales,mid_or_unknown,us,False
 8110261,"Account Executive, Enterprise - Hunter",,"San Francisco, Seattle, Remote",2026-12-15T17:31:44-05:00,https://stripe.com/jobs/search?gh_jid=8110261,sales,mid_or_unknown,us,False
+7930343,"Account Executive, Enterprise - Hunter",,"US-SF, US-Seattle, US-West-Remote",2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7930343,sales,mid_or_unknown,us,False
 7825578,"Account Executive, Enterprise Hunter (DACH Market)  ",,Germany,2026-12-15T17:30:09-05:00,https://stripe.com/jobs/search?gh_jid=7825578,sales,mid_or_unknown,other,False
 7528816,"Account Executive, Enterprise Hunter Japan",,Tokyo,2026-12-15T17:30:06-05:00,https://stripe.com/jobs/search?gh_jid=7528816,sales,mid_or_unknown,other,False
 8420599,"Account Executive, Enterprise, Irish Market ",,Dublin,2026-12-15T17:30:35-05:00,https://stripe.com/jobs/search?gh_jid=8420599,sales,mid_or_unknown,dublin,False
@@ -57,10 +57,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8419947,"Account Executive Product (Billing), StartUps - APAC",,Singapore,2026-12-17T04:00:26-05:00,https://stripe.com/jobs/search?gh_jid=8419947,sales,mid_or_unknown,other,False
 8498670,"Account Executive, Product - Buy Now Pay Later",,Chicago,2026-12-21T16:26:30-05:00,https://stripe.com/jobs/search?gh_jid=8498670,sales,mid_or_unknown,us,False
 8174148,"Account Executive, Product - Buy Now Pay Later (AUNZ)",,Sydney,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8174148,sales,mid_or_unknown,other,False
-8412977,"Account Executive Product, Crypto/Stablecoins - Hunter",,"NYC, SF",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8412977,sales,mid_or_unknown,other,False
 8412983,"Account Executive Product, Crypto/Stablecoins - Hunter",,"SF, NYC",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8412983,sales,mid_or_unknown,other,False
-8271657,Account Executive Product - Fraud & Risk ,,London OR Dublin,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8271657,sales,mid_or_unknown,dublin,False
+8412977,"Account Executive Product, Crypto/Stablecoins - Hunter",,"NYC, SF",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8412977,sales,mid_or_unknown,other,False
 8181024,Account Executive Product - Fraud & Risk ,,"Chicago, Seattle, NYC, San Francisco, Remote ",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8181024,sales,mid_or_unknown,us,False
+8271657,Account Executive Product - Fraud & Risk ,,London OR Dublin,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8271657,sales,mid_or_unknown,dublin,False
 8355353,"Account Executive Product, Fraud & Risk (AUNZ)",,Australia,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8355353,sales,mid_or_unknown,other,False
 8355357,"Account Executive Product, Fraud & Risk (China Market)",,Singapore,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8355357,sales,mid_or_unknown,other,False
 8213481,"Account Executive, Product (Global Payouts - Hunter)",,London OR Dublin,2026-12-15T17:30:23-05:00,https://stripe.com/jobs/search?gh_jid=8213481,sales,mid_or_unknown,dublin,False
@@ -76,8 +76,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8215758,"Account Executive, Product Sales, Billing (Grower)",,"US-SF-HQ, US-SEA, US-CHI, US-NYC",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8215758,sales,mid_or_unknown,us,False
 8190059,"Account Executive, Product Sales (Data)",,"US-SF-HQ, US-NYC, US-CHI, US-SEA",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8190059,sales,mid_or_unknown,us,False
 8040940,"Account Executive, Product Sales - Link",,Singapore,2026-12-15T17:30:13-05:00,https://stripe.com/jobs/search?gh_jid=8040940,sales,mid_or_unknown,other,False
-8190042,"Account Executive, Product Sales, Metronome",,US-NYC,2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8190042,sales,mid_or_unknown,us,False
 8154295,"Account Executive, Product Sales, Metronome",,US-NYC,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8154295,sales,mid_or_unknown,us,False
+8190042,"Account Executive, Product Sales, Metronome",,US-NYC,2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8190042,sales,mid_or_unknown,us,False
 8190057,"Account Executive, Product Sales - Open Issuance ",,"sf, nyc",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8190057,sales,mid_or_unknown,other,False
 7456716,"Account Executive, Product Sales - Stablecoin Issuing",,"SF, NYC, remote",2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7456716,sales,mid_or_unknown,remote,False
 8316059,"Account Executive, Product Sales (Terminal), Enterprise ",,"US-SF, US-NY, US-Remote",2026-12-16T10:49:24-05:00,https://stripe.com/jobs/search?gh_jid=8316059,sales,mid_or_unknown,us,False
@@ -88,8 +88,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8156996,"Account Executive, SMB (Grower)",,Chicago,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8156996,sales,mid_or_unknown,us,False
 8322582,"Account Executive, SMB Grower (CEE)",,Dublin,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8322582,sales,mid_or_unknown,dublin,False
 8345657,"Account Executive (SMB Grower, Japan ) ",,Tokyo,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8345657,sales,mid_or_unknown,other,False
-8330808,"Account Executive, SMB Hunter",,Sydney Or Mebourne,2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8330808,sales,mid_or_unknown,other,False
 8287918,"Account Executive, SMB Hunter",,Chicago,2026-12-15T17:31:49-05:00,https://stripe.com/jobs/search?gh_jid=8287918,sales,mid_or_unknown,us,False
+8330808,"Account Executive, SMB Hunter",,Sydney Or Mebourne,2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8330808,sales,mid_or_unknown,other,False
 8280264,"Account Executive, SMB (Hunter)",,Chicago,2026-12-15T17:31:49-05:00,https://stripe.com/jobs/search?gh_jid=8280264,sales,mid_or_unknown,us,False
 8258364,"Account Executive, SMB Hunter (Central Eastern Europe)",,Dublin,2026-12-17T13:34:53-05:00,https://stripe.com/jobs/search?gh_jid=8258364,sales,mid_or_unknown,dublin,False
 8354764,Account Executive - SMB Hunter - Southeast Asia,,Singapore,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8354764,sales,mid_or_unknown,other,False
@@ -110,10 +110,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8429423,"Account Executive, Strategic Accounts, Platforms",,Sydney Or Melbourne,2026-12-20T21:07:32-05:00,https://stripe.com/jobs/search?gh_jid=8429423,sales,mid_or_unknown,other,False
 8284978,"Account Executive - Travel, Ticketing & Hospitality (Hunter) ",,London,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8284978,sales,mid_or_unknown,uk,False
 8130729,"Account Executive, UK Commercial Hunter",,London or Dublin,2026-12-15T17:30:16-05:00,https://stripe.com/jobs/search?gh_jid=8130729,sales,mid_or_unknown,dublin,False
-8267839,"Account Executive, Velocity Platforms (Hunter)",,"Chicago, IL; New York, NY; San Francisco, CA",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8267839,sales,mid_or_unknown,us,False
 8304836,"Account Executive, Velocity Platforms (Hunter)",,"New York, NY",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8304836,sales,mid_or_unknown,us,False
 8304841,"Account Executive, Velocity Platforms (Hunter)",,"San Francisco, CA",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8304841,sales,mid_or_unknown,us,False
 8267841,"Account Executive, Velocity Platforms (Hunter)",,"Chicago, IL",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8267841,sales,mid_or_unknown,us,False
+8267839,"Account Executive, Velocity Platforms (Hunter)",,"Chicago, IL; New York, NY; San Francisco, CA",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8267839,sales,mid_or_unknown,us,False
 8401662,Accounting Analyst,,Bengaluru,2026-12-15T17:30:33-05:00,https://stripe.com/jobs/search?gh_jid=8401662,accounting_finance,mid_or_unknown,other,False
 8375966,Accounts Receivable Analyst,,"SEA, NYC",2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8375966,other,mid_or_unknown,other,False
 8350917,"Activations Specialist, Bridge ",,Mexico ,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8350917,other,mid_or_unknown,other,False
@@ -134,8 +134,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8301379,"	Backend / API Engineer, Radar",,Toronto,2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8301379,software_engineering,mid_or_unknown,other,False
 6042172,"Backend Engineer, Core Technology",,"US-Remote, Chicago, Seattle, San Francisco",2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=6042172,software_engineering,mid_or_unknown,us,False
 8318745,"Backend Engineer, Datalake",,Dublin,2026-12-21T09:31:58-05:00,https://stripe.com/jobs/search?gh_jid=8318745,software_engineering,mid_or_unknown,dublin,False
-7476555,"Backend Engineer, Developer & End-user Experience Platform",,"SEA, SF, NY, Toronto",2026-12-17T16:53:26-05:00,https://stripe.com/jobs/search?gh_jid=7476555,software_engineering,mid_or_unknown,us,False
 7292520,"Backend Engineer, Developer & End-user Experience Platform",,"Toronto Canada, San Francisco, Remote in US, Remote in Canada",2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7292520,software_engineering,mid_or_unknown,us,False
+7476555,"Backend Engineer, Developer & End-user Experience Platform",,"SEA, SF, NY, Toronto",2026-12-17T16:53:26-05:00,https://stripe.com/jobs/search?gh_jid=7476555,software_engineering,mid_or_unknown,us,False
 8353516,"Backend Engineer, Internationalisation",,Barcelona,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8353516,software_engineering,mid_or_unknown,other,False
 8131144,"Backend Engineer, Link",,"NYC, Sea, SF, Tor",2026-12-15T17:31:41-05:00,https://stripe.com/jobs/search?gh_jid=8131144,software_engineering,mid_or_unknown,other,False
 8212319,"Backend Engineer, UI Platform",,"Barcelona, Spain",2026-12-15T17:30:23-05:00,https://stripe.com/jobs/search?gh_jid=8212319,software_engineering,mid_or_unknown,other,False
@@ -165,9 +165,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7456167,Credit Risk Operations Analyst (CDMX),,Mexico City,2026-12-15T17:30:06-05:00,https://stripe.com/jobs/search?gh_jid=7456167,other,mid_or_unknown,other,False
 8104748, Credit Risk Operations Associate,,Bangalore ,2026-12-15T17:30:15-05:00,https://stripe.com/jobs/search?gh_jid=8104748,other,junior,other,False
 7774312,Crypto Product Accounting ,,"San Francisco, Seattle, New York",2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7774312,accounting_finance,mid_or_unknown,us,False
+6558993,Customer Success Manager,,"Chicago, IL; Atlanta, GA",2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=6558993,customer_support,senior,us,False
 8352148,Customer Success Manager,,Sydney,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8352148,customer_support,senior,other,False
 8465140,Customer Success Manager,,Paris,2026-12-15T17:30:37-05:00,https://stripe.com/jobs/search?gh_jid=8465140,customer_support,senior,other,False
-6558993,Customer Success Manager,,"Chicago, IL; Atlanta, GA",2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=6558993,customer_support,senior,us,False
 8170772,Customer Success Manager ,,London,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8170772,customer_support,senior,uk,False
 8355371,Customer Success Manager (China Market),,Singapore,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8355371,customer_support,senior,other,False
 8178692,"Customer Success Manager, Enterprise",,"New York, NY; Seattle, WA; San Francisco, CA; Chicago, IL; Atlanta, GA",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8178692,customer_support,senior,us,False
@@ -178,8 +178,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8052814,"Customer Success Manager, Revenue Suite",,"San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY ",2026-12-15T17:31:44-05:00,https://stripe.com/jobs/search?gh_jid=8052814,customer_support,senior,us,False
 8237366,"Customer Success Manager, Revenue Suite",,Chicago,2026-12-16T14:11:32-05:00,https://stripe.com/jobs/search?gh_jid=8237366,customer_support,senior,us,False
 8275558,"Customer Support Specialist, Clerky",,Canada,2026-12-17T12:10:59-05:00,https://stripe.com/jobs/search?gh_jid=8275558,customer_support,mid_or_unknown,other,False
-5601881,Data Analyst,,US,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=5601881,other,mid_or_unknown,us,False
 5416444,Data Analyst,,Canada,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=5416444,other,mid_or_unknown,other,False
+5601881,Data Analyst,,US,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=5601881,other,mid_or_unknown,us,False
 8352145,Data Insights Specialist,,Bangalore ,2026-12-23T01:08:02-05:00,https://stripe.com/jobs/search?gh_jid=8352145,other,mid_or_unknown,other,False
 7923653,"Data Science Manager, Risk",,Bengaluru,2026-12-15T17:30:11-05:00,https://stripe.com/jobs/search?gh_jid=7923653,data_ai,senior,other,False
 5895430,Data Scientist,,Toronto,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=5895430,data_ai,mid_or_unknown,other,False
@@ -188,7 +188,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8387820,Deal Pricing,,US-Remote,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8387820,other,mid_or_unknown,us,False
 8397983,Deal Pricing Lead,,"Chicago, Remote",2026-12-21T13:37:55-05:00,https://stripe.com/jobs/search?gh_jid=8397983,other,senior,us,False
 8465121,Deal Pricing Manager,,Dublin,2026-12-15T17:30:37-05:00,https://stripe.com/jobs/search?gh_jid=8465121,other,senior,dublin,False
+8495249,Deal Pricing Strategist,,Singapore,2026-12-28T14:00:17-05:00,https://stripe.com/jobs/search?gh_jid=8495249,other,mid_or_unknown,other,False
 7960875,"Deal Pricing Strategist, APAC",,Singapore,2026-12-15T17:30:12-05:00,https://stripe.com/jobs/search?gh_jid=7960875,other,mid_or_unknown,other,False
+8473601,Deal Strategist,,Singapore,2026-12-28T13:55:18-05:00,https://stripe.com/jobs/search?gh_jid=8473601,other,mid_or_unknown,other,False
 7958150,Deal Strategist,,US-Remote,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7958150,other,mid_or_unknown,us,False
 8396168,Deal Strategist,,Dublin/London,2026-12-15T17:30:33-05:00,https://stripe.com/jobs/search?gh_jid=8396168,other,mid_or_unknown,dublin,False
 8336062,"Deal Strategist, APAC",,Singapore,2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8336062,other,mid_or_unknown,other,False
@@ -222,8 +224,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8383460,"Engineering Manager, Tax Filing and Remittance",,N/A,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8383460,software_engineering,senior,other,False
 7769005,"Engineering Manager, Terminal",,"Toronto, Seattle, San Francisco, New York",2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7769005,software_engineering,senior,us,False
 8311735,"Engineering Manager, Terminal Enterprise Features",,Toronto ,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8311735,software_engineering,senior,other,False
-8330789,Enterprise Account Executive - Grower,,"Auckland, New Zealand",2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8330789,sales,mid_or_unknown,other,False
 8336023,Enterprise Account Executive - Grower,,Sydney Or Melbourne,2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8336023,sales,mid_or_unknown,other,False
+8330789,Enterprise Account Executive - Grower,,"Auckland, New Zealand",2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8330789,sales,mid_or_unknown,other,False
 8284968,Enterprise Account Executive (Grower) - German Speaking,,Germany,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8284968,sales,mid_or_unknown,other,False
 8109607,Enterprise Account Executive - Hunter,,"Auckland, New Zealand",2026-12-15T17:30:15-05:00,https://stripe.com/jobs/search?gh_jid=8109607,sales,mid_or_unknown,other,False
 8330801,"Enterprise Account Executive,  Hunter",,Sydney Or Melbourne,2026-12-15T17:30:29-05:00,https://stripe.com/jobs/search?gh_jid=8330801,sales,mid_or_unknown,other,False
@@ -266,8 +268,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8142764,"Full Stack Engineer, Bridge",,"San Francisco, NYC",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8142764,software_engineering,mid_or_unknown,us,False
 6567104,"Full Stack Engineer, Developer & End User Experience Platform",,N/A,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=6567104,software_engineering,mid_or_unknown,other,False
 8118929,"Full Stack Engineer, Enterprise & Ecosystem",,N/A,2026-12-15T17:31:44-05:00,https://stripe.com/jobs/search?gh_jid=8118929,software_engineering,mid_or_unknown,other,False
-8214618,"Full Stack Engineer, Enterprise Engineering",,N/A,2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8214618,software_engineering,mid_or_unknown,other,False
 8214616,"Full Stack Engineer, Enterprise Engineering",,N/A,2026-12-15T17:30:23-05:00,https://stripe.com/jobs/search?gh_jid=8214616,software_engineering,mid_or_unknown,other,False
+8214618,"Full Stack Engineer, Enterprise Engineering",,N/A,2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8214618,software_engineering,mid_or_unknown,other,False
 8226261,"Full Stack Engineer, Money Movement",,London,2026-12-15T17:30:03-05:00,https://stripe.com/jobs/search?gh_jid=8226261,software_engineering,mid_or_unknown,uk,False
 8039548,"Full Stack Engineer, Support Experience (Greater China Support)",,US,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=8039548,software_engineering,mid_or_unknown,us,False
 7436086,"Full Stack Engineer, Web Presence and Platform",,N/A,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7436086,software_engineering,mid_or_unknown,other,False
@@ -319,8 +321,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7462961,"Infrastructure Engineer, Privy",,New York,2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7462961,software_engineering,mid_or_unknown,us,False
 8445140,"Integrated Campaigns Manager, OpenRouter",,US Remote,2026-12-15T17:31:53-05:00,https://stripe.com/jobs/search?gh_jid=8445140,other,senior,us,False
 8337955, Integration Engineer,,London,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8337955,software_engineering,mid_or_unknown,uk,False
-8267102,Integration Engineer,,Dublin,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8267102,software_engineering,mid_or_unknown,dublin,False
 8203966,Integration Engineer,,"Mexico City, MX",2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8203966,software_engineering,mid_or_unknown,other,False
+8267102,Integration Engineer,,Dublin,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8267102,software_engineering,mid_or_unknown,dublin,False
 7819426,Integration Engineer (Chicago) ,,"Chicago, US-Remote",2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7819426,software_engineering,mid_or_unknown,us,False
 8405596,Integration Engineer (Client-Facing),,Amsterdam,2026-12-15T17:30:34-05:00,https://stripe.com/jobs/search?gh_jid=8405596,software_engineering,mid_or_unknown,other,False
 8175647,Integration Engineer (Metronome) ,,Remote,2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8175647,software_engineering,mid_or_unknown,remote,False
@@ -330,9 +332,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8203975,"Integration Engineer, Professional Services",,Toronto or Chicago,2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8203975,software_engineering,mid_or_unknown,us,False
 8429801,"Integration Reliability Engineer, Payment Intelligence",,Toronto,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8429801,software_engineering,mid_or_unknown,other,False
 8406660,"Integration Reliability Engineer, Payments",,Toronto,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8406660,software_engineering,mid_or_unknown,other,False
-8186445,"Integration Reliability Engineer, Technical Operations",,Singapore,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8186445,software_engineering,mid_or_unknown,other,False
 8360332,"Integration Reliability Engineer, Technical Operations",,Toronto,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8360332,software_engineering,mid_or_unknown,other,False
 8282171,"Integration Reliability Engineer, Technical Operations",,Singapore,2026-12-20T22:41:11-05:00,https://stripe.com/jobs/search?gh_jid=8282171,software_engineering,mid_or_unknown,other,False
+8186445,"Integration Reliability Engineer, Technical Operations",,Singapore,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8186445,software_engineering,mid_or_unknown,other,False
 8205278,"Internal Audit - Operational Audit Lead, EMEA",,Dublin,2026-12-15T17:30:23-05:00,https://stripe.com/jobs/search?gh_jid=8205278,accounting_finance,senior,dublin,False
 8243621,"International Employee Relations, People Risk & Compliance Lead",,Dublin/London,2026-12-15T17:30:25-05:00,https://stripe.com/jobs/search?gh_jid=8243621,legal,senior,dublin,False
 8485426,International People Risk & Compliance Lead,,London,2026-12-16T10:55:15-05:00,https://stripe.com/jobs/search?gh_jid=8485426,legal,senior,uk,False
@@ -341,8 +343,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8328323,IT Support Engineer,,San Francisco,2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8328323,software_engineering,mid_or_unknown,us,False
 8351589,Japan Enterprise Account Manager,,Tokyo,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8351589,other,senior,other,False
 8325019,"Japan Sales Manager, Mid Market (Hunter)",,Tokyo,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8325019,sales,senior,other,False
-8209647,"Large User Sales Managers, Platform Partnerships",,"New York, NY; Chicago, IL or San Francisco, CA",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8209647,sales,senior,us,False
 8368638,"Large User Sales Managers, Platform Partnerships",,"New York, NY; Chicago, IL or San Francisco, CA",2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8368638,sales,senior,us,False
+8209647,"Large User Sales Managers, Platform Partnerships",,"New York, NY; Chicago, IL or San Francisco, CA",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8209647,sales,senior,us,False
 8509491,Legal AI & Technology Partner,,"Chicago, IL",2026-12-23T13:48:34-05:00,https://stripe.com/jobs/search?gh_jid=8509491,data_ai,mid_or_unknown,us,True
 8364864,Legal Entity Controller,,Bangalore,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8364864,legal,mid_or_unknown,other,False
 6209187,Legal Entity Controller,,Bangalore,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=6209187,legal,mid_or_unknown,other,False
@@ -365,8 +367,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8336705,"Manager, Solutions Architecture",,London,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8336705,other,senior,uk,False
 8175633,"Manager, Solutions Architecture - Enterprise",,"San Francisco, CA ",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8175633,other,senior,us,False
 8163542,"Manager, Solutions Architecture- Platforms",,"New York, NY",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8163542,other,senior,us,False
-8152136,"Manager, Technical Account Management",,San Francisco or Seattle,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8152136,other,senior,us,False
 8154304,"Manager, Technical Account Management",,Toronto,2026-12-15T17:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8154304,other,senior,other,False
+8152136,"Manager, Technical Account Management",,San Francisco or Seattle,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8152136,other,senior,us,False
 8288541,"Marketing Lead, DACH",,"Berlin, Germany ",2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8288541,marketing_content,senior,other,False
 8501492,"Marketing Operations, Events Program Manager",,"San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",2026-12-23T10:26:35-05:00,https://stripe.com/jobs/search?gh_jid=8501492,marketing_content,senior,us,False
 8176256,"Marketing Operations Manager, APAC Events",,Singapore,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8176256,marketing_content,senior,other,False
@@ -381,7 +383,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8247120,Monetization Operations Analyst,,Bengaluru,2026-12-15T17:30:25-05:00,https://stripe.com/jobs/search?gh_jid=8247120,other,mid_or_unknown,other,False
 8265389,"Motion Designer 3D, Stripe Identity",,Barcelona,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8265389,other,mid_or_unknown,other,False
 8407673,Network Engineer,,San Francisco,2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8407673,software_engineering,mid_or_unknown,us,False
-8233889,Offensive Security Engineer,,US - Remote,2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8233889,software_engineering,mid_or_unknown,us,False
 8445145,OpenRouter Developer Product Marketing Manager,,"SF, NYC, Seattle, Remote",2026-12-15T17:31:53-05:00,https://stripe.com/jobs/search?gh_jid=8445145,software_engineering,senior,us,False
 8445166,OpenRouter Enterprise Product Marketing Manager,,"SF, NY, Seattle, Remote",2026-12-15T17:31:53-05:00,https://stripe.com/jobs/search?gh_jid=8445166,marketing_content,senior,us,False
 8348327,OpenRouter Product Accounting ,,"Seattle, San Francisco, New York, Chicago ",2026-12-15T17:31:50-05:00,https://stripe.com/jobs/search?gh_jid=8348327,accounting_finance,mid_or_unknown,us,False
@@ -409,12 +410,12 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8386606,"Payment Advisory Partnerships Lead, Americas",,San Francisco; New York City; Chicago; Seattle,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8386606,other,senior,us,False
 7975721,Payments Analyst,,LOCATION,2026-12-15T17:30:12-05:00,https://stripe.com/jobs/search?gh_jid=7975721,other,mid_or_unknown,other,False
 8486948,Payments Fraud Investigator,,"Dublin, Ireland",2026-12-21T05:51:51-05:00,https://stripe.com/jobs/search?gh_jid=8486948,other,mid_or_unknown,dublin,False
-8405752,Payments Performance Strategist,,London,2026-12-15T17:30:34-05:00,https://stripe.com/jobs/search?gh_jid=8405752,other,mid_or_unknown,uk,False
 8405746,Payments Performance Strategist,,Dublin,2026-12-15T17:30:34-05:00,https://stripe.com/jobs/search?gh_jid=8405746,other,mid_or_unknown,dublin,False
+8405752,Payments Performance Strategist,,London,2026-12-15T17:30:34-05:00,https://stripe.com/jobs/search?gh_jid=8405752,other,mid_or_unknown,uk,False
 8374754,"Payments Performance Strategist, Fraud ",,"San Francisco, CA ",2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8374754,other,mid_or_unknown,us,False
 8155386,"Payments Performance Strategist, LATAM",,CDMX,2026-12-15T17:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8155386,other,mid_or_unknown,other,False
-7866374,People Consultant,,Chicago,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7866374,other,mid_or_unknown,us,False
 8439340,People Consultant,,"Dublin, Ireland",2026-12-15T17:30:36-05:00,https://stripe.com/jobs/search?gh_jid=8439340,other,mid_or_unknown,dublin,False
+7866374,People Consultant,,Chicago,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7866374,other,mid_or_unknown,us,False
 8227572,People Operations Systems Administrator,,Mexico City,2026-12-15T17:30:24-05:00,https://stripe.com/jobs/search?gh_jid=8227572,other,mid_or_unknown,other,False
 8248092,"People Partner, Go To Market",,"San Francisco, Seattle or NYC",2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8248092,people_admin,mid_or_unknown,us,False
 7466921,"People Partner, Technology",,"San Francisco, Chicago, New York City or Seattle",2026-12-15T17:31:42-05:00,https://stripe.com/jobs/search?gh_jid=7466921,people_admin,mid_or_unknown,us,False
@@ -471,8 +472,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7832098,"Product Marketing Manager, Portfolio Pricing",,United States,2026-12-15T17:31:41-05:00,https://stripe.com/jobs/search?gh_jid=7832098,marketing_content,senior,us,False
 8233263,"Product Marketing Manager, Revenue suite",,United States,2026-12-15T17:31:41-05:00,https://stripe.com/jobs/search?gh_jid=8233263,marketing_content,senior,us,False
 8331124,"Product Marketing Manager, Subscriptions",,"New York, San Francisco, Seattle, Remote",2026-12-15T17:31:41-05:00,https://stripe.com/jobs/search?gh_jid=8331124,marketing_content,senior,us,False
-8315943,Product Operations Manager,,US Remote,2026-12-15T17:31:49-05:00,https://stripe.com/jobs/search?gh_jid=8315943,product_management,mid_or_unknown,us,False
 8435342,Product Operations Manager,,"NYC, SF, Seattle, US",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8435342,product_management,mid_or_unknown,us,False
+8315943,Product Operations Manager,,US Remote,2026-12-15T17:31:49-05:00,https://stripe.com/jobs/search?gh_jid=8315943,product_management,mid_or_unknown,us,False
 8179341,"Product Sales Development Representative, China Market",,Singapore,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8179341,sales,mid_or_unknown,other,False
 8421263,"Product Strategy & Operations, Crypto S&O",,"New York, NY",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8421263,other,mid_or_unknown,us,False
 8353947,Product Support Manager ,,Dublin,2026-12-15T17:30:31-05:00,https://stripe.com/jobs/search?gh_jid=8353947,other,senior,dublin,False
@@ -491,8 +492,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8465119,"Program Manager, Solutions Architecture (Product Interlock)",,USA,2026-12-15T17:31:53-05:00,https://stripe.com/jobs/search?gh_jid=8465119,other,senior,us,False
 8393866,Real Estate Transactions Manager,,New York,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8393866,other,senior,us,False
 8404120,Recruiting Biz Ops - Business Analyst,,"US-Remote, Chicago, Atlanta",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8404120,people_admin,mid_or_unknown,us,False
-8301264,Recruiting Scheduler,,Singapore,2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8301264,people_admin,mid_or_unknown,other,False
 8351504,Recruiting Scheduler,,Chicago,2026-12-24T07:47:07-05:00,https://stripe.com/jobs/search?gh_jid=8351504,people_admin,mid_or_unknown,us,False
+8301264,Recruiting Scheduler,,Singapore,2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8301264,people_admin,mid_or_unknown,other,False
 7634113,"Regional Field Marketing Manager, EMEA Commercial",,France,2026-12-15T17:30:07-05:00,https://stripe.com/jobs/search?gh_jid=7634113,marketing_content,senior,other,False
 8284589,"Regional Field Marketing Manager, EMEA Platforms",,London,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8284589,marketing_content,senior,uk,False
 8338354,"Regional Product Marketing Manager, Latin America",,Mexico City,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8338354,marketing_content,senior,other,False
@@ -513,8 +514,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8419418,Sales Development Representative (Swedish Fluency),,Dublin,2026-12-15T17:30:35-05:00,https://stripe.com/jobs/search?gh_jid=8419418,sales,mid_or_unknown,dublin,False
 8393428,Sales Development & Vendor Enablement Training Specialist,,Malaysia,2026-12-15T17:30:33-05:00,https://stripe.com/jobs/search?gh_jid=8393428,sales,mid_or_unknown,other,False
 7368924,"Sales Manager, Account Executives - Startups (Grower)",,Chicago,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7368924,sales,senior,us,False
-8326189,"Sales Manager, Billing",,"San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",2026-12-15T17:31:50-05:00,https://stripe.com/jobs/search?gh_jid=8326189,sales,senior,us,False
 8156998,"Sales Manager, Billing",,"New York, San Francisco, Chicago, Seattle",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8156998,sales,senior,us,False
+8326189,"Sales Manager, Billing",,"San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",2026-12-15T17:31:50-05:00,https://stripe.com/jobs/search?gh_jid=8326189,sales,senior,us,False
 8195478,"Sales Manager, CEE",,Dublin,2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8195478,sales,senior,dublin,False
 8176724,"Sales Manager, Enterprise CEE",,Poland OR Romania,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8176724,sales,senior,other,False
 8176726,"Sales Manager, Enterprise, DACH",,Germany ,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8176726,sales,senior,other,False
@@ -534,8 +535,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8462863,Sales Strategy & Operations Business Partner (APAC),,Singapore,2026-12-17T01:51:02-05:00,https://stripe.com/jobs/search?gh_jid=8462863,sales,mid_or_unknown,other,False
 8484847,"Sales Strategy & Operations, Sales Strategy & Operations Analyst",,Dublin ,2026-12-15T17:30:39-05:00,https://stripe.com/jobs/search?gh_jid=8484847,sales,mid_or_unknown,dublin,False
 8175627,Scale Partner Marketing Lead,,"San Francisco, Seattle, New York, Chicago, Atlanta, Remote in the US",2026-12-15T17:31:46-05:00,https://stripe.com/jobs/search?gh_jid=8175627,marketing_content,senior,us,False
-8288879,SDC Recruiter,,Bangalore,2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8288879,people_admin,mid_or_unknown,other,False
 8237526,SDC Recruiter,,Bengaluru,2026-12-15T17:30:24-05:00,https://stripe.com/jobs/search?gh_jid=8237526,people_admin,mid_or_unknown,other,False
+8288879,SDC Recruiter,,Bangalore,2026-12-15T17:30:27-05:00,https://stripe.com/jobs/search?gh_jid=8288879,people_admin,mid_or_unknown,other,False
 8318719,"Second-Line Manager, Enterprise Sales",,London,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8318719,sales,senior,uk,False
 8174984,"Security Engineer, ACE",,"Dublin, Ireland",2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8174984,software_engineering,mid_or_unknown,dublin,False
 8209307,"Security Engineer, Bridge",,Luxembourg,2026-12-15T17:30:23-05:00,https://stripe.com/jobs/search?gh_jid=8209307,software_engineering,mid_or_unknown,other,False
@@ -569,11 +570,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8097801,"Software Engineer, Intern (Summer or Winter)",,Dublin,2026-12-15T17:30:16-05:00,https://stripe.com/jobs/search?gh_jid=8097801,software_engineering,intern,dublin,False
 8231439,"Software Engineer, Metronome Infrastructure",,"Toronto, Vancouver, Canada-Remote",2026-12-15T17:30:24-05:00,https://stripe.com/jobs/search?gh_jid=8231439,software_engineering,mid_or_unknown,remote,False
 7208537,"Software Engineer, Money Movement ",,London,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7208537,software_engineering,mid_or_unknown,uk,False
-8128744,"Software Engineer, New Grad",,"San Francisco, Seattle, New York",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8128744,software_engineering,intern,us,False
 8130881,"Software Engineer, New Grad",,Dublin,2026-12-15T17:30:17-05:00,https://stripe.com/jobs/search?gh_jid=8130881,software_engineering,intern,dublin,False
-8157838,"Software Engineer, New Grad",,Toronto,2026-12-15T17:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8157838,software_engineering,intern,other,False
-8202299,"Software Engineer, New Grad",,Taiwan,2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8202299,software_engineering,intern,other,False
 8130922,"Software Engineer, New Grad",,Bucharest,2026-12-15T17:30:17-05:00,https://stripe.com/jobs/search?gh_jid=8130922,software_engineering,intern,other,False
+8157838,"Software Engineer, New Grad",,Toronto,2026-12-15T17:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8157838,software_engineering,intern,other,False
+8128744,"Software Engineer, New Grad",,"San Francisco, Seattle, New York",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8128744,software_engineering,intern,us,False
+8202299,"Software Engineer, New Grad",,Taiwan,2026-12-15T17:30:22-05:00,https://stripe.com/jobs/search?gh_jid=8202299,software_engineering,intern,other,False
 8130927,"Software Engineer, New Grad - Frontend",,Barcelona,2026-12-15T17:30:17-05:00,https://stripe.com/jobs/search?gh_jid=8130927,software_engineering,intern,other,False
 8185012,"Software Engineer, Payin",,Bengaluru,2026-12-15T17:30:21-05:00,https://stripe.com/jobs/search?gh_jid=8185012,software_engineering,mid_or_unknown,other,False
 8260982,"Software Engineer, Payments",,N/A,2026-12-15T17:30:25-05:00,https://stripe.com/jobs/search?gh_jid=8260982,software_engineering,mid_or_unknown,other,False
@@ -584,7 +585,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8231178,"Software Engineer, Storage Integrations",,Bucharest,2026-12-15T17:30:24-05:00,https://stripe.com/jobs/search?gh_jid=8231178,software_engineering,mid_or_unknown,other,False
 8076626,"Software Engineer, Stripe Tax ",,"Dublin, Ireland",2026-12-15T17:30:15-05:00,https://stripe.com/jobs/search?gh_jid=8076626,software_engineering,mid_or_unknown,dublin,False
 8384567,"Software Engineer, Vulnerability Management",,na,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8384567,software_engineering,mid_or_unknown,other,False
-8089353,"Software Engineer, Vulnerability Management",,US - Remote,2026-12-15T17:31:44-05:00,https://stripe.com/jobs/search?gh_jid=8089353,software_engineering,mid_or_unknown,us,False
 8153331,Software Quality Assurance Engineer,,"Taipei,Taiwan",2026-12-15T17:30:18-05:00,https://stripe.com/jobs/search?gh_jid=8153331,software_engineering,mid_or_unknown,other,False
 8338845,"Solution Architect, Metronome (AI Native)",,Singapore,2026-12-15T17:30:30-05:00,https://stripe.com/jobs/search?gh_jid=8338845,data_ai,mid_or_unknown,other,True
 8325009,Solutions Architect (ANZ) ,,Australia,2026-12-15T17:30:28-05:00,https://stripe.com/jobs/search?gh_jid=8325009,other,mid_or_unknown,other,False
@@ -633,7 +633,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8257354,"Staff Full Stack Software Engineer, Link - Consumer Preference",,"San Francisco, NYC, Seattle",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8257354,software_engineering,senior,us,False
 8148653,"Staff Machine Learning Engineer, Financial Connections",,New York,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8148653,data_ai,senior,us,True
 8243615,"Staff Machine Learning Engineer, Radar",,N/A,2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8243615,data_ai,senior,other,True
-8399913,"Staff Offensive Security Engineer, Proactive threat",,Remote - US,2026-12-15T17:31:51-05:00,https://stripe.com/jobs/search?gh_jid=8399913,software_engineering,senior,us,False
 8432336,Staff Product Designer,,Canada,2026-12-18T13:49:07-05:00,https://stripe.com/jobs/search?gh_jid=8432336,other,senior,other,False
 8268059,"Staff Product Designer, Checkout",,US / Canada,2026-12-15T17:31:48-05:00,https://stripe.com/jobs/search?gh_jid=8268059,other,senior,us,False
 7202630,"Staff Product Designer, Link",,NYC,2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7202630,other,senior,other,False
@@ -655,11 +654,11 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 7901987,"Staff Product Manager, Startup Products",,"NYC, Chicago, Seattle, San Francisco",2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7901987,product_management,senior,us,False
 8124304,"Staff Product Manager, Stripe Tax",,"Dublin, Ireland",2026-12-15T17:30:14-05:00,https://stripe.com/jobs/search?gh_jid=8124304,product_management,senior,dublin,False
 8488861,"Staff Program Manager, Security Business Enablement",,US - National,2026-12-17T08:02:26-05:00,https://stripe.com/jobs/search?gh_jid=8488861,other,senior,us,False
-8356917,"Staff Security Engineer, Abuse Control",,Barcelona,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8356917,software_engineering,senior,other,False
 8174963,"Staff Security Engineer, Abuse Control",,Dublin,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8174963,software_engineering,senior,dublin,False
-8211180,"Staff Security Engineer, Abuse Control",,London,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8211180,software_engineering,senior,uk,False
 8356916,"Staff Security Engineer, Abuse Control",,Berlin,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8356916,software_engineering,senior,other,False
+8211180,"Staff Security Engineer, Abuse Control",,London,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8211180,software_engineering,senior,uk,False
 8356912,"Staff Security Engineer, Abuse Control",,Bucharest,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8356912,software_engineering,senior,other,False
+8356917,"Staff Security Engineer, Abuse Control",,Barcelona,2026-12-15T17:30:20-05:00,https://stripe.com/jobs/search?gh_jid=8356917,software_engineering,senior,other,False
 8417797,"Staff Software Engineer, Batch Compute",,Seattle,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=8417797,software_engineering,senior,us,False
 8293644,"Staff Software Engineer, Code Forge",,"San Francisco, Seattle, US-Remote",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8293644,software_engineering,senior,us,False
 8209967,"Staff Software Engineer, High Availability and Disaster Recovery",,"Seattle, San Francisco, Seattle, New York, Toronto",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8209967,software_engineering,senior,us,False
@@ -669,7 +668,6 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8470904,"Staff Software Engineer, Network Primitives",,"New York, NY",2026-12-23T14:24:28-05:00,https://stripe.com/jobs/search?gh_jid=8470904,software_engineering,senior,us,False
 8287912,"Staff Software Engineer, Radar",,"San Francisco, Seattle",2026-12-15T17:31:49-05:00,https://stripe.com/jobs/search?gh_jid=8287912,software_engineering,senior,us,False
 8112043,"Staff Software Engineer, Risk Data Engineering",,Toronto,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=8112043,data_ai,senior,other,False
-8120494,"Staff Software Engineer, Risk Engineering",,Toronto,2026-12-15T17:30:16-05:00,https://stripe.com/jobs/search?gh_jid=8120494,software_engineering,senior,other,False
 8274582,Staff Software Engineer - Stripe Tax,,Dublin ,2026-12-15T17:30:26-05:00,https://stripe.com/jobs/search?gh_jid=8274582,software_engineering,senior,dublin,False
 8474306,"Staff Software Engineer, Terminal Developer Productivity",,"San Francisco, Seattle",2026-12-15T17:31:53-05:00,https://stripe.com/jobs/search?gh_jid=8474306,software_engineering,senior,us,False
 8501360,"Staff Software Engineer, Transactional Databases",,Seattle,2026-12-18T12:50:50-05:00,https://stripe.com/jobs/search?gh_jid=8501360,software_engineering,senior,us,False
@@ -707,10 +705,10 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8154525,Technical Recruiter (Fixed Term Contract),,"SF, SEA, NYC, CHI, ATL",2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8154525,people_admin,mid_or_unknown,other,False
 8163183,Technical Recruiter (Fixed Term Contract),,TOR,2026-12-15T17:31:45-05:00,https://stripe.com/jobs/search?gh_jid=8163183,people_admin,mid_or_unknown,other,False
 8404144,"Technical Recruiter, OpenRouter (Fixed Term)",,"SF, NYC, CHI, US-Remote",2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8404144,people_admin,mid_or_unknown,us,False
+8368656,Technical Solutions Engineer,,Singapore,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8368656,software_engineering,mid_or_unknown,other,False
 7377101,Technical Solutions Engineer,,"Seattle, WA, Remote-US",2026-12-21T12:41:52-05:00,https://stripe.com/jobs/search?gh_jid=7377101,software_engineering,mid_or_unknown,us,False
 7917880,Technical Solutions Engineer,,Remote - US,2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7917880,software_engineering,mid_or_unknown,us,False
 7919030,Technical Solutions Engineer,,"Chicago, IL, Seattle, WA",2026-12-15T17:31:43-05:00,https://stripe.com/jobs/search?gh_jid=7919030,software_engineering,mid_or_unknown,us,False
-8368656,Technical Solutions Engineer,,Singapore,2026-12-15T17:30:32-05:00,https://stripe.com/jobs/search?gh_jid=8368656,software_engineering,mid_or_unknown,other,False
 7718947,"Tech Operations Associate, New Grad (Mexico)",,"Mexico City, Mexico",2026-12-15T17:30:07-05:00,https://stripe.com/jobs/search?gh_jid=7718947,other,intern,other,False
 8415328,Third Party Risk Program Manager,,New York OR San Francisco OR Chicago OR Seattle OR Toronto,2026-12-15T17:31:52-05:00,https://stripe.com/jobs/search?gh_jid=8415328,other,senior,us,False
 8203220,Transaction Fraud Architect,,"SF-HQ, Chicago, New York, US-Remote",2026-12-15T17:31:47-05:00,https://stripe.com/jobs/search?gh_jid=8203220,other,mid_or_unknown,us,False
