@@ -292,3 +292,4 @@ transaction_date,filed,company,ticker,insider,role,code,shares,price,value_usd,a
 2026-12-22,2026-12-23,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,6194,128.4821,795818,0001666120-26-000061,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml
 2026-12-22,2026-12-23,Atlassian,TEAM,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",P,800,129.4846,103587,0001666120-26-000061,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml
 2026-12-23,2026-12-28,TSMC,TSM,Yuan Lipen,VP,P,1000,64.46,64459,0001046179-26-000886,https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/wk-form4_1798455682.xml
+2026-11-17,2026-11-20,Schneider Electric,SU,Jackow François,"Administrateur (director)",P,750,240.13,,rns:abcbourse-FR0000121972-20261120,https://www.abcbourse.com/marches/transactions_dirigeants/FR0000121972p

@@ -939,13 +939,13 @@
 "key": "hy_spread|2026-12-25",
 "id": "hy_spread",
 "date": "2026-12-25",
-"value": 3.55
+"value": 3.53
 },
 {
-"key": "hy_spread|2026-12-23|last",
+"key": "hy_spread|2026-12-24|last",
 "id": "hy_spread",
-"date": "2026-12-23",
-"value": 3.55
+"date": "2026-12-24",
+"value": 3.53
 },
 {
 "key": "curve_10y2y|2023-01-06",
@@ -9717,13 +9717,13 @@
 "key": "vix|2026-12-25",
 "id": "vix",
 "date": "2026-12-25",
-"value": 15.68
+"value": 14.82
 },
 {
-"key": "vix|2026-12-23|last",
+"key": "vix|2026-12-24|last",
 "id": "vix",
-"date": "2026-12-23",
-"value": 15.68
+"date": "2026-12-24",
+"value": 14.82
 },
 {
 "key": "margin_debt_yoy|2026-10-02",

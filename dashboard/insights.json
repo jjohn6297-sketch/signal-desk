@@ -1,5 +1,45 @@
 [
 {
+"key": "2026-12-29-1",
+"date": "2026-12-29",
+"kind": "daily",
+"title": "29 December 2026",
+"rank": 1,
+"text": "Two new forecasts on the December FOMC minutes (out 30 Dec, 14:00 ET, [Fed calendar](https://www.federalreserve.gov/newsevents/2026-december.htm)). EV-20261230-FOMC-1: 91.2% (raw 85%) that \"many\", \"most\" or \"almost all\" participants see further hikes as likely appropriate. EV-20261230-FOMC-2: 73.2% (raw 60%) that at least one participant favoured or could have supported more than 25bp. Basis: the 8-9 Dec hike to 4.00-4.25% was unanimous, 17 of 18 participants project more hikes in 2027, and Waller argued for 50bp beforehand ([Newsquawk](https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est)). Newsquawk put a January hike at about 85% priced on 24 Dec."
+},
+{
+"key": "2026-12-29-2",
+"date": "2026-12-29",
+"kind": "daily",
+"title": "29 December 2026",
+"rank": 2,
+"text": "Chip export package: no new statement found since 27 Dec. Traverse, citing Congress.gov, puts presentment on 21 Dec, the tenth day on 1 Jan and enactment without signature likely dated 2 Jan; it calls a pocket veto weak but not impossible ([Traverse](https://traverseintel.com/analysis/s-6088-pocket-veto-119th-congress-export-controls-bill)). This differs from the 22 Dec presentment date used yesterday but leaves the result inside both forecasts' window. EV-20261222-CHIP-2 (69%) and EV-20261228-CHIP-1 (91.2%) stand as written."
+},
+{
+"key": "2026-12-29-3",
+"date": "2026-12-29",
+"kind": "daily",
+"title": "29 December 2026",
+"rank": 3,
+"text": "No forecasts due or resolved and no action cards. No kill criterion hit; conviction unchanged on every thesis. Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
+},
+{
+"key": "2026-12-29-4",
+"date": "2026-12-29",
+"kind": "daily",
+"title": "29 December 2026",
+"rank": 4,
+"text": "Weekly European director-dealing check: nothing in 14-29 Dec for Hays, RELX, TP or Schneider. One earlier purchase was missing from the log and is now added: Schneider director François Jackow bought 750 shares at €240.13 on 17 Nov ([ABC Bourse](https://www.abcbourse.com/marches/transactions_dirigeants/FR0000121972p)); value in USD left blank. Siemens Energy's page could not be read."
+},
+{
+"key": "2026-12-29-5",
+"date": "2026-12-29",
+"kind": "daily",
+"title": "29 December 2026",
+"rank": 5,
+"text": "Regime still risk-on; 10-year 5.02% (22 Dec), VIX 14.82 (24 Dec). Today's GitHub snapshot had not landed when this run started, so the dashboard carries the 27 Dec snapshot. No comments or edits from you on the docs."
+},
+{
 "key": "2026-12-28-1",
 "date": "2026-12-28",
 "kind": "daily",
@@ -166,54 +206,6 @@
 "title": "23 December 2026",
 "rank": 5,
 "text": "This run's commit could not be pushed to GitHub: auto mode blocked the push."
-},
-{
-"key": "2026-12-22-1",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 1,
-"text": "Resolved: the House passed the AI chip export package 331-0 under suspension on 21 Dec, so EV-20261221-CHIP-1 (91.2%) hit, Brier 0.008. The package (Export Controls Modernization Act, combining the AI OVERWATCH, MATCH and Chip Security acts) now goes to the President. Source is press reporting; no House Clerk roll call or congress.gov page was found ([ABC News](https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252), [Clash Report](https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7))."
-},
-{
-"key": "2026-12-22-2",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 2,
-"text": "New forecast: the package becomes law by 3 Jan 2027, raw 55%, calibrated 69% (EV-20261222-CHIP-2). The White House has not said whether it will sign, officials told Semafor parts go too far, and with Congress out until the 119th Congress ends on 3 Jan, an unsigned bill would likely die by pocket veto ([The Next Web](https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump), [Mish Talk](https://mishtalk.com/economics/house-votes-331-0-to-restrict-chip-exports-will-trump-sign-or-veto/)). Signature would keep Nvidia's China data-centre sales near zero, and the MATCH Act part is a risk for ASML."
-},
-{
-"key": "2026-12-22-3",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 3,
-"text": "Scores: overall Brier 0.164 on 109 resolved (was 0.166 on 108). Recalibration unchanged at k 1.00, b 0.60."
-},
-{
-"key": "2026-12-22-4",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 4,
-"text": "The Hays notice that could not be read yesterday is a dividend reinvestment by CFO James Hilton and his wife on 2 Dec: 118 shares at 79.675p, about £94. Not a discretionary purchase, so not logged as one ([Investegate](https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9910323))."
-},
-{
-"key": "2026-12-22-5",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 5,
-"text": "No action cards, no kill criterion hit, conviction unchanged on every thesis, no comments or edits from you on the docs. US core PCE and the third Q3 GDP estimate (23 Dec) are again not forecast, pending the weekly review's open question on macro releases."
-},
-{
-"key": "2026-12-22-6",
-"date": "2026-12-22",
-"kind": "daily",
-"title": "22 December 2026",
-"rank": 6,
-"text": "Today's GitHub snapshot had not reached the repository when this run started at 09:37 Dublin, so career-board, Hiring Lab and FRED series on the dashboard are as of 21 Dec."
 },
 {
 "key": "2026-52-1",
