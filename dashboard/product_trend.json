@@ -547,5 +547,23 @@
 "pm_share": 0.0329,
 "pm_ai_share": 0.1311,
 "pm_ireland": 19
+},
+{
+"date": "2026-12-29",
+"boards": 31,
+"all_open": 8094,
+"pm_open": 267,
+"pm_share": 0.033,
+"pm_ai_share": 0.1311,
+"pm_ireland": 19
+},
+{
+"date": "2026-12-30",
+"boards": 31,
+"all_open": 8115,
+"pm_open": 267,
+"pm_share": 0.0329,
+"pm_ai_share": 0.1311,
+"pm_ireland": 19
 }
 ]

@@ -1,12 +1,12 @@
 [
 {
-"as_of": "2026-12-29",
-"total": 131,
+"as_of": "2026-12-31",
+"total": 133,
 "open": 20,
-"resolved": 109,
+"resolved": 111,
 "void": 2,
-"hits": 90,
-"brier_system": 0.1645,
+"hits": 92,
+"brier_system": 0.1622,
 "n_override": 0,
 "brier_override": null,
 "brier_system_same": null,

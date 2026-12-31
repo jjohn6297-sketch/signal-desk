@@ -1,6 +1,71 @@
 [
 {
-"key": "0001046179-26-000886|180",
+"key": "0001666120-26-000064|185",
+"transaction_date": "2026-12-28",
+"filed": "2026-12-29",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 6263,
+"price": 128.0595,
+"value_usd": 802036,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000064/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000064|186",
+"transaction_date": "2026-12-28",
+"filed": "2026-12-29",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 5337,
+"price": 127.3838,
+"value_usd": 679847,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000064/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000064|187",
+"transaction_date": "2026-12-28",
+"filed": "2026-12-29",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 1800,
+"price": 126.4231,
+"value_usd": 227561,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000064/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000063|183",
+"transaction_date": "2026-12-24",
+"filed": "2026-12-28",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 8487,
+"price": 128.1992,
+"value_usd": 1088026,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000063/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000063|184",
+"transaction_date": "2026-12-24",
+"filed": "2026-12-28",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 4818,
+"price": 128.7706,
+"value_usd": 620416,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000063/primarydocument.xml"
+},
+{
+"key": "0001046179-26-000886|179",
 "transaction_date": "2026-12-23",
 "filed": "2026-12-28",
 "company": "TSMC",
@@ -13,7 +78,46 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/wk-form4_1798455682.xml"
 },
 {
-"key": "0001046179-26-000883|176",
+"key": "0001666120-26-000062|180",
+"transaction_date": "2026-12-23",
+"filed": "2026-12-28",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 1500,
+"price": 126.628,
+"value_usd": 189942,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000062/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000062|181",
+"transaction_date": "2026-12-23",
+"filed": "2026-12-28",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 5157,
+"price": 125.8073,
+"value_usd": 648788,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000062/primarydocument.xml"
+},
+{
+"key": "0001666120-26-000062|182",
+"transaction_date": "2026-12-23",
+"filed": "2026-12-28",
+"company": "Atlassian",
+"ticker": "TEAM",
+"insider": "Cannon-Brookes Michael",
+"role": "Director, CEO, Co-Founder, 10% owner",
+"shares": 6743,
+"price": 125.0414,
+"value_usd": 843154,
+"source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000062/primarydocument.xml"
+},
+{
+"key": "0001046179-26-000883|175",
 "transaction_date": "2026-12-22",
 "filed": "2026-12-23",
 "company": "TSMC",
@@ -26,7 +130,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/wk-form4_1798023635.xml"
 },
 {
-"key": "0001666120-26-000061|177",
+"key": "0001666120-26-000061|176",
 "transaction_date": "2026-12-22",
 "filed": "2026-12-23",
 "company": "Atlassian",
@@ -39,7 +143,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000061|178",
+"key": "0001666120-26-000061|177",
 "transaction_date": "2026-12-22",
 "filed": "2026-12-23",
 "company": "Atlassian",
@@ -52,7 +156,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000061|179",
+"key": "0001666120-26-000061|178",
 "transaction_date": "2026-12-22",
 "filed": "2026-12-23",
 "company": "Atlassian",
@@ -65,7 +169,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000060|172",
+"key": "0001666120-26-000060|171",
 "transaction_date": "2026-12-21",
 "filed": "2026-12-22",
 "company": "Atlassian",
@@ -78,7 +182,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000060/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000060|173",
+"key": "0001666120-26-000060|172",
 "transaction_date": "2026-12-21",
 "filed": "2026-12-22",
 "company": "Atlassian",
@@ -91,7 +195,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000060/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000060|174",
+"key": "0001666120-26-000060|173",
 "transaction_date": "2026-12-21",
 "filed": "2026-12-22",
 "company": "Atlassian",
@@ -104,7 +208,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000060/primarydocument.xml"
 },
 {
-"key": "0001046179-26-000882|175",
+"key": "0001046179-26-000882|174",
 "transaction_date": "2026-12-21",
 "filed": "2026-12-23",
 "company": "TSMC",
@@ -117,7 +221,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/wk-form4_1798023628.xml"
 },
 {
-"key": "0001666120-26-000059|164",
+"key": "0001666120-26-000059|163",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -130,7 +234,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|165",
+"key": "0001666120-26-000059|164",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -143,7 +247,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|166",
+"key": "0001666120-26-000059|165",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -156,7 +260,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|167",
+"key": "0001666120-26-000059|166",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -169,7 +273,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|168",
+"key": "0001666120-26-000059|167",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -182,7 +286,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|169",
+"key": "0001666120-26-000059|168",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -195,7 +299,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|170",
+"key": "0001666120-26-000059|169",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -208,7 +312,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000059|171",
+"key": "0001666120-26-000059|170",
 "transaction_date": "2026-12-18",
 "filed": "2026-12-21",
 "company": "Atlassian",
@@ -221,7 +325,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|158",
+"key": "0001666120-26-000058|157",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -234,7 +338,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|159",
+"key": "0001666120-26-000058|158",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -247,7 +351,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|160",
+"key": "0001666120-26-000058|159",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -260,7 +364,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|161",
+"key": "0001666120-26-000058|160",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -273,7 +377,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|162",
+"key": "0001666120-26-000058|161",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -286,7 +390,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000058|163",
+"key": "0001666120-26-000058|162",
 "transaction_date": "2026-12-17",
 "filed": "2026-12-18",
 "company": "Atlassian",
@@ -299,7 +403,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000057|153",
+"key": "0001666120-26-000057|152",
 "transaction_date": "2026-12-16",
 "filed": "2026-12-17",
 "company": "Atlassian",
@@ -312,7 +416,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000057/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000057|154",
+"key": "0001666120-26-000057|153",
 "transaction_date": "2026-12-16",
 "filed": "2026-12-17",
 "company": "Atlassian",
@@ -325,7 +429,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000057/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000057|155",
+"key": "0001666120-26-000057|154",
 "transaction_date": "2026-12-16",
 "filed": "2026-12-17",
 "company": "Atlassian",
@@ -338,7 +442,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000057/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000057|156",
+"key": "0001666120-26-000057|155",
 "transaction_date": "2026-12-16",
 "filed": "2026-12-17",
 "company": "Atlassian",
@@ -351,7 +455,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000057/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000057|157",
+"key": "0001666120-26-000057|156",
 "transaction_date": "2026-12-16",
 "filed": "2026-12-17",
 "company": "Atlassian",
@@ -364,7 +468,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000057/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000056|149",
+"key": "0001666120-26-000056|148",
 "transaction_date": "2026-12-15",
 "filed": "2026-12-16",
 "company": "Atlassian",
@@ -377,7 +481,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000056|150",
+"key": "0001666120-26-000056|149",
 "transaction_date": "2026-12-15",
 "filed": "2026-12-16",
 "company": "Atlassian",
@@ -390,7 +494,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000056|151",
+"key": "0001666120-26-000056|150",
 "transaction_date": "2026-12-15",
 "filed": "2026-12-16",
 "company": "Atlassian",
@@ -403,7 +507,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000056|152",
+"key": "0001666120-26-000056|151",
 "transaction_date": "2026-12-15",
 "filed": "2026-12-16",
 "company": "Atlassian",
@@ -416,7 +520,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000055|144",
+"key": "0001666120-26-000055|143",
 "transaction_date": "2026-12-14",
 "filed": "2026-12-15",
 "company": "Atlassian",
@@ -429,7 +533,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000055|145",
+"key": "0001666120-26-000055|144",
 "transaction_date": "2026-12-14",
 "filed": "2026-12-15",
 "company": "Atlassian",
@@ -442,7 +546,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000055|146",
+"key": "0001666120-26-000055|145",
 "transaction_date": "2026-12-14",
 "filed": "2026-12-15",
 "company": "Atlassian",
@@ -455,7 +559,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000055|147",
+"key": "0001666120-26-000055|146",
 "transaction_date": "2026-12-14",
 "filed": "2026-12-15",
 "company": "Atlassian",
@@ -468,7 +572,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000055|148",
+"key": "0001666120-26-000055|147",
 "transaction_date": "2026-12-14",
 "filed": "2026-12-15",
 "company": "Atlassian",
@@ -481,7 +585,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|135",
+"key": "0001666120-26-000054|134",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -494,7 +598,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|136",
+"key": "0001666120-26-000054|135",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -507,7 +611,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|137",
+"key": "0001666120-26-000054|136",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -520,7 +624,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|138",
+"key": "0001666120-26-000054|137",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -533,7 +637,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|139",
+"key": "0001666120-26-000054|138",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -546,7 +650,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000054|140",
+"key": "0001666120-26-000054|139",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-14",
 "company": "Atlassian",
@@ -559,7 +663,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
 },
 {
-"key": "0001628280-26-079346|141",
+"key": "0001628280-26-079346|140",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-15",
 "company": "GE Vernova",
@@ -572,7 +676,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/wk-form4_1797371438.xml"
 },
 {
-"key": "0001628280-26-079346|142",
+"key": "0001628280-26-079346|141",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-15",
 "company": "GE Vernova",
@@ -585,7 +689,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/wk-form4_1797371438.xml"
 },
 {
-"key": "0001628280-26-079346|143",
+"key": "0001628280-26-079346|142",
 "transaction_date": "2026-12-11",
 "filed": "2026-12-15",
 "company": "GE Vernova",
@@ -598,7 +702,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/wk-form4_1797371438.xml"
 },
 {
-"key": "0001666120-26-000053|128",
+"key": "0001666120-26-000053|127",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -611,7 +715,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|129",
+"key": "0001666120-26-000053|128",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -624,7 +728,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|130",
+"key": "0001666120-26-000053|129",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -637,7 +741,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|131",
+"key": "0001666120-26-000053|130",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -650,7 +754,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|132",
+"key": "0001666120-26-000053|131",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -663,7 +767,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|133",
+"key": "0001666120-26-000053|132",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -676,7 +780,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000053|134",
+"key": "0001666120-26-000053|133",
 "transaction_date": "2026-12-10",
 "filed": "2026-12-11",
 "company": "Atlassian",
@@ -689,7 +793,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|121",
+"key": "0001666120-26-000052|120",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -702,7 +806,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|122",
+"key": "0001666120-26-000052|121",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -715,7 +819,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|123",
+"key": "0001666120-26-000052|122",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -728,7 +832,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|124",
+"key": "0001666120-26-000052|123",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -741,7 +845,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|125",
+"key": "0001666120-26-000052|124",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -754,7 +858,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|126",
+"key": "0001666120-26-000052|125",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -767,7 +871,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000052|127",
+"key": "0001666120-26-000052|126",
 "transaction_date": "2026-12-09",
 "filed": "2026-12-10",
 "company": "Atlassian",
@@ -780,7 +884,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000052/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|115",
+"key": "0001666120-26-000051|114",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -793,7 +897,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|116",
+"key": "0001666120-26-000051|115",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -806,7 +910,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|117",
+"key": "0001666120-26-000051|116",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -819,7 +923,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|118",
+"key": "0001666120-26-000051|117",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -832,7 +936,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|119",
+"key": "0001666120-26-000051|118",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -845,7 +949,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000051|120",
+"key": "0001666120-26-000051|119",
 "transaction_date": "2026-12-08",
 "filed": "2026-12-09",
 "company": "Atlassian",
@@ -858,7 +962,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|108",
+"key": "0001666120-26-000050|107",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -871,7 +975,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|109",
+"key": "0001666120-26-000050|108",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -884,7 +988,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|110",
+"key": "0001666120-26-000050|109",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -897,7 +1001,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|111",
+"key": "0001666120-26-000050|110",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -910,7 +1014,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|112",
+"key": "0001666120-26-000050|111",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -923,7 +1027,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|113",
+"key": "0001666120-26-000050|112",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -936,7 +1040,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000050|114",
+"key": "0001666120-26-000050|113",
 "transaction_date": "2026-12-07",
 "filed": "2026-12-08",
 "company": "Atlassian",
@@ -949,7 +1053,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000050/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|100",
+"key": "0001666120-26-000049|99",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -962,7 +1066,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|101",
+"key": "0001666120-26-000049|100",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -975,7 +1079,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|102",
+"key": "0001666120-26-000049|101",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -988,7 +1092,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|103",
+"key": "0001666120-26-000049|102",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -1001,7 +1105,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|104",
+"key": "0001666120-26-000049|103",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -1014,7 +1118,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|105",
+"key": "0001666120-26-000049|104",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -1027,7 +1131,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|106",
+"key": "0001666120-26-000049|105",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -1040,7 +1144,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000049|107",
+"key": "0001666120-26-000049|106",
 "transaction_date": "2026-12-04",
 "filed": "2026-12-07",
 "company": "Atlassian",
@@ -1053,7 +1157,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000049/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000048|95",
+"key": "0001666120-26-000048|94",
 "transaction_date": "2026-12-03",
 "filed": "2026-12-04",
 "company": "Atlassian",
@@ -1066,7 +1170,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000048|96",
+"key": "0001666120-26-000048|95",
 "transaction_date": "2026-12-03",
 "filed": "2026-12-04",
 "company": "Atlassian",
@@ -1079,7 +1183,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000048|97",
+"key": "0001666120-26-000048|96",
 "transaction_date": "2026-12-03",
 "filed": "2026-12-04",
 "company": "Atlassian",
@@ -1092,7 +1196,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000048|98",
+"key": "0001666120-26-000048|97",
 "transaction_date": "2026-12-03",
 "filed": "2026-12-04",
 "company": "Atlassian",
@@ -1105,7 +1209,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000048|99",
+"key": "0001666120-26-000048|98",
 "transaction_date": "2026-12-03",
 "filed": "2026-12-04",
 "company": "Atlassian",
@@ -1118,7 +1222,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000047|90",
+"key": "0001666120-26-000047|89",
 "transaction_date": "2026-12-02",
 "filed": "2026-12-03",
 "company": "Atlassian",
@@ -1131,7 +1235,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000047/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000047|91",
+"key": "0001666120-26-000047|90",
 "transaction_date": "2026-12-02",
 "filed": "2026-12-03",
 "company": "Atlassian",
@@ -1144,7 +1248,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000047/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000047|92",
+"key": "0001666120-26-000047|91",
 "transaction_date": "2026-12-02",
 "filed": "2026-12-03",
 "company": "Atlassian",
@@ -1157,7 +1261,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000047/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000047|93",
+"key": "0001666120-26-000047|92",
 "transaction_date": "2026-12-02",
 "filed": "2026-12-03",
 "company": "Atlassian",
@@ -1170,7 +1274,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000047/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000047|94",
+"key": "0001666120-26-000047|93",
 "transaction_date": "2026-12-02",
 "filed": "2026-12-03",
 "company": "Atlassian",
@@ -1183,7 +1287,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000047/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000046|87",
+"key": "0001666120-26-000046|86",
 "transaction_date": "2026-12-01",
 "filed": "2026-12-02",
 "company": "Atlassian",
@@ -1196,7 +1300,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000046/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000046|88",
+"key": "0001666120-26-000046|87",
 "transaction_date": "2026-12-01",
 "filed": "2026-12-02",
 "company": "Atlassian",
@@ -1209,7 +1313,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000046/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000046|89",
+"key": "0001666120-26-000046|88",
 "transaction_date": "2026-12-01",
 "filed": "2026-12-02",
 "company": "Atlassian",
@@ -1222,7 +1326,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000046/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000045|83",
+"key": "0001666120-26-000045|82",
 "transaction_date": "2026-11-30",
 "filed": "2026-12-01",
 "company": "Atlassian",
@@ -1235,7 +1339,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000045|84",
+"key": "0001666120-26-000045|83",
 "transaction_date": "2026-11-30",
 "filed": "2026-12-01",
 "company": "Atlassian",
@@ -1248,7 +1352,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000045|85",
+"key": "0001666120-26-000045|84",
 "transaction_date": "2026-11-30",
 "filed": "2026-12-01",
 "company": "Atlassian",
@@ -1261,7 +1365,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000045|86",
+"key": "0001666120-26-000045|85",
 "transaction_date": "2026-11-30",
 "filed": "2026-12-01",
 "company": "Atlassian",
@@ -1274,7 +1378,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|77",
+"key": "0001666120-26-000044|76",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1287,7 +1391,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|78",
+"key": "0001666120-26-000044|77",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1300,7 +1404,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|79",
+"key": "0001666120-26-000044|78",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1313,7 +1417,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|80",
+"key": "0001666120-26-000044|79",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1326,7 +1430,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|81",
+"key": "0001666120-26-000044|80",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1339,7 +1443,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000044|82",
+"key": "0001666120-26-000044|81",
 "transaction_date": "2026-11-27",
 "filed": "2026-11-30",
 "company": "Atlassian",
@@ -1352,7 +1456,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|67",
+"key": "0001666120-26-000043|66",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1365,7 +1469,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|68",
+"key": "0001666120-26-000043|67",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1378,7 +1482,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|69",
+"key": "0001666120-26-000043|68",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1391,7 +1495,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|70",
+"key": "0001666120-26-000043|69",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1404,7 +1508,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|71",
+"key": "0001666120-26-000043|70",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1417,7 +1521,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|72",
+"key": "0001666120-26-000043|71",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1430,7 +1534,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|73",
+"key": "0001666120-26-000043|72",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1443,7 +1547,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|74",
+"key": "0001666120-26-000043|73",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1456,7 +1560,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000043|75",
+"key": "0001666120-26-000043|74",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1469,7 +1573,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/primarydocument.xml"
 },
 {
-"key": "0001104659-26-132815|76",
+"key": "0001104659-26-132815|75",
 "transaction_date": "2026-11-25",
 "filed": "2026-11-30",
 "company": "Eaton",
@@ -1482,7 +1586,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
 },
 {
-"key": "0001666120-26-000042|60",
+"key": "0001666120-26-000042|59",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1495,7 +1599,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|61",
+"key": "0001666120-26-000042|60",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1508,7 +1612,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|62",
+"key": "0001666120-26-000042|61",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1521,7 +1625,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|63",
+"key": "0001666120-26-000042|62",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1534,7 +1638,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|64",
+"key": "0001666120-26-000042|63",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1547,7 +1651,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|65",
+"key": "0001666120-26-000042|64",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1560,7 +1664,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000042|66",
+"key": "0001666120-26-000042|65",
 "transaction_date": "2026-11-24",
 "filed": "2026-11-25",
 "company": "Atlassian",
@@ -1573,7 +1677,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000041|55",
+"key": "0001666120-26-000041|54",
 "transaction_date": "2026-11-23",
 "filed": "2026-11-24",
 "company": "Atlassian",
@@ -1586,7 +1690,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000041/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000041|56",
+"key": "0001666120-26-000041|55",
 "transaction_date": "2026-11-23",
 "filed": "2026-11-24",
 "company": "Atlassian",
@@ -1599,7 +1703,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000041/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000041|57",
+"key": "0001666120-26-000041|56",
 "transaction_date": "2026-11-23",
 "filed": "2026-11-24",
 "company": "Atlassian",
@@ -1612,7 +1716,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000041/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000041|58",
+"key": "0001666120-26-000041|57",
 "transaction_date": "2026-11-23",
 "filed": "2026-11-24",
 "company": "Atlassian",
@@ -1625,7 +1729,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000041/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000041|59",
+"key": "0001666120-26-000041|58",
 "transaction_date": "2026-11-23",
 "filed": "2026-11-24",
 "company": "Atlassian",
@@ -1638,7 +1742,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000041/primarydocument.xml"
 },
 {
-"key": "0002114032-26-000002|44",
+"key": "0002114032-26-000002|43",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-20",
 "company": "TSMC",
@@ -1651,7 +1755,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000211403226000002/wk-form4_1795172790.xml"
 },
 {
-"key": "0002114032-26-000002|45",
+"key": "0002114032-26-000002|44",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-20",
 "company": "TSMC",
@@ -1664,7 +1768,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000211403226000002/wk-form4_1795172790.xml"
 },
 {
-"key": "0001104659-26-131074|46",
+"key": "0001104659-26-131074|45",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Eaton",
@@ -1677,7 +1781,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131074/tm2630470-1_4seq1.xml"
 },
 {
-"key": "0001104659-26-131076|47",
+"key": "0001104659-26-131076|46",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Eaton",
@@ -1690,7 +1794,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131076/tm2630470-2_4seq1.xml"
 },
 {
-"key": "0001666120-26-000040|48",
+"key": "0001666120-26-000040|47",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1703,7 +1807,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|49",
+"key": "0001666120-26-000040|48",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1716,7 +1820,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|50",
+"key": "0001666120-26-000040|49",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1729,7 +1833,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|51",
+"key": "0001666120-26-000040|50",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1742,7 +1846,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|52",
+"key": "0001666120-26-000040|51",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1755,7 +1859,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|53",
+"key": "0001666120-26-000040|52",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1768,7 +1872,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000040|54",
+"key": "0001666120-26-000040|53",
 "transaction_date": "2026-11-20",
 "filed": "2026-11-23",
 "company": "Atlassian",
@@ -1781,7 +1885,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000040/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|37",
+"key": "0001666120-26-000039|36",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1794,7 +1898,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|38",
+"key": "0001666120-26-000039|37",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1807,7 +1911,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|39",
+"key": "0001666120-26-000039|38",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1820,7 +1924,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|40",
+"key": "0001666120-26-000039|39",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1833,7 +1937,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|41",
+"key": "0001666120-26-000039|40",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1846,7 +1950,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|42",
+"key": "0001666120-26-000039|41",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1859,7 +1963,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000039|43",
+"key": "0001666120-26-000039|42",
 "transaction_date": "2026-11-19",
 "filed": "2026-11-20",
 "company": "Atlassian",
@@ -1872,7 +1976,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000039/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|30",
+"key": "0001666120-26-000038|29",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1885,7 +1989,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|31",
+"key": "0001666120-26-000038|30",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1898,7 +2002,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|32",
+"key": "0001666120-26-000038|31",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1911,7 +2015,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|33",
+"key": "0001666120-26-000038|32",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1924,7 +2028,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|34",
+"key": "0001666120-26-000038|33",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1937,7 +2041,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|35",
+"key": "0001666120-26-000038|34",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1950,7 +2054,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000038|36",
+"key": "0001666120-26-000038|35",
 "transaction_date": "2026-11-18",
 "filed": "2026-11-19",
 "company": "Atlassian",
@@ -1963,7 +2067,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000038/primarydocument.xml"
 },
 {
-"key": "0001046179-26-000803|23",
+"key": "0001046179-26-000803|22",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "TSMC",
@@ -1976,7 +2080,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000803/wk-form4_1794999834.xml"
 },
 {
-"key": "0001666120-26-000037|24",
+"key": "0001666120-26-000037|23",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -1989,7 +2093,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000037|25",
+"key": "0001666120-26-000037|24",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -2002,7 +2106,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000037|26",
+"key": "0001666120-26-000037|25",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -2015,7 +2119,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000037|27",
+"key": "0001666120-26-000037|26",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -2028,7 +2132,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000037|28",
+"key": "0001666120-26-000037|27",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -2041,7 +2145,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000037|29",
+"key": "0001666120-26-000037|28",
 "transaction_date": "2026-11-17",
 "filed": "2026-11-18",
 "company": "Atlassian",
@@ -2054,7 +2158,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000037/primarydocument.xml"
 },
 {
-"key": "0001104659-26-129065|17",
+"key": "0001104659-26-129065|16",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Eaton",
@@ -2067,7 +2171,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129065/tm2630058-1_4seq1.xml"
 },
 {
-"key": "0001104659-26-129068|18",
+"key": "0001104659-26-129068|17",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Eaton",
@@ -2080,7 +2184,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129068/tm2630058-2_4seq1.xml"
 },
 {
-"key": "0001666120-26-000036|19",
+"key": "0001666120-26-000036|18",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Atlassian",
@@ -2093,7 +2197,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000036/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000036|20",
+"key": "0001666120-26-000036|19",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Atlassian",
@@ -2106,7 +2210,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000036/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000036|21",
+"key": "0001666120-26-000036|20",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Atlassian",
@@ -2119,7 +2223,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000036/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000036|22",
+"key": "0001666120-26-000036|21",
 "transaction_date": "2026-11-16",
 "filed": "2026-11-17",
 "company": "Atlassian",
@@ -2132,7 +2236,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000036/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000035|12",
+"key": "0001666120-26-000035|11",
 "transaction_date": "2026-11-13",
 "filed": "2026-11-16",
 "company": "Atlassian",
@@ -2145,7 +2249,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000035/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000035|13",
+"key": "0001666120-26-000035|12",
 "transaction_date": "2026-11-13",
 "filed": "2026-11-16",
 "company": "Atlassian",
@@ -2158,7 +2262,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000035/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000035|14",
+"key": "0001666120-26-000035|13",
 "transaction_date": "2026-11-13",
 "filed": "2026-11-16",
 "company": "Atlassian",
@@ -2171,7 +2275,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000035/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000035|15",
+"key": "0001666120-26-000035|14",
 "transaction_date": "2026-11-13",
 "filed": "2026-11-16",
 "company": "Atlassian",
@@ -2184,7 +2288,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000035/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000035|16",
+"key": "0001666120-26-000035|15",
 "transaction_date": "2026-11-13",
 "filed": "2026-11-16",
 "company": "Atlassian",
@@ -2197,7 +2301,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000035/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000034|7",
+"key": "0001666120-26-000034|6",
 "transaction_date": "2026-11-12",
 "filed": "2026-11-13",
 "company": "Atlassian",
@@ -2210,7 +2314,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000034/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000034|8",
+"key": "0001666120-26-000034|7",
 "transaction_date": "2026-11-12",
 "filed": "2026-11-13",
 "company": "Atlassian",
@@ -2223,7 +2327,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000034/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000034|9",
+"key": "0001666120-26-000034|8",
 "transaction_date": "2026-11-12",
 "filed": "2026-11-13",
 "company": "Atlassian",
@@ -2236,7 +2340,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000034/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000034|10",
+"key": "0001666120-26-000034|9",
 "transaction_date": "2026-11-12",
 "filed": "2026-11-13",
 "company": "Atlassian",
@@ -2249,7 +2353,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000034/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000034|11",
+"key": "0001666120-26-000034|10",
 "transaction_date": "2026-11-12",
 "filed": "2026-11-13",
 "company": "Atlassian",
@@ -2262,7 +2366,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000034/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000033|3",
+"key": "0001666120-26-000033|2",
 "transaction_date": "2026-11-11",
 "filed": "2026-11-12",
 "company": "Atlassian",
@@ -2275,7 +2379,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000033/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000033|4",
+"key": "0001666120-26-000033|3",
 "transaction_date": "2026-11-11",
 "filed": "2026-11-12",
 "company": "Atlassian",
@@ -2288,7 +2392,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000033/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000033|5",
+"key": "0001666120-26-000033|4",
 "transaction_date": "2026-11-11",
 "filed": "2026-11-12",
 "company": "Atlassian",
@@ -2301,7 +2405,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000033/primarydocument.xml"
 },
 {
-"key": "0001666120-26-000033|6",
+"key": "0001666120-26-000033|5",
 "transaction_date": "2026-11-11",
 "filed": "2026-11-12",
 "company": "Atlassian",
@@ -2314,7 +2418,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000033/primarydocument.xml"
 },
 {
-"key": "0001046179-26-000734|2",
+"key": "0001046179-26-000734|1",
 "transaction_date": "2026-11-05",
 "filed": "2026-11-09",
 "company": "TSMC",
@@ -2327,7 +2431,7 @@
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000734/wk-form4_1794222904.xml"
 },
 {
-"key": "0001046179-26-000732|1",
+"key": "0001046179-26-000732|0",
 "transaction_date": "2026-11-01",
 "filed": "2026-11-03",
 "company": "TSMC",
@@ -2338,18 +2442,5 @@
 "price": 71.49,
 "value_usd": 71490,
 "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000732/wk-form4_1793707033.xml"
-},
-{
-"key": "0001513845-26-000145|0",
-"transaction_date": "2026-10-29",
-"filed": "2026-10-30",
-"company": "Nebius Group",
-"ticker": "NBIS",
-"insider": "Grimme Arne",
-"role": "Director",
-"shares": 148,
-"price": 169.42,
-"value_usd": 25074,
-"source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000145/form4.xml"
 }
 ]
