@@ -1,5 +1,117 @@
 [
 {
+"key": "2026-12-31-1",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 1,
+"text": "Two FOMC forecasts resolved, both hits. The 8-9 Dec minutes say \"almost all participants\" judged further increases likely appropriate: EV-20261230-FOMC-1 (91.2%) yes, Brier 0.008. A couple of policymakers saw merit in a 50bp hike before agreeing to 25bp: EV-20261230-FOMC-2 (73.2%) yes, Brier 0.072. The Fed's minutes page could not be read in this run, so both rest on news reports quoting it ([Local12](https://local12.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation), [Nacionale, citing AP](https://www.nacionale.com/en/articles/what-did-fed-minutes-say-today-december-30-more-rate-hikes-2027-stocks-fall)); FOMC-2 rests on one AP-sourced report and should be checked against the minutes."
+},
+{
+"key": "2026-12-31-2",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 2,
+"text": "Market reaction on 30 Dec: S&P 500 down about 1.3%, 10-year about 5.06%, and a January hike about 85% priced (CME via AP, same Nacionale report). The January meeting is 26-27 Jan."
+},
+{
+"key": "2026-12-31-3",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 3,
+"text": "Yesterday's run never reached GitHub (push blocked). Its two forecasts are restored from the Insights log with their 30 Dec made_at: EV-20261231-US-1 (87.9% that claims for the week to 26 Dec are 200,000 or fewer; out today 13:30 Dublin) and EV-20270104-ISM-1 (64.6% that December ISM manufacturing is below 54.0). The ISM release is Tue 5 Jan, not 4 Jan as the id says ([Earnings Whispers](https://www.earningswhispers.com/economic-calendar/20270104))."
+},
+{
+"key": "2026-12-31-4",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 4,
+"text": "Chip export package: no new statement since 27 Dec; it becomes law unsigned on 1 or 2 Jan unless a pocket veto is claimed. EV-20261222-CHIP-2 (69%) and EV-20261228-CHIP-1 (91.2%) resolve by 5 Jan."
+},
+{
+"key": "2026-12-31-5",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 5,
+"text": "No new forecasts: the next seven days hold JOLTS (5 Jan), ADP (6 Jan) and ISM services (7 Jan) with no published consensus, and no watch-list results. Payrolls are on 8 Jan."
+},
+{
+"key": "2026-12-31-6",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 6,
+"text": "Brier 0.162 on 111 resolved (was 0.164 on 109). Recalibration refitted to k 1.05, b 0.60. No action cards, no kill criterion hit, conviction unchanged on every thesis."
+},
+{
+"key": "2026-12-31-7",
+"date": "2026-12-31",
+"kind": "daily",
+"title": "31 December 2026",
+"rank": 7,
+"text": "Regime risk-on; 10-year 5.04% (28 Dec) and curve 0.22 points (29 Dec) on watch. No GitHub snapshot today yet, so the dashboard carries the 30 Dec snapshot. No comments or edits from you on the docs."
+},
+{
+"key": "2026-12-30-1",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 1,
+"text": "Two new forecasts. EV-20261231-US-1: 87.9% (raw 80%) that initial jobless claims for the week to 26 Dec, out 31 Dec, are 200,000 or fewer; the last two weeks were 181,000 and the four-week average is the lowest since 1969 ([stockanalysis, citing DOL](https://stockanalysis.com/news/jobless-claims-december-23-2026/)). EV-20270104-ISM-1: 64.6% (raw 50%) that the December ISM manufacturing PMI is below 54.0, against 55.4 in November; the S&P Global flash fell to 52.2 from 53.8 with output contracting ([stockanalysis](https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/), [Newsquawk](https://www.newsquawk.com/headlines/us-sp-global-manufacturing-pmi-flash-dec-522-vs-exp-540-prev-538))."
+},
+{
+"key": "2026-12-30-2",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 2,
+"text": "FOMC minutes are out today at 19:00 Dublin, after this run; EV-20261230-FOMC-1 (91.2%) and FOMC-2 (73.2%) resolve on tomorrow's run."
+},
+{
+"key": "2026-12-30-3",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 3,
+"text": "Chip export package: no signature or veto reported since 27 Dec. Two sources citing Congress.gov put presentment on 21 Dec and the tenth day on Fri 1 Jan, when it becomes law unsigned ([Energy News Beat](https://energynewsbeat.co/ai/trump-will-not-sign-the-china-chip-bill-but-it-becomes-law-on-january-1-and-nvidia-already-counts-no-china-compute/), [Legis1, citing AP](https://legis1.com/news/ai-chip-export-bill-trump-wont-sign-but-it-will)). A pocket veto is still argued as possible but unlikely. EV-20261222-CHIP-2 (69%) and EV-20261228-CHIP-1 (91.2%) stand."
+},
+{
+"key": "2026-12-30-4",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 4,
+"text": "Airlines bet: Iran's military said four tankers hit mines near Hormuz on 26 Dec and Iran rejected talks; Brent February settled $91.04 on 28 Dec ([FinanceFeeds](https://financefeeds.com/brent-crude-near-91-last-week-of-2026/)). No US strike on Iran in December so far, so the p1 condition (no strike by 31 Dec) looks likely to hold. Kill criteria not hit; conviction stays 28."
+},
+{
+"key": "2026-12-30-5",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 5,
+"text": "No forecasts due or resolved, no action cards, no kill criterion hit, conviction unchanged elsewhere. Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
+},
+{
+"key": "2026-12-30-6",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 6,
+"text": "Regime risk-on; 10-year 5.04% (24 Dec) and curve 0.19 points on watch. Today's GitHub snapshot had not landed when this run started. No comments or edits from you on the docs."
+},
+{
+"key": "2026-12-30-7",
+"date": "2026-12-30",
+"kind": "daily",
+"title": "30 December 2026",
+"rank": 7,
+"text": "The repository push was blocked by an automatic permission check, so today's commit exists only in this run's workspace; the dashboard was refreshed."
+},
+{
 "key": "2026-12-29-1",
 "date": "2026-12-29",
 "kind": "daily",
@@ -126,86 +238,6 @@
 "title": "25 December 2026",
 "rank": 5,
 "text": "No comments or edits from you on the docs. Today's GitHub snapshot had not landed when this run started at 09:37 Dublin, so the dashboard carries the 24 Dec snapshot."
-},
-{
-"key": "2026-12-24-1",
-"date": "2026-12-24",
-"kind": "daily",
-"title": "24 December 2026",
-"rank": 1,
-"text": "Kill criterion hit on the long-duration bonds thesis: November core PCE rose 3.4% year on year (October 3.3%), above the 3.3% line ([BEA](https://bea.gov/news/2026/personal-income-and-outlays-november-2026), released 23 Dec). The thesis was already closed on 13 Dec, so no action card; BOND-1 to BOND-3 stay open (10-year 5.02% on 21 Dec, against the BOND-1 line of 5.31%)."
-},
-{
-"key": "2026-12-24-2",
-"date": "2026-12-24",
-"kind": "daily",
-"title": "24 December 2026",
-"rank": 2,
-"text": "Chip export package (EV-20261222-CHIP-2, 69% that it becomes law by 3 Jan): still unsigned. On 22 Dec Trump said \"We'll see\" ([ABC News](https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170)); he told Politico he is undecided ([Washington Sun](https://www.washingtonsun.com/whitehouse/trump-veto-chip-export-controls-modernization-act-china-nvidia-jensen-huang), which puts the signing deadline at 2 Jan). The forecast stands as written."
-},
-{
-"key": "2026-12-24-3",
-"date": "2026-12-24",
-"kind": "daily",
-"title": "24 December 2026",
-"rank": 3,
-"text": "No forecasts due or resolved and none pre-registered. Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
-},
-{
-"key": "2026-12-24-4",
-"date": "2026-12-24",
-"kind": "daily",
-"title": "24 December 2026",
-"rank": 4,
-"text": "Yesterday's run commit never reached GitHub (auto mode blocked the push), and today's push was blocked the same way."
-},
-{
-"key": "2026-12-24-5",
-"date": "2026-12-24",
-"kind": "daily",
-"title": "24 December 2026",
-"rank": 5,
-"text": "Today's GitHub snapshot had not landed when this run started at 09:37 Dublin. No comments or edits from you on the docs."
-},
-{
-"key": "2026-12-23-1",
-"date": "2026-12-23",
-"kind": "daily",
-"title": "23 December 2026",
-"rank": 1,
-"text": "Nothing material today: no forecasts due or resolved, no action cards, no kill criterion hit, conviction unchanged on every thesis, and no comments or edits from you on the docs."
-},
-{
-"key": "2026-12-23-2",
-"date": "2026-12-23",
-"kind": "daily",
-"title": "23 December 2026",
-"rank": 2,
-"text": "Chip export package (EV-20261222-CHIP-2, 69% that it becomes law by 3 Jan): no signature or veto yet. The last report found says the White House had not signalled either way ([Newsquawk, 21 Dec, citing Semafor](https://www.newsquawk.com/headlines/the-white-house-has-yet-to-signal-whether-president-donald-trump-will-sign-or-veto-legislation-cracking-down-on-exports-of-ai-chips-should-the-house-pass-it-on-monday-afternoon))."
-},
-{
-"key": "2026-12-23-3",
-"date": "2026-12-23",
-"kind": "daily",
-"title": "23 December 2026",
-"rank": 3,
-"text": "No new forecasts: the next seven days hold no results or decisions for the watch list or theses beyond the chip bill. Scores unchanged: Brier 0.164 on 109 resolved; recalibration k 1.00, b 0.60."
-},
-{
-"key": "2026-12-23-4",
-"date": "2026-12-23",
-"kind": "daily",
-"title": "23 December 2026",
-"rank": 4,
-"text": "The dashboard now carries the 22 Dec GitHub snapshot. Macro indicator states are unchanged (10-year yield 4.98% and curve 0.16 points still on watch)."
-},
-{
-"key": "2026-12-23-5",
-"date": "2026-12-23",
-"kind": "daily",
-"title": "23 December 2026",
-"rank": 5,
-"text": "This run's commit could not be pushed to GitHub: auto mode blocked the push."
 },
 {
 "key": "2026-52-1",
