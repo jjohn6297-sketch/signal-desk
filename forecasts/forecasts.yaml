@@ -3372,8 +3372,12 @@ forecasts:
   resolution:
     method: judged
     guidance: US Department of Labor weekly claims release of 31 Dec 2026 (https://www.dol.gov/ui/data.pdf), seasonally adjusted initial claims, advance figure for the week ending 26 Dec. Yes if 200,000 or fewer. Prior weeks https://stockanalysis.com/news/jobless-claims-december-23-2026/
-  status: open
-  outcome: null
+  status: resolved
+  outcome: 1
+  resolved_at: '2027-01-01'
+  evidence: 'DOL release of 31 Dec 2026: advance seasonally adjusted initial claims for the week
+    ending 26 Dec were 188,000, up 6,000 from a revised 182,000; four-week average 186,250.
+    https://www.dol.gov/ui/data.pdf?os=vbkandrefapp'
 - id: EV-20270104-ISM-1
   kind: event
   thesis: long-duration-bonds
@@ -3393,5 +3397,66 @@ forecasts:
   resolution:
     method: judged
     guidance: ISM Manufacturing PMI report for December 2026 (ismworld.org), headline PMI. Yes if below 54.0. Flash PMI https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/ ; https://www.newsquawk.com/headlines/us-sp-global-manufacturing-pmi-flash-dec-522-vs-exp-540-prev-538
+  status: open
+  outcome: null
+- id: EV-20270108-US-1
+  kind: event
+  thesis: long-duration-bonds
+  event_date: '2027-01-08'
+  statement: The US unemployment rate for December 2026 (BLS Employment Situation, 8 Jan 2027)
+    is 4.0% or lower
+  probability_raw: 0.55
+  probability: 0.692
+  reasoning: November fell to 4.0% from 4.1%; consensus is split between 4.0% (Continuum
+    Economics) and 4.1% (forexfundamentals). Weekly claims stayed near 188,000 through
+    the reference week, which argues against a rise; a 0.1-point rebound after a fall
+    is common noise.
+  expected: Unemployment holds at 4.0%
+  implications:
+    if_yes: Labour market still tight; BOND-3 (4.5% or higher) all but dead and more Fed
+      hikes priced for January
+    if_no: A rebound to 4.1% or more; small support for BOND-1 and BOND-2
+  forecaster: system:claude-opus-5-5
+  made_at: '2027-01-01'
+  resolves_by: '2027-01-11'
+  resolution:
+    method: auto
+    rule:
+      kind: release_value
+      series: UNRATE
+      period: '2026-12-01'
+      op: '<='
+      threshold: 4.0
+    guidance: BLS Employment Situation for December 2026, household survey unemployment
+      rate. Sources https://continuumeconomics.com/a/5eaa7dac/preview-due-january-8-us-december-employment-non-farm-payrolls-a-rebound-after-a-weak-month
+      ; https://forexfundamentals.com/economic-calendar/us-unemployment/2027-01-08
+  status: open
+  outcome: null
+- id: EV-20270108-US-2
+  kind: event
+  thesis: long-duration-bonds
+  event_date: '2027-01-08'
+  statement: US nonfarm payrolls for December 2026 (first print, BLS Employment Situation,
+    8 Jan 2027) rise by 100,000 or more
+  probability_raw: 0.42
+  probability: 0.565
+  reasoning: November printed -6,000 and the three-month average is 47,000; forecasts
+    for December range from 70,000 (forexfundamentals) to 125,000 (Continuum Economics).
+    With a first-print miss of about 75,000 on average, 100,000 or more is a little
+    less likely than not.
+  expected: A rebound to roughly 70,000 to 100,000
+  implications:
+    if_yes: Hiring recovering after November; supports further Fed hikes and higher long
+      yields, against BOND-1 and BOND-2
+    if_no: Weak hiring for a second month; supports the case for a Fed pause and longer
+      bonds
+  forecaster: system:claude-opus-5-5
+  made_at: '2027-01-01'
+  resolves_by: '2027-01-11'
+  resolution:
+    method: judged
+    guidance: BLS Employment Situation for December 2026 (https://www.bls.gov/news.release/empsit.nr0.htm),
+      first-print change in total nonfarm payroll employment. Yes if 100,000 or more.
+      Sources https://forexfundamentals.com/economic-calendar/nfp/2027-01-08 ; https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast
   status: open
   outcome: null

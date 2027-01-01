@@ -1454,5 +1454,12 @@
 "stress": 0,
 "watch": 2,
 "known": 9
+},
+{
+"date": "2027-01-01",
+"regime": "Risk-on",
+"stress": 0,
+"watch": 2,
+"known": 9
 }
 ]

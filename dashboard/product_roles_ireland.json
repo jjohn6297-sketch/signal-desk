@@ -50,16 +50,6 @@
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
 },
 {
-"key": "mongodb|7113803",
-"company": "MongoDB",
-"title": "Senior Product Manager",
-"level": "senior",
-"location": "Dublin; Ireland",
-"ai_related": false,
-"updated": "2026-12-22",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
-},
-{
 "key": "mongodb|8233734",
 "company": "MongoDB",
 "title": "Senior Product Manager",
@@ -68,6 +58,16 @@
 "ai_related": false,
 "updated": "2026-12-22",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
+},
+{
+"key": "mongodb|7113803",
+"company": "MongoDB",
+"title": "Senior Product Manager",
+"level": "senior",
+"location": "Dublin; Ireland",
+"ai_related": false,
+"updated": "2026-12-22",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
 },
 {
 "key": "mongodb|8328176",
