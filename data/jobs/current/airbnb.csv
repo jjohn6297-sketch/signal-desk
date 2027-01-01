@@ -166,9 +166,9 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8305593,"Senior Talent Partner, India",,"Gurugram, India",2026-12-09T15:52:56-05:00,https://careers.airbnb.com/positions/8305593?gh_jid=8305593,people_admin,senior,other,False
 8403001,Senior Vendor Operations Manager,,"San Francisco, United States ",2026-12-17T13:42:32-05:00,https://careers.airbnb.com/positions/8403001?gh_jid=8403001,other,senior,us,False
 8263303,"Software Engineer, Tech Foundations",,Brazil,2026-12-16T17:48:54-05:00,https://careers.airbnb.com/positions/8263303?gh_jid=8263303,software_engineering,mid_or_unknown,other,False
-8080767,Spécialiste au Support Premium,,Canada,2026-12-17T00:02:09-05:00,https://careers.airbnb.com/positions/8080767?gh_jid=8080767,other,mid_or_unknown,other,False
 7230257,Spécialiste au Support Premium,,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",2026-12-16T12:18:00-05:00,https://careers.airbnb.com/positions/7230257?gh_jid=7230257,other,mid_or_unknown,other,False
 8417975,Spécialiste au Support Premium (Italien),,"Montréal, Canada / Toronto, Canada",2026-12-17T00:02:12-05:00,https://careers.airbnb.com/positions/8417975?gh_jid=8417975,other,mid_or_unknown,other,False
+8080767,Spécialiste au Support Premium (le français),,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",2026-12-31T12:31:28-05:00,https://careers.airbnb.com/positions/8080767?gh_jid=8080767,other,mid_or_unknown,other,False
 8510955,"Spécialiste du soutien, Réponse réglementaire",,"Montreal, Quebec, Canada",2026-12-23T00:48:22-05:00,https://careers.airbnb.com/positions/8510955?gh_jid=8510955,other,mid_or_unknown,other,False
 7417294,"Spécialiste, Sécurité",,"Montreal, Canada",2026-12-17T00:02:05-05:00,https://careers.airbnb.com/positions/7417294?gh_jid=7417294,other,mid_or_unknown,other,False
 8207095,"Staff Advanced Analytics, Community Blueprint Quality",,"San Francisco, California",2026-12-21T14:09:28-05:00,https://careers.airbnb.com/positions/8207095?gh_jid=8207095,other,senior,us,False
@@ -188,8 +188,8 @@ job_id,title,department,location,updated_at,url,role_group,seniority,region,ai_r
 8458256,"Staff Technical Program Manager, App & Cloud Infrastructure",,"San Francisco Bay Area, CA",2026-12-16T16:09:04-05:00,https://careers.airbnb.com/positions/8458256?gh_jid=8458256,other,senior,us,False
 8510573,"Superviseur(e), Réponse réglementaire",,"Montreal, Quebec, Canada",2026-12-23T00:23:43-05:00,https://careers.airbnb.com/positions/8510573?gh_jid=8510573,other,mid_or_unknown,other,False
 8510575,"Supervisor, Regulatory Response",,"Montreal, Quebec, Canada",2026-12-23T00:23:35-05:00,https://careers.airbnb.com/positions/8510575?gh_jid=8510575,other,mid_or_unknown,other,False
-8080766,"Support Specialist, Premium",,Canada,2026-12-16T16:08:34-05:00,https://careers.airbnb.com/positions/8080766?gh_jid=8080766,customer_support,mid_or_unknown,other,False
 6852954,"Support Specialist, Premium ",,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",2026-12-16T12:18:00-05:00,https://careers.airbnb.com/positions/6852954?gh_jid=6852954,customer_support,mid_or_unknown,other,False
+8080766,"Support Specialist, Premium (French)",,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",2026-12-31T12:28:39-05:00,https://careers.airbnb.com/positions/8080766?gh_jid=8080766,customer_support,mid_or_unknown,other,False
 8417974,"Support Specialist, Premium (Italian)",,"Montreal, Canada / Toronto, Canada",2026-12-16T13:57:35-05:00,https://careers.airbnb.com/positions/8417974?gh_jid=8417974,customer_support,mid_or_unknown,other,False
 8510957,"Support Specialist, Regulatory Response",,"Montreal, Quebec, Canada / Toronto, Ontario, Canada",2026-12-23T00:49:00-05:00,https://careers.airbnb.com/positions/8510957?gh_jid=8510957,customer_support,mid_or_unknown,other,False
 7417293,"Support Specialist, Safety",,"Montreal, Canada",2026-12-16T14:59:22-05:00,https://careers.airbnb.com/positions/7417293?gh_jid=7417293,customer_support,mid_or_unknown,other,False
