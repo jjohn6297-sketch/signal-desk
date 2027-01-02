@@ -1,4 +1,4 @@
-# Forecast scores, 2027-01-01
+# Forecast scores, 2027-01-02
 
 112 resolved, 21 open, 135 in total.
 
